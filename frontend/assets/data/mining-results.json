@@ -1,0 +1,692 @@
+{
+  "generatedAt": "2026-04-02T03:05:59.490Z",
+  "summary": {
+    "totalReports": 46,
+    "byType": {
+      "electrical": 16,
+      "environmental": 14,
+      "endurance": 16
+    }
+  },
+  "projectCoverage": {
+    "NCE11": {
+      "total": 3,
+      "electrical": 1,
+      "environmental": 2,
+      "endurance": 0
+    },
+    "NCE13": {
+      "total": 15,
+      "electrical": 3,
+      "environmental": 7,
+      "endurance": 5
+    },
+    "NCE16": {
+      "total": 9,
+      "electrical": 6,
+      "environmental": 0,
+      "endurance": 3
+    },
+    "NCE21": {
+      "total": 16,
+      "electrical": 5,
+      "environmental": 4,
+      "endurance": 7
+    },
+    "NCE22": {
+      "total": 3,
+      "electrical": 1,
+      "environmental": 1,
+      "endurance": 1
+    }
+  },
+  "electricalAnalysis": {
+    "total": 16,
+    "withWeightedEff": 2,
+    "withEffCurve": 5,
+    "weightedEfficiencies": [
+      {
+        "report": "QA24XX1XU5371",
+        "project": "NCE11",
+        "value": 90.78
+      },
+      {
+        "report": "QA25XX7XP3531",
+        "project": "NCE21",
+        "value": 95.61
+      }
+    ],
+    "efficiencyCurves": [
+      {
+        "report": "QA24XX1XU5371",
+        "project": "NCE11",
+        "points": 4,
+        "maxEfficiency": 90,
+        "curve": [
+          {
+            "loadPercentage": 70,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 80,
+            "efficiency": 90
+          },
+          {
+            "loadPercentage": 70,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 80,
+            "efficiency": 90
+          }
+        ]
+      },
+      {
+        "report": "QA24XX1XV9611",
+        "project": "NCE16",
+        "points": 8,
+        "maxEfficiency": 80,
+        "curve": [
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          }
+        ]
+      },
+      {
+        "report": "QA24XX2XV9611",
+        "project": "NCE16",
+        "points": 4,
+        "maxEfficiency": 80,
+        "curve": [
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          }
+        ]
+      },
+      {
+        "report": "QA24XX4XT5151",
+        "project": "NCE16",
+        "points": 13,
+        "maxEfficiency": 100,
+        "curve": [
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 85,
+            "efficiency": 100
+          }
+        ]
+      },
+      {
+        "report": "QA25XX7XP3531",
+        "project": "NCE21",
+        "points": 10,
+        "maxEfficiency": 95.09,
+        "curve": [
+          {
+            "loadPercentage": 8,
+            "efficiency": 92.14
+          },
+          {
+            "loadPercentage": 9,
+            "efficiency": 93.31
+          },
+          {
+            "loadPercentage": 8,
+            "efficiency": 93.79
+          },
+          {
+            "loadPercentage": 6,
+            "efficiency": 94.62
+          },
+          {
+            "loadPercentage": 6,
+            "efficiency": 95.02
+          },
+          {
+            "loadPercentage": 6,
+            "efficiency": 94.8
+          },
+          {
+            "loadPercentage": 8,
+            "efficiency": 94.99
+          },
+          {
+            "loadPercentage": 6,
+            "efficiency": 95.09
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 80
+          }
+        ]
+      }
+    ],
+    "inputVoltageRanges": [
+      {
+        "report": "QA24XX1XU5371",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX4XS3501",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XT3381",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XV7801",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XU9781",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX5XU9781",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX6XU9781",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XV9611",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XV9611",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX4XT5151",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XT5161",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX3XP3531",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX4XP3531",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX7XP3531",
+        "min": 925,
+        "max": 935
+      },
+      {
+        "report": "QA25XX1XR1801",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX2XN6851",
+        "min": null,
+        "max": null
+      }
+    ],
+    "outputVoltageRanges": [
+      {
+        "report": "QA24XX1XU5371",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX4XS3501",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XT3381",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XV7801",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XU9781",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX5XU9781",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX6XU9781",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XV9611",
+        "min": 250,
+        "max": 500
+      },
+      {
+        "report": "QA24XX2XV9611",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX4XT5151",
+        "min": 250,
+        "max": 500
+      },
+      {
+        "report": "QA24XX1XT5161",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX3XP3531",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX4XP3531",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX7XP3531",
+        "min": 430,
+        "max": 925
+      },
+      {
+        "report": "QA25XX1XR1801",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX2XN6851",
+        "min": null,
+        "max": null
+      }
+    ],
+    "stats": {
+      "weightedEff": {
+        "max": 95.61,
+        "min": 90.78,
+        "avg": "93.19",
+        "count": 2
+      },
+      "curveMaxEff": {
+        "max": 100,
+        "min": 80,
+        "avg": "89.02",
+        "count": 5
+      }
+    }
+  },
+  "environmentalAnalysis": {
+    "total": 14,
+    "withTempData": 14,
+    "withHumidityData": 14,
+    "withCycleData": 5,
+    "temperatureRanges": [
+      {
+        "report": "QA24XX1XT3271",
+        "project": "NCE11",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XT3271",
+        "project": "NCE11",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XU0931",
+        "project": "NCE13",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XR9531",
+        "project": "NCE13",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XR6681",
+        "project": "NCE13",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XR6682",
+        "project": "NCE13",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XT3371",
+        "project": "NCE13",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX1XT3391",
+        "project": "NCE13",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX2XR3571",
+        "project": "NCE13",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX6XW9981",
+        "project": "NCE21",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX4XW9982",
+        "project": "NCE21",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA24XX3XW9981",
+        "project": "NCE21",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX1XP3531",
+        "project": "NCE21",
+        "min": null,
+        "max": null
+      },
+      {
+        "report": "QA25XX1XU7291",
+        "project": "NCE22",
+        "min": null,
+        "max": null
+      }
+    ],
+    "humidityRanges": [
+      {
+        "report": "QA24XX1XT3271",
+        "project": "NCE11",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX2XT3271",
+        "project": "NCE11",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX1XU0931",
+        "project": "NCE13",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX1XR9531",
+        "project": "NCE13",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX2XR6681",
+        "project": "NCE13",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX1XR6682",
+        "project": "NCE13",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX1XT3371",
+        "project": "NCE13",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX1XT3391",
+        "project": "NCE13",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX2XR3571",
+        "project": "NCE13",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX6XW9981",
+        "project": "NCE21",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX4XW9982",
+        "project": "NCE21",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA24XX3XW9981",
+        "project": "NCE21",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA25XX1XP3531",
+        "project": "NCE21",
+        "min": 45,
+        "max": 55
+      },
+      {
+        "report": "QA25XX1XU7291",
+        "project": "NCE22",
+        "min": 45,
+        "max": 55
+      }
+    ],
+    "cycleCounts": [
+      {
+        "report": "QA24XX1XT3271",
+        "project": "NCE11",
+        "cycles": 10
+      },
+      {
+        "report": "QA24XX2XT3271",
+        "project": "NCE11",
+        "cycles": 80
+      },
+      {
+        "report": "QA24XX1XR9531",
+        "project": "NCE13",
+        "cycles": 2
+      },
+      {
+        "report": "QA25XX1XP3531",
+        "project": "NCE21",
+        "cycles": 80
+      },
+      {
+        "report": "QA25XX1XU7291",
+        "project": "NCE22",
+        "cycles": 150
+      }
+    ],
+    "stats": {
+      "temperature": {
+        "overallMin": null,
+        "overallMax": null,
+        "span": null
+      },
+      "humidity": {
+        "overallMin": 45,
+        "overallMax": 55
+      }
+    }
+  },
+  "enduranceAnalysis": {
+    "total": 16,
+    "withDuration": 0,
+    "withCycles": 0,
+    "withSamples": 0,
+    "durations": [],
+    "cycleData": [],
+    "sampleData": []
+  },
+  "insights": [
+    {
+      "category": "效率表现",
+      "title": "加权效率分析",
+      "data": "基于2份报告，平均加权效率93.19%，最高95.61%",
+      "grade": "B"
+    },
+    {
+      "category": "效率曲线",
+      "title": "曲线峰值分析",
+      "data": "5份报告有效率曲线，平均峰值89.02%",
+      "recommendation": "建议完善更多报告的峰值效率数据提取"
+    },
+    {
+      "category": "环境适应性",
+      "title": "温湿度测试覆盖",
+      "data": "温度范围 Infinity°C ~ -Infinity°C，跨度-Infinity°C",
+      "coverage": "14/14 报告有温度数据"
+    }
+  ],
+  "dataQuality": {
+    "overallScore": 46,
+    "issues": [
+      "电性能效率数据完整度低 (2/16)"
+    ],
+    "recommendations": [
+      "优化PDF解析器以提取更多峰值效率数据",
+      "完善环境试验的温度循环参数提取",
+      "标准化耐久性试验参数格式"
+    ]
+  }
+}

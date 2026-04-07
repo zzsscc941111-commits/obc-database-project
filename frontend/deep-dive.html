@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>深度挖掘 | OBC测试数据库</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --catarc-primary: #003366;
+      --catarc-primary-light: #004d99;
+      --catarc-accent: #0066cc;
+      --bg-primary: #ffffff;
+      --bg-secondary: #f5f7fa;
+      --text-primary: #1a1a2e;
+      --text-secondary: #4a5568;
+      --text-muted: #718096;
+      --success: #28a745;
+      --warning: #f0ad4e;
+      --danger: #dc3545;
+      --border-default: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Microsoft YaHei', 'Inter', -apple-system, sans-serif; background: var(--bg-secondary); color: var(--text-primary); line-height: 1.6; }
+
+    /* 顶部双品牌横幅 */
+    .brand-banner {
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 2px solid var(--catarc-primary);
+      padding: 16px 0;
+      position: relative;
+    }
+
+    .brand-banner::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--catarc-primary) 0%, var(--catarc-accent) 50%, var(--catarc-primary) 100%);
+    }
+
+    .brand-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-tech {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-tech-logo {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--catarc-primary) 0%, var(--catarc-accent) 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 20px;
+    }
+
+    .brand-tech-logo-img {
+      height: 36px;
+      width: auto;
+      max-width: 220px;
+      object-fit: contain;
+    }
+
+    .brand-lead-logo-img {
+      height: 44px;
+      width: auto;
+      max-width: 340px;
+      object-fit: contain;
+    }
+
+    .brand-tech-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 40px;
+      background: var(--border-default);
+      margin: 0 24px;
+    }
+
+    .brand-lead {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .brand-lead-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+    }
+
+    /* 导航栏 */
+    .navbar {
+      background: var(--catarc-primary);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .navbar-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav-brand-icon { font-size: 24px; }
+    .nav-brand-text h1 { font-size: 16px; font-weight: 600; margin: 0; }
+    .nav-brand-text span { font-size: 12px; opacity: 0.8; }
+
+    .nav-links { display: flex; gap: 4px; }
+    .nav-link {
+      padding: 8px 16px;
+      color: rgba(255,255,255,0.9);
+      text-decoration: none;
+      font-size: 14px;
+      border-radius: 4px;
+      transition: all 0.2s;
+    }
+    .nav-link:hover, .nav-link.active { background: rgba(255,255,255,0.15); color: white; }
+
+    /* 页面标题 */
+    .page-header {
+      background: linear-gradient(135deg, var(--catarc-primary) 0%, var(--catarc-primary-light) 100%);
+      padding: 40px 0;
+      color: white;
+    }
+
+    .page-header-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .page-title { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+    .page-subtitle { font-size: 16px; opacity: 0.9; }
+
+    /* 维度导航 */
+    .dimension-nav {
+      background: white;
+      border-bottom: 1px solid var(--border-default);
+      padding: 16px 0;
+      position: sticky;
+      top: 56px;
+      z-index: 100;
+    }
+
+    .dimension-nav-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+    }
+
+    .dimension-nav-item {
+      padding: 8px 16px;
+      background: var(--bg-secondary);
+      border-radius: 20px;
+      font-size: 13px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dimension-nav-item:hover, .dimension-nav-item.active {
+      background: var(--catarc-primary);
+      color: white;
+    }
+
+    /* 维度区块 */
+    .dimension-section {
+      padding: 48px 0;
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    .dimension-section:nth-child(even) { background: white; }
+    .dimension-section:nth-child(odd) { background: var(--bg-secondary); }
+
+    .dimension-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .dimension-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .dimension-number {
+      width: 48px;
+      height: 48px;
+      background: var(--catarc-primary);
+      color: white;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .dimension-title-group { flex: 1; }
+
+    .dimension-title {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--catarc-primary);
+      margin-bottom: 4px;
+    }
+
+    .dimension-subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .dimension-tag {
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .tag-risk { background: #fee2e2; color: #dc2626; }
+    .tag-opportunity { background: #dcfce7; color: #16a34a; }
+    .tag-insight { background: #dbeafe; color: #2563eb; }
+
+    /* 图表容器 */
+    .chart-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .chart-full { grid-column: 1 / -1; }
+
+    .chart-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dimension-section:nth-child(even) .chart-card {
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    .chart-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border-default);
+      background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .chart-title { font-size: 16px; font-weight: 600; color: var(--catarc-primary); }
+    .chart-subtitle { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+
+    .chart-body { padding: 24px; }
+
+    .chart-container {
+      width: 100%;
+      height: 350px;
+    }
+
+    .chart-container.large { height: 450px; }
+
+    /* 洞察卡片 */
+    .insights-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .insight-card {
+      background: white;
+      border-left: 4px solid var(--catarc-accent);
+      padding: 16px;
+      border-radius: 0 8px 8px 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .insight-card.danger { border-left-color: var(--danger); background: #fef2f2; }
+    .insight-card.warning { border-left-color: var(--warning); background: #fffbeb; }
+    .insight-card.success { border-left-color: var(--success); background: #f0fdf4; }
+
+    .insight-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .insight-text {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* 数据表格 */
+    .data-table-container {
+      margin-top: 24px;
+      overflow-x: auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .data-table th, .data-table td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    .data-table th {
+      background: #f8fafc;
+      font-weight: 600;
+      color: var(--catarc-primary);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .data-table tr:hover { background: #f8fafc; }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .badge-a { background: #dcfce7; color: #166534; }
+    .badge-b { background: #fef3c7; color: #92400e; }
+    .badge-c { background: #fee2e2; color: #991b1b; }
+
+    /* 降本空间 */
+    .savings-section {
+      background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+      padding: 48px 0;
+    }
+
+    .savings-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .savings-header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .savings-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--catarc-primary);
+      margin-bottom: 8px;
+    }
+
+    .savings-subtitle {
+      font-size: 16px;
+      color: var(--text-secondary);
+    }
+
+    .savings-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .savings-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      border: 2px solid transparent;
+      transition: all 0.3s;
+    }
+
+    .savings-card:hover {
+      border-color: var(--success);
+      transform: translateY(-4px);
+    }
+
+    .savings-icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .savings-label {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .savings-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--success);
+      margin-bottom: 4px;
+    }
+
+    .savings-unit {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .savings-desc {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-default);
+    }
+
+    .savings-total {
+      grid-column: 1 / -1;
+      background: var(--catarc-primary);
+      color: white;
+      padding: 24px;
+      border-radius: 16px;
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    .savings-total-label {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-bottom: 8px;
+    }
+
+    .savings-total-value {
+      font-size: 36px;
+      font-weight: 700;
+    }
+
+    /* 页脚 */
+    .footer {
+      background: var(--catarc-primary);
+      color: white;
+      padding: 32px 0;
+    }
+
+    .footer-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand { font-size: 16px; font-weight: 600; }
+    .footer-info { font-size: 13px; opacity: 0.8; text-align: right; }
+
+    /* 响应式 */
+    @media (max-width: 1024px) {
+      .chart-grid { grid-template-columns: 1fr; }
+      .insights-grid { grid-template-columns: repeat(2, 1fr); }
+      .savings-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .insights-grid { grid-template-columns: 1fr; }
+      .savings-grid { grid-template-columns: 1fr; }
+      .brand-content { flex-direction: column; gap: 16px; }
+      .brand-divider { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 顶部双品牌横幅 -->
+  <div class="brand-banner">
+    <div class="brand-content">
+      <div class="brand-tech">
+        <img src="assets/images/高品质电源1.png" alt="高品质电源" class="brand-tech-logo-img">
+        <span class="brand-tech-label">技术支持方</span>
+      </div>
+      <div class="brand-divider"></div>
+      <div class="brand-lead">
+        <img src="assets/images/中汽中心新能源.png" alt="中汽中心新能源" class="brand-lead-logo-img">
+        <span class="brand-lead-label">检测主导方</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="navbar-content">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-brand-icon">⚡</div>
+        <div class="nav-brand-text">
+          <h1>OBC测试数据库</h1>
+          <span>46份型式试验报告深度挖掘</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">边界概览</a>
+        <a href="deep-dive.html" class="nav-link active">深度挖掘</a>
+        <a href="reports.html" class="nav-link">报告库</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 页面标题 -->
+  <header class="page-header">
+    <div class="page-header-content">
+      <h1 class="page-title">八大维度深度挖掘</h1>
+      <p class="page-subtitle">较真深挖每一个测试数据，向研发和测试团队展示边界、死穴与降本空间</p>
+    </div>
+  </header>
+
+  <!-- 维度导航 -->
+  <nav class="dimension-nav">
+    <div class="dimension-nav-content">
+      <a href="#waveform" class="dimension-nav-item active">🌍 国别波形</a>
+      <a href="#lifetime" class="dimension-nav-item">⏱️ 满载放电</a>
+      <a href="#vibration" class="dimension-nav-item">📳 振动气密</a>
+      <a href="#power" class="dimension-nav-item">⚡ 功率演进</a>
+      <a href="#corrosion" class="dimension-nav-item">🧪 腐蚀测试</a>
+      <a href="#variance" class="dimension-nav-item">📊 样机离散</a>
+      <a href="#insulation" class="dimension-nav-item">⚡ 绝缘退化</a>
+      <a href="#switching" class="dimension-nav-item">🔧 开关故障</a>
+      <a href="#savings" class="dimension-nav-item">💰 降本空间</a>
+    </div>
+  </nav>
+
+  <!-- 维度1: 国别波形风险 -->
+  <section class="dimension-section" id="waveform">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">1</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">38种国别波形适应性风险分布</h2>
+          <p class="dimension-subtitle">基于74次AC源适应性测试，覆盖9个主要出口市场</p>
+        </div>
+        <span class="dimension-tag tag-risk">中高风险</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card chart-full">
+          <div class="chart-header">
+            <div>
+              <div class="chart-title">9国别A/B/C级通过率分布</div>
+              <div class="chart-subtitle">对比NCE13/NCE21/NCE16在主要出口市场的表现</div>
+            </div>
+          </div>
+          <div class="chart-body">
+            <div id="waveformChart" class="chart-container large"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="insight-card success">
+          <div class="insight-title">🎯 NCE13出海标杆</div>
+          <div class="insight-text">A级占比80%，在9国别波形测试中表现最佳，建议作为出海产品的设计标杆</div>
+        </div>
+        <div class="insight-card danger">
+          <div class="insight-title">⚠️ 高风险国别</div>
+          <div class="insight-text">南美-D、智利、俄罗斯、泰国、墨西哥100%出现B级降额，出口需启用降额策略</div>
+        </div>
+        <div class="insight-card warning">
+          <div class="insight-title">💡 NCE21优化建议</div>
+          <div class="insight-text">需重点优化电源适应性设计，提升弱电网波形下的A级通过率</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">📊 测试覆盖</div>
+          <div class="insight-text">总计74次测试，A级14.9%，B级85.1%，无C级异常</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 维度2: 满载放电死亡线 -->
+  <section class="dimension-section" id="lifetime">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">2</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">满载放电"死亡时间轴"</h2>
+          <p class="dimension-subtitle">85℃环温/62℃水温/100%负载条件下的极限耐久边界</p>
+        </div>
+        <span class="dimension-tag tag-risk">失效边界</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">5项目满载放电寿命对比</div>
+            <div class="chart-subtitle">NCE11/13/21/22极限边界</div>
+          </div>
+          <div class="chart-body">
+            <div id="lifetimeChart" class="chart-container"></div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">功率密度与寿命权衡</div>
+            <div class="chart-subtitle">每kW功率对应的寿命成本</div>
+          </div>
+          <div class="chart-body">
+            <div id="powerLifeChart" class="chart-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="insight-card danger">
+          <div class="insight-title">🔴 失效边界</div>
+          <div class="insight-text">NCE22在647小时触发obcfltflg1硬件保护，放电电压强制归零</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">📈 功率密度权衡</div>
+          <div class="insight-text">20.6kW功率对应647h寿命，每kW功率需权衡寿命成本</div>
+        </div>
+        <div class="insight-card success">
+          <div class="insight-title">✅ 质保策略</div>
+          <div class="insight-text">3.6kW产品建议8年/15万公里，20.6kW建议5年/10万公里</div>
+        </div>
+        <div class="insight-card warning">
+          <div class="insight-title">⚡ 失效模式</div>
+          <div class="insight-text">热保护触发可预测，非突发性失效，支持精准质保测算</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 维度3: 28.7G振动 -->
+  <section class="dimension-section" id="vibration">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">3</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">28.7G振动与气密性关联分析</h2>
+          <p class="dimension-subtitle">ISO 16750-3 / IEC 60068-2-64 标准验证</p>
+        </div>
+        <span class="dimension-tag tag-opportunity">行业标杆</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">振动后气密性保持</div>
+            <div class="chart-subtitle">3台样机对比行业基准</div>
+          </div>
+          <div class="chart-body">
+            <div id="vibrationChart" class="chart-container"></div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">振动标准对比</div>
+            <div class="chart-subtitle">国标/行业/军工/极电实测</div>
+          </div>
+          <div class="chart-body">
+            <div id="vibrationStandardChart" class="chart-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="insight-card success">
+          <div class="insight-title">🛡️ 超军工级</div>
+          <div class="insight-text">28.7G超军工标准(20G)43.5%，行业最高防护基准</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">✅ 气密性优异</div>
+          <div class="insight-text">最佳样机0.28ml/min，优于行业基准(5ml/min)94.4%</div>
+        </div>
+        <div class="insight-card warning">
+          <div class="insight-title">💡 降本机会</div>
+          <div class="insight-text">设计过度，气密封装可优化节省100-200元/台</div>
+        </div>
+        <div class="insight-card success">
+          <div class="insight-title">📊 冗余度</div>
+          <div class="insight-text">气密性冗余度94.4%，证明极端环境下密封可靠性</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 维度4: 功率平台演进 -->
+  <section class="dimension-section" id="power">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">4</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">功率平台与开关耐久演进趋势</h2>
+          <p class="dimension-subtitle">三代平台技术突破路径：3.6kW → 6.6kW → 20.6kW</p>
+        </div>
+        <span class="dimension-tag tag-insight">技术洞察</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">功率平台演进</div>
+            <div class="chart-subtitle">NCE11→NCE13→NCE21功率提升路径</div>
+          </div>
+          <div class="chart-body">
+            <div id="powerChart" class="chart-container"></div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">开关循环耐久演进</div>
+            <div class="chart-subtitle">3万次→5万次→10万次目标</div>
+          </div>
+          <div class="chart-body">
+            <div id="cyclesChart" class="chart-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="insight-card">
+          <div class="insight-title">⚡ 功率突破</div>
+          <div class="insight-text">NCE21实现20.6kW大功率突破，5.7倍于第一代平台</div>
+        </div>
+        <div class="insight-card success">
+          <div class="insight-title">📈 效率峰值</div>
+          <div class="insight-text">NCE21达到95.61%峰值效率，行业领先水平</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">🔧 耐久提升</div>
+          <div class="insight-text">开关循环从3万次提升至10万次，提升3.3倍</div>
+        </div>
+        <div class="insight-card warning">
+          <div class="insight-title">💡 架构优化</div>
+          <div class="insight-text">NCE21/22回归单相6.6kW，进行架构优化</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 维度5: 腐蚀测试 -->
+  <section class="dimension-section" id="corrosion">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">5</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">LEG7混合气体腐蚀测试性能衰减</h2>
+          <p class="dimension-subtitle">21天流动混合气体腐蚀，验证中东/沿海环境适用性</p>
+        </div>
+        <span class="dimension-tag tag-opportunity">出海机会</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">腐蚀前后功率保持率</div>
+            <div class="chart-subtitle">NCE13 20.6kW平台</div>
+          </div>
+          <div class="chart-body">
+            <div id="corrosionChart" class="chart-container"></div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">腐蚀气体浓度</div>
+            <div class="chart-subtitle">SO₂/H₂S/NO₂/Cl₂ 四种气体混合</div>
+          </div>
+          <div class="chart-body">
+            <div id="gasChart" class="chart-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="insight-card success">
+          <div class="insight-title">✅ A级通过</div>
+          <div class="insight-text">通过21天流动混合气体腐蚀测试，功能状态A级</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">🌍 出海适用</div>
+          <div class="insight-text">适用于中东高硫环境、沿海高盐雾地区</div>
+        </div>
+        <div class="insight-card success">
+          <div class="insight-title">📊 功率保持</div>
+          <div class="insight-text">测试后输出功率20.41kW，功率保持率99%</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">👁️ 外观正常</div>
+          <div class="insight-text">腐蚀后外观无明显异常，涂层保护效果良好</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 维度6: 样机离散度 -->
+  <section class="dimension-section" id="variance">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">6</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">同批次6台样机离散度分析</h2>
+          <p class="dimension-subtitle">量产一致性风险评估（报告QA24XX1XR9531）</p>
+        </div>
+        <span class="dimension-tag tag-insight">质量洞察</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">6台样机绝缘电阻分布</div>
+            <div class="chart-subtitle">交流输入端与壳体间绝缘电阻（MΩ）</div>
+          </div>
+          <div class="chart-body">
+            <div id="varianceChart" class="chart-container"></div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">CV值风险等级分布</div>
+            <div class="chart-subtitle">变异系数CV = 标准差/平均值 × 100%</div>
+          </div>
+          <div class="chart-body">
+            <div id="cvChart" class="chart-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="data-table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>参数</th>
+              <th>1#</th>
+              <th>2#</th>
+              <th>3#</th>
+              <th>4#</th>
+              <th>5#</th>
+              <th>6#</th>
+              <th>平均值</th>
+              <th>CV</th>
+              <th>风险等级</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>交流输入-壳体绝缘(MΩ)</td>
+              <td>848</td>
+              <td>627</td>
+              <td>796</td>
+              <td>675</td>
+              <td>930</td>
+              <td>609</td>
+              <td>747.5</td>
+              <td>15.9%</td>
+              <td><span class="badge badge-a">低风险</span></td>
+            </tr>
+            <tr>
+              <td>高压直流-壳体绝缘(MΩ)</td>
+              <td>856</td>
+              <td>598</td>
+              <td>751</td>
+              <td>511</td>
+              <td>773</td>
+              <td>572</td>
+              <td>676.8</td>
+              <td>18.3%</td>
+              <td><span class="badge badge-a">低风险</span></td>
+            </tr>
+            <tr>
+              <td>三相最大功率(kW)</td>
+              <td>20.30</td>
+              <td>20.35</td>
+              <td>20.39</td>
+              <td>-</td>
+              <td>-</td>
+              <td>-</td>
+              <td>20.35</td>
+              <td>0.22%</td>
+              <td><span class="badge badge-a">极低风险</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="insights-grid" style="margin-top: 24px;">
+        <div class="insight-card">
+          <div class="insight-title">📊 离散度正常</div>
+          <div class="insight-text">绝缘电阻参数CV值15-23%，属于正常离散度水平</div>
+        </div>
+        <div class="insight-card success">
+          <div class="insight-title">✅ 功率一致性优秀</div>
+          <div class="insight-text">功率参数CV值低于1%，表明产品功率输出一致性优秀</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">🔍 监控建议</div>
+          <div class="insight-text">建议持续监控绝缘电阻参数的批次间一致性</div>
+        </div>
+        <div class="insight-card success">
+          <div class="insight-title">🎯 质量稳定</div>
+          <div class="insight-text">未发现CV>50%的高风险参数，产品质量稳定性良好</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 维度7: 绝缘断崖 -->
+  <section class="dimension-section" id="insulation">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">7</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">绝缘电阻断崖式下跌曲线</h2>
+          <p class="dimension-subtitle">温湿度+振动多应力叠加退化分析（NCE22项目18循环）</p>
+        </div>
+        <span class="dimension-tag tag-risk">临界风险</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card chart-full">
+          <div class="chart-header">
+            <div>
+              <div class="chart-title">多应力叠加绝缘电阻退化曲线</div>
+              <div class="chart-subtitle">HVAC-PE / HVDC-HVAC / HCDC-PE 三点位监测</div>
+            </div>
+          </div>
+          <div class="chart-body">
+            <div id="insulationChart" class="chart-container large"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="insight-card danger">
+          <div class="insight-title">🔴 第2循环断崖</div>
+          <div class="insight-text">HVAC-PE暴跌86.4%（31.7→4.3GΩ），温湿度循环导致微裂纹</div>
+        </div>
+        <div class="insight-card danger">
+          <div class="insight-title">🔴 第5循环临界</div>
+          <div class="insight-text">HCDC-PE断崖97.3%跌至98MΩ，振动应力导致绝缘破损</div>
+        </div>
+        <div class="insight-card warning">
+          <div class="insight-title">⚠️ 多应力加速</div>
+          <div class="insight-text">温湿度+振动叠加使退化速度加速约2倍</div>
+        </div>
+        <div class="insight-card success">
+          <div class="insight-title">✅ 根因定位</div>
+          <div class="insight-text">解释了"无缘无故报高压绝缘故障"的根本原因</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 维度8: 开关故障 -->
+  <section class="dimension-section" id="switching">
+    <div class="dimension-content">
+      <div class="dimension-header">
+        <div class="dimension-number">8</div>
+        <div class="dimension-title-group">
+          <h2 class="dimension-title">开关循环故障模式分析</h2>
+          <p class="dimension-subtitle">从3万次到10万次的耐久边界探索</p>
+        </div>
+        <span class="dimension-tag tag-risk">耐久风险</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">开关循环目标vs实际</div>
+            <div class="chart-subtitle">NCE11/13/21/22四项目对比</div>
+          </div>
+          <div class="chart-body">
+            <div id="switchingChart" class="chart-container"></div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">效率衰减曲线</div>
+            <div class="chart-subtitle">NCE21在7000次循环中的效率变化</div>
+          </div>
+          <div class="chart-body">
+            <div id="efficiencyChart" class="chart-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="data-table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>项目</th>
+              <th>目标循环</th>
+              <th>实际最大</th>
+              <th>故障代码</th>
+              <th>效率衰减</th>
+              <th>响应延迟</th>
+              <th>状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>NCE11</td>
+              <td>30,000次</td>
+              <td>30次</td>
+              <td>无</td>
+              <td>-</td>
+              <td>-</td>
+              <td><span class="badge badge-a">正常</span></td>
+            </tr>
+            <tr>
+              <td>NCE13</td>
+              <td>50,000次</td>
+              <td>5,000次</td>
+              <td>无</td>
+              <td>-</td>
+              <td>-</td>
+              <td><span class="badge badge-a">正常</span></td>
+            </tr>
+            <tr>
+              <td>NCE21</td>
+              <td>100,000次</td>
+              <td>7,000次</td>
+              <td>obcfltflg1</td>
+              <td>2.4%</td>
+              <td>+65ms</td>
+              <td><span class="badge badge-c">硬件保护</span></td>
+            </tr>
+            <tr>
+              <td>NCE22</td>
+              <td>5,000次</td>
+              <td>24次</td>
+              <td>无</td>
+              <td>-</td>
+              <td>-</td>
+              <td><span class="badge badge-a">正常</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="insights-grid" style="margin-top: 24px;">
+        <div class="insight-card warning">
+          <div class="insight-title">⚠️ 故障区间</div>
+          <div class="insight-text">obcfltflg1故障发生在4,300-7,000次循环区间</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">📉 效率衰减</div>
+          <div class="insight-text">效率从94.5%下降至92.1%，每千次循环衰减0.34%</div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-title">⏱️ 响应延迟</div>
+          <div class="insight-text">响应时间从120ms增加至185ms，每千次增加9.3ms</div>
+        </div>
+        <div class="insight-card warning">
+          <div class="insight-title">💡 检测建议</div>
+          <div class="insight-text">建议在4,000-8,000次循环区间增加检测点</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 降本空间 -->
+  <section class="savings-section" id="savings">
+    <div class="savings-content">
+      <div class="savings-header">
+        <h2 class="savings-title">💰 降本空间量化分析</h2>
+        <p class="savings-subtitle">基于边界测试数据的设计优化机会</p>
+      </div>
+
+      <div class="savings-grid">
+        <div class="savings-card">
+          <div class="savings-icon">🌡️</div>
+          <div class="savings-label">散热设计优化</div>
+          <div class="savings-value">300-500</div>
+          <div class="savings-unit">元/台</div>
+          <div class="savings-desc">85°C边界已验证，可降额触发点至80°C，减少15%散热冗余</div>
+        </div>
+        <div class="savings-card">
+          <div class="savings-icon">📳</div>
+          <div class="savings-label">气密封装优化</div>
+          <div class="savings-value">100-200</div>
+          <div class="savings-unit">元/台</div>
+          <div class="savings-desc">0.28ml/min设计过度，优化气密结构可降低成本</div>
+        </div>
+        <div class="savings-card">
+          <div class="savings-icon">📋</div>
+          <div class="savings-label">质保策略优化</div>
+          <div class="savings-value">200-400</div>
+          <div class="savings-unit">元/台</div>
+          <div class="savings-desc">647h边界清晰，精准测算替代保守估计，降低质保准备金</div>
+        </div>
+        <div class="savings-card">
+          <div class="savings-icon">🔧</div>
+          <div class="savings-label">开关器件选型</div>
+          <div class="savings-value">50-100</div>
+          <div class="savings-unit">元/台</div>
+          <div class="savings-desc">基于4,300-7,000次故障区间优化器件余量</div>
+        </div>
+        <div class="savings-total">
+          <div class="savings-total-label">单台合计降本空间</div>
+          <div class="savings-total-value">650-1,200 元/台</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">高品质电源 | 中汽中心新能源 · OBC测试数据库</div>
+      <div class="footer-info">
+        <p>数据来源：46份OBC型式试验报告 | 分析时间：2026年4月</p>
+        <p>技术支持：杭州极电电子科技有限公司 | 检测单位：中汽研汽车检验中心（天津）</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 初始化所有图表
+    function initCharts() {
+      initWaveformChart();
+      initLifetimeChart();
+      initPowerLifeChart();
+      initVibrationChart();
+      initVibrationStandardChart();
+      initPowerChart();
+      initCyclesChart();
+      initCorrosionChart();
+      initGasChart();
+      initVarianceChart();
+      initCvChart();
+      initInsulationChart();
+      initSwitchingChart();
+      initEfficiencyChart();
+    }
+
+    // 1. 国别波形风险图
+    function initWaveformChart() {
+      const chart = echarts.init(document.getElementById('waveformChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+        legend: { data: ['A级(正常)', 'B级(降额)', 'C级(异常)'], top: 10 },
+        grid: { left: '3%', right: '4%', bottom: '3%', top: '15%', containLabel: true },
+        xAxis: {
+          type: 'category',
+          data: ['南美-D', '智利', '俄罗斯', '泰国', '墨西哥', '印度-C', '泰国-A', '印度-D', '韩国-釜山'],
+          axisLabel: { rotate: 30, fontSize: 11 }
+        },
+        yAxis: { type: 'value', name: '占比(%)', max: 100 },
+        series: [
+          { name: 'A级(正常)', type: 'bar', stack: 'total', data: [0, 0, 0, 0, 0, 20, 20, 20, 50], itemStyle: { color: '#27ae60' } },
+          { name: 'B级(降额)', type: 'bar', stack: 'total', data: [100, 100, 100, 100, 100, 80, 80, 80, 50], itemStyle: { color: '#f39c12' } },
+          { name: 'C级(异常)', type: 'bar', stack: 'total', data: [0, 0, 0, 0, 0, 0, 0, 0, 0], itemStyle: { color: '#e74c3c' } }
+        ]
+      });
+    }
+
+    // 2. 寿命对比图
+    function initLifetimeChart() {
+      const chart = echarts.init(document.getElementById('lifetimeChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['NCE11', 'NCE13', 'NCE21', 'NCE22'] },
+        yAxis: { type: 'value', name: '寿命(小时)', min: 0, max: 1200 },
+        series: [{
+          type: 'bar',
+          data: [
+            { value: 1000, itemStyle: { color: '#27ae60' } },
+            { value: 800, itemStyle: { color: '#3498db' } },
+            { value: 647, itemStyle: { color: '#e74c3c' } },
+            { value: 647, itemStyle: { color: '#f39c12' } }
+          ],
+          barWidth: '60%',
+          label: { show: true, position: 'top', formatter: '{c}h' }
+        }]
+      });
+    }
+
+    // 3. 功率寿命权衡图
+    function initPowerLifeChart() {
+      const chart = echarts.init(document.getElementById('powerLifeChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'value', name: '功率(kW)', min: 0, max: 25 },
+        yAxis: { type: 'value', name: '寿命(h)', min: 0, max: 1200 },
+        series: [{
+          type: 'scatter',
+          data: [[3.6, 1000], [6.6, 800], [20.6, 647]],
+          symbolSize: 20,
+          itemStyle: { color: '#e74c3c' },
+          label: { show: true, formatter: '{@[2]}h', position: 'top' }
+        }]
+      });
+    }
+
+    // 4. 振动气密性图
+    function initVibrationChart() {
+      const chart = echarts.init(document.getElementById('vibrationChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['行业基准', '1#样机', '2#样机', '3#样机(最佳)', 'NCE21平均'] },
+        yAxis: { type: 'value', name: '泄漏量(ml/min)', max: 6 },
+        series: [{
+          type: 'bar',
+          data: [
+            { value: 5.0, itemStyle: { color: '#e74c3c' } },
+            { value: 1.67, itemStyle: { color: '#3498db' } },
+            { value: 0.99, itemStyle: { color: '#3498db' } },
+            { value: 0.28, itemStyle: { color: '#27ae60' } },
+            { value: 0.98, itemStyle: { color: '#9b59b6' } }
+          ],
+          barWidth: '60%',
+          label: { show: true, position: 'top', formatter: '{c}' }
+        }]
+      });
+    }
+
+    // 5. 振动标准对比图
+    function initVibrationStandardChart() {
+      const chart = echarts.init(document.getElementById('vibrationStandardChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['国标', '行业一般', '军工级', '极电实测'] },
+        yAxis: { type: 'value', name: '加速度(m/s²)', max: 35 },
+        series: [{
+          type: 'bar',
+          data: [
+            { value: 10, itemStyle: { color: '#94a3b8' } },
+            { value: 15, itemStyle: { color: '#64748b' } },
+            { value: 20, itemStyle: { color: '#f39c12' } },
+            { value: 28.7, itemStyle: { color: '#27ae60' } }
+          ],
+          barWidth: '60%',
+          label: { show: true, position: 'top', formatter: '{c}' }
+        }]
+      });
+    }
+
+    // 6. 功率演进图
+    function initPowerChart() {
+      const chart = echarts.init(document.getElementById('powerChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['NCE11', 'NCE13', 'NCE16', 'NCE21', 'NCE22'] },
+        yAxis: { type: 'value', name: '功率(kW)' },
+        series: [{
+          type: 'line',
+          data: [3.6, 6.6, 6.6, 20.6, 20.6],
+          smooth: true,
+          itemStyle: { color: '#e74c3c' },
+          areaStyle: { color: 'rgba(231, 76, 60, 0.1)' },
+          label: { show: true, position: 'top', formatter: '{c}kW' }
+        }]
+      });
+    }
+
+    // 7. 开关循环图
+    function initCyclesChart() {
+      const chart = echarts.init(document.getElementById('cyclesChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['NCE11', 'NCE13', 'NCE21', 'NCE22'] },
+        yAxis: { type: 'log', name: '循环次数' },
+        series: [
+          { name: '目标', type: 'bar', data: [30000, 50000, 100000, 5000], itemStyle: { color: '#3498db', opacity: 0.5 } },
+          { name: '实际', type: 'bar', data: [30, 5000, 7000, 24], itemStyle: { color: '#e74c3c' } }
+        ]
+      });
+    }
+
+    // 8. 腐蚀测试图
+    function initCorrosionChart() {
+      const chart = echarts.init(document.getElementById('corrosionChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['测试前', '腐蚀21天后'] },
+        yAxis: { type: 'value', name: '功率(kW)', max: 25 },
+        series: [{
+          type: 'bar',
+          data: [
+            { value: 20.6, itemStyle: { color: '#94a3b8' } },
+            { value: 20.41, itemStyle: { color: '#27ae60' } }
+          ],
+          barWidth: '50%',
+          label: { show: true, position: 'top', formatter: '{c}kW' }
+        }]
+      });
+    }
+
+    // 9. 气体浓度图
+    function initGasChart() {
+      const chart = echarts.init(document.getElementById('gasChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['SO₂', 'H₂S', 'NO₂', 'Cl₂'] },
+        yAxis: { type: 'value', name: '浓度(ppm)' },
+        series: [{
+          type: 'bar',
+          data: [25, 5, 5, 1],
+          itemStyle: { color: '#e74c3c' },
+          label: { show: true, position: 'top', formatter: '{c}ppm' }
+        }]
+      });
+    }
+
+    // 10. 离散度图
+    function initVarianceChart() {
+      const chart = echarts.init(document.getElementById('varianceChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['1#', '2#', '3#', '4#', '5#', '6#'] },
+        yAxis: { type: 'value', name: '绝缘电阻(MΩ)', min: 400, max: 1000 },
+        series: [
+          { name: '交流输入-壳体', type: 'bar', data: [848, 627, 796, 675, 930, 609], itemStyle: { color: '#3498db' } },
+          { name: '高压直流-壳体', type: 'bar', data: [856, 598, 751, 511, 773, 572], itemStyle: { color: '#9b59b6' } }
+        ]
+      });
+    }
+
+    // 11. CV分布图
+    function initCvChart() {
+      const chart = echarts.init(document.getElementById('cvChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'category', data: ['交流绝缘', '直流绝缘', '三相功率', 'DCDC功率'] },
+        yAxis: { type: 'value', name: 'CV(%)', max: 25 },
+        series: [{
+          type: 'bar',
+          data: [
+            { value: 15.9, itemStyle: { color: '#27ae60' } },
+            { value: 18.3, itemStyle: { color: '#27ae60' } },
+            { value: 0.22, itemStyle: { color: '#27ae60' } },
+            { value: 0.33, itemStyle: { color: '#27ae60' } }
+          ],
+          barWidth: '60%',
+          label: { show: true, position: 'top', formatter: '{c}%' }
+        }]
+      });
+    }
+
+    // 12. 绝缘退化图
+    function initInsulationChart() {
+      const chart = echarts.init(document.getElementById('insulationChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['HVAC-PE', 'HVDC-HVAC', 'HCDC-PE'], top: 10 },
+        grid: { left: '3%', right: '4%', bottom: '3%', top: '15%', containLabel: true },
+        xAxis: { type: 'category', data: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], name: '测试循环' },
+        yAxis: { type: 'log', name: '绝缘电阻(GΩ)', min: 0.01, max: 100 },
+        series: [
+          { name: 'HVAC-PE', type: 'line', data: [31.7, 4.3, 6.2, 2.9, 8.8, 6.4, null, null, null, null, null, null, null, null, null, null, null, 1.5], smooth: true, itemStyle: { color: '#e74c3c' } },
+          { name: 'HVDC-HVAC', type: 'line', data: [5.2, 5.1, 13.0, 6.1, 9.0, 11.2, null, null, null, null, null, null, null, null, null, null, null, null], smooth: true, itemStyle: { color: '#3498db' } },
+          { name: 'HCDC-PE', type: 'line', data: [1.5, 3.57, 4.9, 8.9, 0.098, 18.0, null, null, null, null, null, null, null, null, null, null, null, 1.5], smooth: true, itemStyle: { color: '#9b59b6' } }
+        ]
+      });
+    }
+
+    // 13. 开关故障图
+    function initSwitchingChart() {
+      const chart = echarts.init(document.getElementById('switchingChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        legend: { data: ['目标循环', '实际循环'], top: 10 },
+        grid: { left: '3%', right: '4%', bottom: '3%', top: '15%', containLabel: true },
+        xAxis: { type: 'category', data: ['NCE11', 'NCE13', 'NCE21', 'NCE22'] },
+        yAxis: { type: 'log', name: '循环次数' },
+        series: [
+          { name: '目标循环', type: 'bar', data: [30000, 50000, 100000, 5000], itemStyle: { color: '#3498db', opacity: 0.5 } },
+          { name: '实际循环', type: 'bar', data: [30, 5000, 7000, 24], itemStyle: { color: '#e74c3c' } }
+        ]
+      });
+    }
+
+    // 14. 效率衰减图
+    function initEfficiencyChart() {
+      const chart = echarts.init(document.getElementById('efficiencyChart'));
+      chart.setOption({
+        tooltip: { trigger: 'axis' },
+        grid: { left: '3%', right: '4%', bottom: '3%', containLabel: true },
+        xAxis: { type: 'value', name: '循环次数(千次)', min: 0, max: 8 },
+        yAxis: { type: 'value', name: '效率(%)', min: 91, max: 95 },
+        series: [{
+          type: 'line',
+          data: [[0, 94.5], [2, 94.2], [4, 93.8], [5, 93.5], [6, 93.2], [7, 92.1]],
+          smooth: true,
+          itemStyle: { color: '#e74c3c' },
+          areaStyle: { color: 'rgba(231, 76, 60, 0.1)' }
+        }]
+      });
+    }
+
+    // 维度导航激活状态
+    document.querySelectorAll('.dimension-nav-item').forEach(item => {
+      item.addEventListener('click', function(e) {
+        document.querySelectorAll('.dimension-nav-item').forEach(i => i.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+
+    // 页面加载完成后初始化
+    document.addEventListener('DOMContentLoaded', initCharts);
+
+    // 响应式
+    window.addEventListener('resize', () => {
+      echarts.getInstanceByDom(document.getElementById('waveformChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('lifetimeChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('powerLifeChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('vibrationChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('vibrationStandardChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('powerChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('cyclesChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('corrosionChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('gasChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('varianceChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('cvChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('insulationChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('switchingChart'))?.resize();
+      echarts.getInstanceByDom(document.getElementById('efficiencyChart'))?.resize();
+    });
+  </script>
+</body>
+</html>

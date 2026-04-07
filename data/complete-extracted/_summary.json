@@ -1,0 +1,872 @@
+{
+  "metadata": {
+    "total_reports": 46,
+    "success_count": 46,
+    "extraction_date": "2026-04-02",
+    "version": "complete-v1.0"
+  },
+  "statistics": {
+    "total_tables": 1669,
+    "total_text_blocks": 33845,
+    "total_images": 4555,
+    "type_distribution": {
+      "充电耐久": 11,
+      "放电耐久": 20,
+      "环境振动": 5,
+      "腐蚀试验": 3,
+      "AC源适应性": 2,
+      "温度循环": 1,
+      "功率温度交变": 2,
+      "电性能": 2
+    }
+  },
+  "reports": [
+    {
+      "id": "QA24XX1XU5371",
+      "type": "充电耐久",
+      "tables": 38,
+      "text_blocks": 1274,
+      "images": 78,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XT3271",
+      "type": "充电耐久",
+      "tables": 26,
+      "text_blocks": 699,
+      "images": 130,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "resistance_mohm",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XT3271",
+      "type": "充电耐久",
+      "tables": 30,
+      "text_blocks": 853,
+      "images": 127,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "resistance_mohm",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XU0931",
+      "type": "放电耐久",
+      "tables": 10,
+      "text_blocks": 153,
+      "images": 40,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XR9531",
+      "type": "环境振动",
+      "tables": 72,
+      "text_blocks": 1403,
+      "images": 271,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "leakage",
+        "resistance_gohm",
+        "resistance_mohm",
+        "pressure",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XR9531(leg6)",
+      "type": "放电耐久",
+      "tables": 44,
+      "text_blocks": 853,
+      "images": 97,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XR6681",
+      "type": "腐蚀试验",
+      "tables": 6,
+      "text_blocks": 106,
+      "images": 31,
+      "numerical_types": [
+        "temperature",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX3XS3501",
+      "type": "环境振动",
+      "tables": 26,
+      "text_blocks": 691,
+      "images": 134,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "leakage",
+        "pressure",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX4XS3501",
+      "type": "环境振动",
+      "tables": 24,
+      "text_blocks": 638,
+      "images": 130,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "leakage",
+        "pressure",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XR6682",
+      "type": "放电耐久",
+      "tables": 23,
+      "text_blocks": 567,
+      "images": 84,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XT3371",
+      "type": "充电耐久",
+      "tables": 6,
+      "text_blocks": 137,
+      "images": 37,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "time_hours",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XT3381",
+      "type": "AC源适应性",
+      "tables": 89,
+      "text_blocks": 2644,
+      "images": 193,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "time_minutes",
+        "cycles",
+        "percentage",
+        "waveform_country",
+        "status_level"
+      ]
+    },
+    {
+      "id": "QA24XX1XT3391",
+      "type": "温度循环",
+      "tables": 31,
+      "text_blocks": 410,
+      "images": 141,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "resistance_mohm",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XU5381",
+      "type": "充电耐久",
+      "tables": 6,
+      "text_blocks": 155,
+      "images": 53,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XU5381",
+      "type": "放电耐久",
+      "tables": 6,
+      "text_blocks": 159,
+      "images": 53,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XV7801",
+      "type": "放电耐久",
+      "tables": 25,
+      "text_blocks": 457,
+      "images": 139,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XV7801",
+      "type": "功率温度交变",
+      "tables": 8,
+      "text_blocks": 174,
+      "images": 52,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "power_kw",
+        "power_w",
+        "time_minutes",
+        "cycles",
+        "percentage",
+        "status_level"
+      ]
+    },
+    {
+      "id": "QA24XX2XR3571",
+      "type": "腐蚀试验",
+      "tables": 6,
+      "text_blocks": 135,
+      "images": 61,
+      "numerical_types": [
+        "temperature",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XU9781",
+      "type": "充电耐久",
+      "tables": 33,
+      "text_blocks": 449,
+      "images": 71,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "frequency",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XU9781",
+      "type": "放电耐久",
+      "tables": 33,
+      "text_blocks": 447,
+      "images": 71,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "time_hours",
+        "time_minutes",
+        "frequency",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX3XU9781",
+      "type": "放电耐久",
+      "tables": 33,
+      "text_blocks": 448,
+      "images": 71,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "frequency",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX4XU9781",
+      "type": "放电耐久",
+      "tables": 96,
+      "text_blocks": 1224,
+      "images": 140,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX5XU9781",
+      "type": "充电耐久",
+      "tables": 114,
+      "text_blocks": 2975,
+      "images": 217,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "percentage",
+        "waveform_country",
+        "status_level"
+      ]
+    },
+    {
+      "id": "QA24XX6XU9781",
+      "type": "功率温度交变",
+      "tables": 32,
+      "text_blocks": 431,
+      "images": 59,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "power_kw",
+        "power_kva",
+        "time_hours",
+        "time_minutes",
+        "frequency",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XV9611",
+      "type": "放电耐久",
+      "tables": 179,
+      "text_blocks": 2189,
+      "images": 148,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "voltage_range",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "percentage",
+        "status_level"
+      ]
+    },
+    {
+      "id": "QA24XX2XV9611",
+      "type": "电性能",
+      "tables": 9,
+      "text_blocks": 170,
+      "images": 51,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "current",
+        "power_w",
+        "frequency",
+        "percentage",
+        "status_level"
+      ]
+    },
+    {
+      "id": "QA24XX4XT5151",
+      "type": "充电耐久",
+      "tables": 204,
+      "text_blocks": 4795,
+      "images": 207,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "voltage_range",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XT5161",
+      "type": "放电耐久",
+      "tables": 16,
+      "text_blocks": 393,
+      "images": 72,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "percentage",
+        "fault_codes"
+      ]
+    },
+    {
+      "id": "QA24XX1XT5161",
+      "type": "放电耐久",
+      "tables": 38,
+      "text_blocks": 709,
+      "images": 106,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX3XV1781",
+      "type": "放电耐久",
+      "tables": 15,
+      "text_blocks": 353,
+      "images": 61,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX2XV1781",
+      "type": "放电耐久",
+      "tables": 21,
+      "text_blocks": 342,
+      "images": 82,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX1XW9981",
+      "type": "放电耐久",
+      "tables": 24,
+      "text_blocks": 512,
+      "images": 104,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX6XW9981",
+      "type": "腐蚀试验",
+      "tables": 8,
+      "text_blocks": 153,
+      "images": 77,
+      "numerical_types": [
+        "temperature",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX4XW9982",
+      "type": "环境振动",
+      "tables": 29,
+      "text_blocks": 450,
+      "images": 150,
+      "numerical_types": [
+        "temperature",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "frequency",
+        "acceleration",
+        "leakage",
+        "resistance_gohm",
+        "resistance_mohm",
+        "pressure",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA24XX3XW9981",
+      "type": "充电耐久",
+      "tables": 12,
+      "text_blocks": 295,
+      "images": 130,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX1XP3531",
+      "type": "放电耐久",
+      "tables": 27,
+      "text_blocks": 488,
+      "images": 159,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "resistance_gohm",
+        "resistance_mohm",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX2XP3531",
+      "type": "放电耐久",
+      "tables": 18,
+      "text_blocks": 495,
+      "images": 60,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "time_hours",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX3XP3531",
+      "type": "充电耐久",
+      "tables": 6,
+      "text_blocks": 140,
+      "images": 38,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "time_hours",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX5XP3531",
+      "type": "放电耐久",
+      "tables": 16,
+      "text_blocks": 345,
+      "images": 63,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX4XP3531",
+      "type": "AC源适应性",
+      "tables": 50,
+      "text_blocks": 1695,
+      "images": 114,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "percentage",
+        "waveform_country"
+      ]
+    },
+    {
+      "id": "QA25XX7XP3531",
+      "type": "电性能",
+      "tables": 103,
+      "text_blocks": 1118,
+      "images": 110,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "frequency",
+        "percentage",
+        "status_level"
+      ]
+    },
+    {
+      "id": "QA25XX2XR1801",
+      "type": "放电耐久",
+      "tables": 19,
+      "text_blocks": 366,
+      "images": 75,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "time_minutes",
+        "cycles",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX1XR1801",
+      "type": "充电耐久",
+      "tables": 12,
+      "text_blocks": 297,
+      "images": 46,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "frequency",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX1XN6851",
+      "type": "放电耐久",
+      "tables": 19,
+      "text_blocks": 572,
+      "images": 66,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "voltage",
+        "current",
+        "power_kw",
+        "power_kva",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX2XN6851",
+      "type": "放电耐久",
+      "tables": 11,
+      "text_blocks": 220,
+      "images": 50,
+      "numerical_types": [
+        "temperature",
+        "voltage",
+        "power_kw",
+        "power_kva",
+        "percentage"
+      ]
+    },
+    {
+      "id": "QA25XX1XU7291",
+      "type": "环境振动",
+      "tables": 16,
+      "text_blocks": 266,
+      "images": 106,
+      "numerical_types": [
+        "temperature",
+        "temperature_range",
+        "power_w",
+        "time_hours",
+        "time_minutes",
+        "cycles",
+        "resistance_gohm",
+        "resistance_mohm",
+        "percentage"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "version": "1.0-kb5",
+    "generatedAt": "2025-04-02T10:00:00.000Z",
+    "description": "基于5份代表报告的可靠性数据：环境、耐久、腐蚀",
+    "totalReports": 5,
+    "sources": [
+      "QA24XX1XV9611 (electrical_full)",
+      "QA24XX5XU9781 (source_adaptation)",
+      "QA25XX1XP3531 (environmental)",
+      "QA24XX3XS3501 (endurance_obc)",
+      "QA24XX2XR6681 (corrosion)"
+    ]
+  },
+  "summary": {
+    "environmentalReports": 1,
+    "enduranceReports": 1,
+    "corrosionReports": 1,
+    "electricalReports": 2,
+    "totalTestItems": 15,
+    "totalEnduranceHours": 2000,
+    "totalCorrosionWeeks": 6,
+    "passRate": "100%"
+  },
+  "environmental": {
+    "reports": [
+      {
+        "reportId": "QA25XX1XP3531",
+        "model": "VRZKNE042BD02",
+        "project": "NCE21",
+        "stage": "PV",
+        "projectName": "CX1E",
+        "testDate": "2025-04-16",
+        "testPeriod": "2025-04-18 至 2025-05-12",
+        "testItems": [
+          { "name": "温度湿度组合循环", "result": "符合", "grade": "A" },
+          { "name": "低温工作试验", "result": "符合", "grade": "A" },
+          { "name": "低温储存", "result": "符合", "grade": "A" },
+          { "name": "电位均衡和接地保护", "result": "符合", "grade": "A" },
+          { "name": "稳态湿热", "result": "符合", "grade": "A" },
+          { "name": "接触电流", "result": "符合", "grade": "A" },
+          { "name": "凝露", "result": "符合", "grade": "A" },
+          { "name": "绝缘", "result": "符合", "grade": "A" },
+          { "name": "耐电压", "result": "符合", "grade": "A" }
+        ],
+        "conditions": {
+          "temperatureHumidityCycle": {
+            "upperTemp": 62,
+            "upperHumidity": 93,
+            "lowerTemp": -10,
+            "totalCycles": 10,
+            "note": "第1~5循环含低温段，第6~10循环不含低温段"
+          },
+          "steadyHumidity": {
+            "temperature": 85,
+            "humidity": 93,
+            "durationDays": 21
+          },
+          "lowTemperatureOperation": {
+            "condition": "样品在低温环境下满载运行5分钟",
+            "result": "功能状态A级"
+          }
+        },
+        "sampleCount": 3,
+        "groundingTestPointsPerSample": 6,
+        "judgment": "所有环境可靠性项目均符合 NCE21-PV leg2 温湿度组合循环 试验大纲要求，功能状态等级A级。"
+      }
+    ]
+  },
+  "endurance": {
+    "reports": [
+      {
+        "reportId": "QA24XX3XS3501",
+        "model": "VRZKNE433DC21",
+        "project": "NCE13",
+        "stage": "ECV",
+        "projectName": "CX1E-EU",
+        "testDate": "2024-07-19",
+        "testPeriod": "2024-07-20 至 2024-10-28",
+        "testItems": ["OBC耐久", "腔体气密性", "F2测试(试验前后)", "F3中间检查"],
+        "parameters": {
+          "totalDurationHours": 2000,
+          "cyclesPerCondition": 138,
+          "conditionCount": 4,
+          "sampleCount": 3
+        },
+        "schedule": [
+          { "phase": "F2试验前测试", "start": "2024-07-20", "end": "2024-07-24", "days": 5 },
+          { "phase": "OBC耐久2000h", "start": "2024-07-25", "end": "2024-10-21", "days": 89 },
+          { "phase": "F3中间检查", "start": "2024-10-22", "end": "2024-10-23", "days": 2 },
+          { "phase": "F2试验后测试", "start": "2024-10-23", "end": "2024-10-28", "days": 6 }
+        ],
+        "parameterTable": [
+          { "mode": "OBC 265VAC", "voltage": 265, "frequency": 845, "power": 20600, "duration": 6600, "current": 13.8, "maxCurrent": 218, "cycles": 10 },
+          { "mode": "OBC 85VAC", "voltage": 85, "frequency": 845, "power": null, "duration": 1264, "current": 13.8, "maxCurrent": 14.5, "cycles": 10 },
+          { "mode": "OBC 173VAC", "voltage": 173, "frequency": 845, "power": 15400, "duration": null, "current": 13.8, "maxCurrent": 14.5, "cycles": 10 },
+          { "mode": "放电 455V", "voltage": 455, "frequency": 220, "power": null, "duration": 2000, "current": 13.8, "maxCurrent": 218, "cycles": 10 },
+          { "mode": "放电 860V", "voltage": 860, "frequency": 220, "power": null, "duration": 2000, "current": 13.8, "maxCurrent": 218, "cycles": 10 }
+        ],
+        "judgment": "OBC耐久2000h试验符合 NCE13-ECV试验大纲-leg5F2+OBC耐久+腔体气密性+F2新标准 要求。"
+      }
+    ]
+  },
+  "corrosion": {
+    "reports": [
+      {
+        "reportId": "QA24XX2XR6681",
+        "model": "VRZKNE433DC21",
+        "project": "NCE13",
+        "stage": "ECV",
+        "projectName": "CX1E-EU",
+        "testDate": "2024-07-15",
+        "testPeriod": "2024-07-22 至 2024-09-06",
+        "durationWeeks": 6,
+        "testMethodStandard": "Q/JL J160003-2019",
+        "judgmentStandard": "Q/JLY J7111351B",
+        "externalLab": "必维诚硕科技（上海）有限公司",
+        "sampleCount": 3,
+        "sampleResults": [
+          { "sample": "1#", "result": "符合" },
+          { "sample": "2#", "result": "符合" },
+          { "sample": "3#", "result": "符合" }
+        ],
+        "schedule": [
+          { "week": 1, "period": "2024-07-22 ~ 2024-07-29", "phase": "工作日循环+周末循环" },
+          { "week": 2, "period": "2024-07-29 ~ 2024-08-05", "phase": "工作日循环+周末循环" },
+          { "week": 3, "period": "2024-08-05 ~ 2024-08-12", "phase": "工作日循环+周末循环" },
+          { "week": 4, "period": "2024-08-12 ~ 2024-08-19", "phase": "工作日循环+周末循环" },
+          { "week": 5, "period": "2024-08-19 ~ 2024-08-26", "phase": "工作日循环+周末循环" },
+          { "week": 6, "period": "2024-08-26 ~ 2024-09-02", "phase": "工作日循环+周末循环" }
+        ],
+        "judgment": "加速腐蚀试验符合《加速腐蚀》要求，满足 Q/JLY J7111351B 的判定标准。"
+      }
+    ]
+  }
+}

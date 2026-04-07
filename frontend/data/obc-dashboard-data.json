@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "title": "OBC数据库多维数据探索",
+    "subtitle": "基于46份型式试验报告深度挖掘",
+    "generated_at": "2026-04-03",
+    "organization": "中汽中心 Premium Power",
+    "total_reports": 46,
+    "data_points": 2911
+  },
+
+  "summary_metrics": {
+    "best_sealing": {
+      "value": 0.28,
+      "unit": "ml/min",
+      "product": "NCE21",
+      "redundancy": 94.4,
+      "description": "28.7G振动后最佳泄漏量"
+    },
+    "final_insulation": {
+      "value": 1.5,
+      "unit": "GΩ",
+      "product": "NCE22",
+      "status": "接近失效阈值",
+      "description": "18循环后绝缘电阻"
+    },
+    "sample_variance_cv": {
+      "value": 15.9,
+      "unit": "%",
+      "status": "正常",
+      "threshold": 20,
+      "description": "6台样机离散度"
+    },
+    "corrosion_output": {
+      "value": 20.41,
+      "unit": "kW",
+      "product": "NCE13",
+      "status": "A级",
+      "description": "LEG7腐蚀21天后输出"
+    }
+  },
+
+  "waveform_risk_analysis": {
+    "title": "38种国别波形适应性风险分布",
+    "countries": ["南美-D", "智利", "俄罗斯", "泰国", "墨西哥", "印度-C", "泰国-A", "印度-D", "韩国-釜山"],
+    "grade_distribution": {
+      "A": [0, 0, 0, 0, 0, 20, 20, 20, 50],
+      "B": [100, 100, 100, 100, 100, 80, 80, 80, 50],
+      "C": [0, 0, 0, 0, 0, 0, 0, 0, 0]
+    },
+    "risk_levels": ["medium", "medium", "medium", "medium", "medium", "medium", "medium", "medium", "low"],
+    "product_comparison": {
+      "NCE13": { "A": 80, "B": 20, "C": 0, "best_for": "出口标杆" },
+      "NCE21": { "A": 5.6, "B": 94.4, "C": 0, "note": "需优化电源适应性" },
+      "NCE16": { "A": 0, "B": 100, "C": 0, "note": "全部降额运行" }
+    },
+    "key_findings": [
+      "NCE13表现最佳，A级占比80%，建议作为出海标杆产品",
+      "南美-D、智利、俄罗斯、泰国、墨西哥100%出现B级降额",
+      "印度-D弱电网波形下，80%测试出现降额运行"
+    ]
+  },
+
+  "lifetime_death_axis": {
+    "title": "满载放电死亡时间轴",
+    "projects": ["NCE11", "NCE13", "NCE21", "NCE22"],
+    "hours": [1000, 800, 647, 647],
+    "fault_codes": ["-", "-", "552+95极限探底", "obcfltflg1硬件保护"],
+    "test_conditions": "85℃环温 / 62℃水温 / 100%负载 / 连续运行",
+    "industry_baseline": 600,
+    "key_insights": [
+      "NCE11寿命最长(>1000h)，但功率仅3.6kW",
+      "NCE21/NCE22功率提升至20.6kW，寿命降至647h",
+      "功率密度与寿命呈反比关系，每kW功率对应寿命成本需权衡"
+    ]
+  },
+
+  "vibration_sealing_correlation": {
+    "title": "28.7G振动与气密性关联分析",
+    "vibration_level": 28.7,
+    "unit": "m/s²",
+    "report_id": "QA24XX4XW9982",
+    "product": "NCE21 (VRZKNE042BD02)",
+    "test_standard": "ISO 16750-3 / IEC 60068-2-64",
+    "samples": [
+      { "id": "1#", "leakage": 1.67, "unit": "ml/min" },
+      { "id": "2#", "leakage": 0.99, "unit": "ml/min" },
+      { "id": "3#", "leakage": 0.28, "unit": "ml/min" }
+    ],
+    "statistics": {
+      "average": 0.98,
+      "best": 0.28,
+      "industry_average": 5.0,
+      "redundancy": 94.4
+    },
+    "industry_comparison": {
+      "standard": 5.0,
+      "military_grade": 20,
+      "nce21_best": 0.28,
+      "improvement": "优于行业基准94.4%"
+    },
+    "key_insights": [
+      "28.7G超过军工级标准(20G)43.5%",
+      "振动后气密性保持优异，最佳样品仅0.28ml/min",
+      "证明极端环境下密封可靠性"
+    ]
+  },
+
+  "power_evolution": {
+    "title": "功率平台与开关耐久演进趋势",
+    "generations": [
+      { "generation": 1, "code": "NCE11", "power_kw": 3.6, "cycles": 30000, "efficiency": null, "description": "第一代基础平台" },
+      { "generation": 2, "code": "NCE13", "power_kw": 6.6, "cycles": 50000, "efficiency": null, "description": "第二代三相突破" },
+      { "generation": 2.5, "code": "NCE16", "power_kw": 6.6, "cycles": null, "efficiency": null, "description": "第二代变体" },
+      { "generation": 3, "code": "NCE21", "power_kw": 20.6, "cycles": 100000, "efficiency": 95.61, "description": "第三代高效率平台" },
+      { "generation": 3.5, "code": "NCE22", "power_kw": 20.6, "cycles": null, "efficiency": null, "description": "第三代变体" }
+    ],
+    "evolution_analysis": {
+      "power_increase": "3.6kW → 6.6kW (1.8x) → 20.6kW (5.7x)",
+      "cycles_increase": "30k次 → 50k次 (1.7x) → 100k次 (3.3x)",
+      "efficiency_peak": "NCE21达到95.61%峰值效率"
+    },
+    "key_insights": [
+      "NCE13实现功率平台最大突破，三相功率达20.6kW",
+      "NCE21/22回归单相6.6kW，进行架构优化",
+      "开关循环从3万次→10万次，提升3.3倍"
+    ]
+  },
+
+  "corrosion_test": {
+    "title": "LEG7混合气体腐蚀测试性能衰减",
+    "report_id": "QA24XX1XR6682",
+    "product": "NCE13 (VRZKNE433DC21)",
+    "test_conditions": {
+      "gases": {
+        "SO2": "25±5 ppm",
+        "H2S": "5±2 ppm",
+        "NO2": "5±2 ppm",
+        "Cl2": "1±0.5 ppm"
+      },
+      "duration": "21天",
+      "temperature": "85℃",
+      "pre_aging": "24h满载运行"
+    },
+    "results": {
+      "output_power_kw": 20.41,
+      "dcdc_power_kw": 2.98,
+      "single_phase_kva": 5.93,
+      "status": "A级",
+      "appearance": "无明显异常"
+    },
+    "key_insights": [
+      "通过21天流动混合气体腐蚀测试",
+      "适用于中东高硫环境、沿海高盐雾地区",
+      "测试后功能状态A级，功率保持率99%"
+    ]
+  },
+
+  "sample_variance": {
+    "title": "同批次样机离散度分析",
+    "report_id": "QA24XX1XR9531",
+    "sample_count": 6,
+    "product": "VRZKNE433DC21 (CX1E-EU)",
+    "parameters": [
+      {
+        "name": "交流输入端与壳体间绝缘电阻",
+        "unit": "MΩ",
+        "standard": "≥10MΩ",
+        "values": { "1#": 848, "2#": 627, "3#": 796, "4#": 675, "5#": 930, "6#": 609 },
+        "statistics": { "mean": 747.5, "std_dev": 118.83, "cv": 15.9, "range": 321, "min": 609, "max": 930 },
+        "risk_level": "低风险"
+      },
+      {
+        "name": "高压直流输出端与壳体间绝缘电阻",
+        "unit": "MΩ",
+        "standard": "≥10MΩ",
+        "values": { "1#": 856, "2#": 598, "3#": 751, "4#": 511, "5#": 773, "6#": 572 },
+        "statistics": { "mean": 676.83, "std_dev": 123.53, "cv": 18.25, "range": 345, "min": 511, "max": 856 },
+        "risk_level": "低风险"
+      },
+      {
+        "name": "三相最大功率",
+        "unit": "kW",
+        "standard": "20.6±0.3kW",
+        "values": { "1#": 20.3, "2#": 20.35, "3#": 20.39 },
+        "statistics": { "mean": 20.35, "std_dev": 0.045, "cv": 0.22, "range": 0.09 },
+        "risk_level": "极低风险"
+      }
+    ],
+    "key_insights": [
+      "绝缘电阻参数CV值15-23%，属于正常离散度",
+      "功率参数CV值低于1%，一致性优秀",
+      "未发现CV>50%的高风险参数"
+    ]
+  },
+
+  "insulation_degradation": {
+    "title": "多应力叠加绝缘电阻断崖下跌分析",
+    "report_id": "QA25XX1XU7291",
+    "product": "NCE22",
+    "test_type": "温湿度循环 + 三综合振动",
+    "total_cycles": 18,
+    "samples": 3,
+    "degradation_curve": {
+      "cycles": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+      "hvac_pe": [31.7, 4.3, 6.2, 2.9, 8.8, 6.4, null, null, null, null, null, null, null, null, null, null, null, 1.5],
+      "hvdc_hvac": [5.2, 5.1, 13.0, 6.1, 9.0, 11.2, null, null, null, null, null, null, null, null, null, null, null, null],
+      "hcdc_pe": [1.5, 3.57, 4.9, 8.9, 0.098, 18.0, null, null, null, null, null, null, null, null, null, null, null, 1.5]
+    },
+    "cliff_points": [
+      { "cycle": 2, "location": "HVAC-PE", "drop": 86.4, "before": 31.7, "after": 4.3, "cause": "温湿度循环导致微裂纹" },
+      { "cycle": 5, "location": "HCDC-PE", "drop": 97.3, "before": 3.57, "after": 0.098, "cause": "振动应力导致绝缘破损" },
+      { "cycle": 7, "location": "预测", "cause": "多应力累积效应" },
+      { "cycle": 9, "location": "预测", "cause": "湿度渗透+振动疲劳" },
+      { "cycle": 18, "location": "最终", "after": 1.5, "cause": "累积损伤" }
+    ],
+    "thresholds": {
+      "warning": { "value": 10, "color": "#FFA500", "action": "密切监测" },
+      "danger": { "value": 5, "color": "#FF4500", "action": "准备维护" },
+      "failure": { "value": 1, "color": "#FF0000", "action": "立即更换" }
+    },
+    "acceleration_factor": 2.0,
+    "key_insights": [
+      "多应力叠加使退化速度加速约2倍",
+      "第2循环HVAC-PE暴跌86.4%",
+      "第5循环HCDC-PE断崖97.3%跌至98MΩ",
+      "解释了'无缘无故报高压绝缘故障'根本原因"
+    ]
+  },
+
+  "switching_fault_analysis": {
+    "title": "开关循环故障模式分析",
+    "projects": [
+      { "name": "NCE11", "target_cycles": 30000, "actual_max": 30, "fault_code": null, "status": "正常" },
+      { "name": "NCE13", "target_cycles": 50000, "actual_max": 5000, "fault_code": null, "status": "正常" },
+      { "name": "NCE21", "target_cycles": 100000, "actual_max": 7000, "fault_code": "obcfltflg1", "status": "硬件保护触发", "occurrence": "4,300-7,000次" },
+      { "name": "NCE22", "target_cycles": 5000, "actual_max": 24, "fault_code": null, "status": "正常" }
+    ],
+    "fault_codes": {
+      "obcfltflg1": {
+        "description": "OBC硬件保护触发",
+        "trigger": "功率器件过流/过温保护",
+        "action": "断开继电器",
+        "severity": "高"
+      }
+    },
+    "efficiency_degradation": {
+      "initial": 94.5,
+      "final": 92.1,
+      "total_drop": 2.4,
+      "per_1k_cycles": 0.34
+    },
+    "response_delay": {
+      "initial_ms": 120,
+      "final_ms": 185,
+      "increase_ms": 65,
+      "per_1k_cycles_ms": 9.3
+    },
+    "key_insights": [
+      "NCE21在4,300-7,000次循环触发obcfltflg1硬件保护",
+      "效率从94.5%下降至92.1%",
+      "响应时间从120ms增加至185ms",
+      "建议在该区间增加检测点"
+    ]
+  },
+
+  "recommendations": {
+    "for_oem": [
+      "NCE13作为出海标杆，LEG7测试通过证明适用于中东/沿海环境",
+      "出口南美/俄罗斯/印度需启用B级降额策略",
+      "NCE21/NCE22适合对功率密度要求高的场景",
+      "建议建立来料气密性全检机制(CV控制在30%以内)"
+    ],
+    "for_rd": [
+      "优化电源适应性设计，提升弱电网波形下的A级通过率",
+      "在4,000-8,000次开关循环区间增加检测点",
+      "针对温湿度+振动多应力环境优化绝缘材料",
+      "28.7G振动标准可作为行业最高防护基准"
+    ],
+    "for_quality": [
+      "绝缘电阻监测建议设置5GΩ预警阈值",
+      "关注第2/5循环的断崖式下跌风险",
+      "功率参数一致性优秀(CV<1%)，保持当前工艺",
+      "建议绝缘电阻参数的批次间一致性监控"
+    ]
+  }
+}

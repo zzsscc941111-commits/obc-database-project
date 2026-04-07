@@ -1,0 +1,1397 @@
+{
+  "metadata": {
+    "generatedAt": "2026-04-01T06:44:26.179Z",
+    "totalReports": 8,
+    "analyzedReports": 8,
+    "version": "3.0"
+  },
+  "summary": {
+    "byProduct": {
+      "NCE13": [
+        {
+          "fileName": "QA24XX1XT3381.pdf",
+          "filePath": "NCE13/SPTA_186_202408220015-NCE13-leg6-3AC源适应性-结算材料/QA24XX1XT3381.pdf",
+          "product": "NCE13",
+          "stage": "PV",
+          "testName": "AC源适应性",
+          "productInfo": {
+            "model": "VRZKNE433DC21",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX1XT3381",
+            "testDate": "2024 \t年 \t11 \t月 \t15 \t日",
+            "project": "CX1E-EU",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [
+              "检验依据",
+              "样品情况",
+              "检验项目及分组"
+            ],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 93852,
+          "analyzedAt": "2026-04-01T06:44:21.860Z"
+        }
+      ],
+      "NCE16": [
+        {
+          "fileName": "QA24XX5XU9781.pdf",
+          "filePath": "NCE16/SPTA_186_202410300008-NCE16-验证试验-源适应性-结算材料/QA24XX5XU9781.pdf",
+          "product": "NCE16",
+          "stage": "SOP",
+          "testName": "源适应性验证",
+          "productInfo": {
+            "model": "VRI223B900017B",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX5XU9781",
+            "testDate": "2024 \t年 \t12 \t月 \t16 \t日",
+            "project": "——",
+            "stage": "SOP"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 105738,
+          "analyzedAt": "2026-04-01T06:44:22.747Z"
+        },
+        {
+          "fileName": "QA24XX1XV9611.pdf",
+          "filePath": "NCE16/SPTA_186_202411290006-NCE16-SOP-充电逆变DCDC电性能-结算材料/QA24XX1XV9611.pdf",
+          "product": "NCE16",
+          "stage": "SOP",
+          "testName": "充电逆变DCDC电性能",
+          "productInfo": {
+            "model": "VRI223B900017A",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX1XV9611",
+            "testDate": "2024 \t年 \t12 \t月 \t31 \t日",
+            "project": "——",
+            "stage": "SOP"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "设置三",
+              "设置三",
+              "在 额 定 输 入 电 压 及",
+              "在额定输入条件下，",
+              "当 \tOBC \t单相输入电",
+              "额定输入电压，额定输",
+              "在整个生命周期内，",
+              "静",
+              "换高压电池或者维修整车",
+              "在逆变放电 \tAC \t输出端 \tL \t线",
+              "OBC \t在放电过程中检测到",
+              "OBC \t输出的波形应该与电网要",
+              "持 续 放 电 功 率 为 单 \t相",
+              "在输入电压 \t300-480VDC",
+              "在输入直流电压 在允许的范",
+              "逆变输出带非阻 性负载时输",
+              "在放电模式启动前，输出交流短路时，",
+              "当 \tOBC \t输入电压小于 \t240VDC",
+              "当 \tOBC \t输出电流大于保护阈",
+              "额定输入电压，额定输出负载",
+              "在检测到 \tV2L \t放电枪时，最大",
+              "OBC \t在放电过程中检测",
+              "额定负载运行时，逆变输",
+              "额定负载运行时，逆变输",
+              "开启 \tDCDC，调节负载",
+              "输 \t入 \t电 \t压 \t范 \t围",
+              "额定输出功率：3kW。",
+              "1、在额定电压输入、额定电压",
+              "标称输入电压范围，额定输出",
+              "分 别 调 节 输 入 电 压 \t为",
+              "分 别 调 节 输 入 电 压 \t为",
+              "分 别 调 节 输 入 电 压 \t为",
+              "在 整 个 生 命 周 期 内 ，",
+              "分 别 调 节 输 入 电 压 \t为",
+              "在 整 个 生 命 周 期 内 ，",
+              "<20A，精度应在±1.5A",
+              "电子负载设置为恒阻负载模式。",
+              "输出电压峰峰值",
+              "调节高压直流源电压，使 \tDC/DC \t输入",
+              "当 \tDCDC \t输入电压大于 \t510VDC \t时，",
+              "调节高压直流源电压，使 \tDC/DC \t输入",
+              "当 \tDCDC \t输入电压小于 \t240VDC \t时，",
+              "在 额 定 输 入 电 压 下 ， 带 轻 载",
+              "当 \tDCDC \t输出电压大 于 \t17.5VDC",
+              "将 电 子 负 载 设 置 在 \tCR \t模 式 ， \t使",
+              "DC/DC \t输出电流大于过流保护值",
+              "当 \tDCDC \t启动前输出短路时，通电",
+              "当 \tDCDC \t启动前输出短路时，通电",
+              "DCDC \t温度采样点温度超过过温保护",
+              "为防止水温、内部器件等温度异常导",
+              "DC/DC \t变换器在输入或者输出发生",
+              "输入电压设定为 \t400VDC,负载为满",
+              "输出电压从 \t10%上升到 \t90%所用时间",
+              "输入电压设定为 \t400VDC,负载为满",
+              "开关机响应时间≤1 \t秒。",
+              "动态响应时间＜5ms。",
+              "用继电器连接 \tDCDC \t的输出端与负",
+              "DCDC \t不可以",
+              "交流电网供电的车载充电机应能承受电网故障导致电压暂降和短时中断抗扰度，试验参考 \tGB/T",
+              "模拟正常工作状态，将 \tLED \t驱动输出接口与 \tLED \t灯相连，用示波器记录驱动电压、电流波形。"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 82161,
+          "analyzedAt": "2026-04-01T06:44:23.762Z"
+        },
+        {
+          "fileName": "QA24XX2XV9611.pdf",
+          "filePath": "NCE16/SPTA_186_202412190002-NCE16-SOP-电性能三项测试/QA24XX2XV9611.pdf",
+          "product": "NCE16",
+          "stage": "SOP",
+          "testName": "电性能三项测试",
+          "productInfo": {
+            "model": "VRI223B900017A",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX2XV9611",
+            "testDate": "2024 \t年 \t12 \t月 \t31 \t日",
+            "project": "——",
+            "stage": "SOP"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "在额定电压输入、额定电压",
+              "负载 \t10%的效率应不低于"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 6108,
+          "analyzedAt": "2026-04-01T06:44:23.854Z"
+        },
+        {
+          "fileName": "QA24XX4XT5151.pdf",
+          "filePath": "NCE16/SPTA_256_202409120001-NCE16-SOP-电性能等-结算材料/QA24XX4XT5151.pdf",
+          "product": "NCE16",
+          "stage": "TEST",
+          "testName": "电性能等",
+          "productInfo": {
+            "model": "PRODUCT",
+            "productName": "PRODUCT \tNAME",
+            "project": "VEHICLE \tPROJECT ----",
+            "stage": "TEST"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "设",
+              "在未接入电池前，在",
+              "静态电",
+              "具备逆变输出具有短时过",
+              "CP \t发 送 需 遵 \t循",
+              "交流电网供电的车载充电机应能承受电网故障导致电压暂降和短时中断抗扰度，试验参考 \tGB/T",
+              "模拟正常工作状态，将 \tLED \t驱动输出接口与 \tLED \t灯相连，用示波器记录驱动电压、电流波形。"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 201644,
+          "analyzedAt": "2026-04-01T06:44:25.096Z"
+        }
+      ],
+      "NCE21": [
+        {
+          "fileName": "QA25XX4XP3531.pdf",
+          "filePath": "NCE21/SPTA_186_202504140014-NCE21-PV-leg6AC源适应性/QA25XX4XP3531.pdf",
+          "product": "NCE21",
+          "stage": "PV",
+          "testName": "AC源适应性",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA25XX4XP3531",
+            "testDate": "2025 \t年 \t05 \t月 \t30 \t日",
+            "project": "CX1E",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 41856,
+          "analyzedAt": "2026-04-01T06:44:25.544Z"
+        },
+        {
+          "fileName": "QA25XX7XP3531.pdf",
+          "filePath": "NCE21/SPTA_186_202504300016-NCE21-PV-OBC DCDC 逆变电性能试验-结算材料/QA25XX7XP3531.pdf",
+          "product": "NCE21",
+          "stage": "PV",
+          "testName": "OBC DCDC 逆变电性能",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA25XX7XP3531",
+            "testDate": "2025 \t年 \t06 \t月 \t17 \t日",
+            "project": "CX1E",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "OBC \t工作模式 \t3.2",
+              "OBC \t工作模式 \t3.2",
+              "OBC \t工作模式 \t3.2",
+              "当 \tOBC \t单相输入电压（相电压）",
+              "当 \tOBC \t单相输入电压（相电压）",
+              "OBC \t工作模式 \t3.2",
+              "输出电流上升斜率应",
+              "静态电流≤0.1mA",
+              "OBC \t工作模式 \t3.2",
+              "当高压继电器断开，高压系统的电压需要",
+              "OBC \t工作模式 \t3.2",
+              "OBC \t工作模式 \t3.2",
+              "功能状态应符合 \tISO \t16750-1-2023 \t定义",
+              "跌落电压等级 \t80%条件的功",
+              "满足持续放电功率为单相",
+              "在输入电压 \t570~915Vdc \t范围",
+              "在输入直流电压在允许的范围",
+              "逆变输出带非阻性负载时",
+              "具备逆变输出具有短时过",
+              "OBC \t的绝缘电阻过低时，应禁止开机或关",
+              "在放电模式启动前，输出交流短路时，通",
+              "当 \tOBC \t输入电压小于 \t520±10VDC \t时，OBC",
+              "OBC3.3-1 \t车外",
+              "在完整的放电过程中，OBC",
+              "OBC \t3.3-1 \t车外",
+              "额定负载运行时，逆变输",
+              "DCDC3.3",
+              "输入电压范围：",
+              "DCDC3.3",
+              "在输出电压：9-16V，",
+              "DCDC \t工作模式 \t3.3",
+              "额定输出电流：",
+              "额定输出功率：3.6KW",
+              "DCDC \t工作模式 \t3.3",
+              "DCDC \t工作模式 \t3.3",
+              "在整个生命周期内，DCDC",
+              "DCDC3.3",
+              "在整个生命周期内，DCDC",
+              "DCDC \t工作模式 \t3.3",
+              "在整个生命周期内，DCDC",
+              "DCDC3.3",
+              "在整个生命周期内，DCDC",
+              "<20A，精度应在±1.5A \t以内。",
+              "DCDC3.3",
+              "在全范围输",
+              "DCDC3.3",
+              "当 \tDCDC \t输入电压大于",
+              "DCDC3.3",
+              "当 \tDCDC \t输入电压小于",
+              "DCDC \t工作模式 \t3.1",
+              "当 \tDCDC \t输出电压大于 \t16.5±0.5Vdc \t时，DCDC",
+              "DCDC3.3",
+              "当 \tDCDC \t输出电压小于 \t8±0.5Vdc \t时，DCDC \t应",
+              "DCDC3.3",
+              "DC/DC \t输出电流大于过流保护值 \t268A±5A \t时，",
+              "DCDC3.3",
+              "当 \tDCDC \t启动前输出短路时，通电后应不启动；",
+              "DCDC3.3",
+              "为防止水温、内部器件等温度异常导致产品永久性",
+              "DCDC3.3",
+              "DC/DC \t变换器在输入或者输出发生跃变时，输出",
+              "DCDC \t工作模式 \t3.3",
+              "输出电压从 \t10%上升到 \t90%所用时间≤300ms。",
+              "DCDC3.3",
+              "开关机响应时间≤1S",
+              "动态响应时间＜5ms",
+              "静态电流≤0.1mA",
+              "DCDC \t3.3",
+              "DCDC \t不可以损坏"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": [
+                {
+                  "loadPercentage": 5,
+                  "efficiency": 86
+                },
+                {
+                  "loadPercentage": 10,
+                  "efficiency": 91
+                },
+                {
+                  "loadPercentage": 25,
+                  "efficiency": 96.75
+                },
+                {
+                  "loadPercentage": 30,
+                  "efficiency": 96.76
+                },
+                {
+                  "loadPercentage": 50,
+                  "efficiency": 96.21
+                },
+                {
+                  "loadPercentage": 80,
+                  "efficiency": 95
+                },
+                {
+                  "loadPercentage": 100,
+                  "efficiency": 93.97
+                }
+              ]
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 20,
+          "textLength": 49007,
+          "analyzedAt": "2026-04-01T06:44:26.064Z"
+        },
+        {
+          "fileName": "QA25XX1XR1801.pdf",
+          "filePath": "NCE21/SPTA_186_202506100014_NCE21项目-leg4源适应性-结算材料/QA25XX1XR1801.pdf",
+          "product": "NCE21",
+          "stage": "PV",
+          "testName": "源适应性",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA25XX1XR1801",
+            "testDate": "2025 \t年 \t08 \t月 \t26 \t日",
+            "project": "CX1E",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 8900,
+          "analyzedAt": "2026-04-01T06:44:26.178Z"
+        }
+      ]
+    },
+    "byStage": {
+      "PV": [
+        {
+          "fileName": "QA24XX1XT3381.pdf",
+          "filePath": "NCE13/SPTA_186_202408220015-NCE13-leg6-3AC源适应性-结算材料/QA24XX1XT3381.pdf",
+          "product": "NCE13",
+          "stage": "PV",
+          "testName": "AC源适应性",
+          "productInfo": {
+            "model": "VRZKNE433DC21",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX1XT3381",
+            "testDate": "2024 \t年 \t11 \t月 \t15 \t日",
+            "project": "CX1E-EU",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [
+              "检验依据",
+              "样品情况",
+              "检验项目及分组"
+            ],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 93852,
+          "analyzedAt": "2026-04-01T06:44:21.860Z"
+        },
+        {
+          "fileName": "QA25XX4XP3531.pdf",
+          "filePath": "NCE21/SPTA_186_202504140014-NCE21-PV-leg6AC源适应性/QA25XX4XP3531.pdf",
+          "product": "NCE21",
+          "stage": "PV",
+          "testName": "AC源适应性",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA25XX4XP3531",
+            "testDate": "2025 \t年 \t05 \t月 \t30 \t日",
+            "project": "CX1E",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 41856,
+          "analyzedAt": "2026-04-01T06:44:25.544Z"
+        },
+        {
+          "fileName": "QA25XX7XP3531.pdf",
+          "filePath": "NCE21/SPTA_186_202504300016-NCE21-PV-OBC DCDC 逆变电性能试验-结算材料/QA25XX7XP3531.pdf",
+          "product": "NCE21",
+          "stage": "PV",
+          "testName": "OBC DCDC 逆变电性能",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA25XX7XP3531",
+            "testDate": "2025 \t年 \t06 \t月 \t17 \t日",
+            "project": "CX1E",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "OBC \t工作模式 \t3.2",
+              "OBC \t工作模式 \t3.2",
+              "OBC \t工作模式 \t3.2",
+              "当 \tOBC \t单相输入电压（相电压）",
+              "当 \tOBC \t单相输入电压（相电压）",
+              "OBC \t工作模式 \t3.2",
+              "输出电流上升斜率应",
+              "静态电流≤0.1mA",
+              "OBC \t工作模式 \t3.2",
+              "当高压继电器断开，高压系统的电压需要",
+              "OBC \t工作模式 \t3.2",
+              "OBC \t工作模式 \t3.2",
+              "功能状态应符合 \tISO \t16750-1-2023 \t定义",
+              "跌落电压等级 \t80%条件的功",
+              "满足持续放电功率为单相",
+              "在输入电压 \t570~915Vdc \t范围",
+              "在输入直流电压在允许的范围",
+              "逆变输出带非阻性负载时",
+              "具备逆变输出具有短时过",
+              "OBC \t的绝缘电阻过低时，应禁止开机或关",
+              "在放电模式启动前，输出交流短路时，通",
+              "当 \tOBC \t输入电压小于 \t520±10VDC \t时，OBC",
+              "OBC3.3-1 \t车外",
+              "在完整的放电过程中，OBC",
+              "OBC \t3.3-1 \t车外",
+              "额定负载运行时，逆变输",
+              "DCDC3.3",
+              "输入电压范围：",
+              "DCDC3.3",
+              "在输出电压：9-16V，",
+              "DCDC \t工作模式 \t3.3",
+              "额定输出电流：",
+              "额定输出功率：3.6KW",
+              "DCDC \t工作模式 \t3.3",
+              "DCDC \t工作模式 \t3.3",
+              "在整个生命周期内，DCDC",
+              "DCDC3.3",
+              "在整个生命周期内，DCDC",
+              "DCDC \t工作模式 \t3.3",
+              "在整个生命周期内，DCDC",
+              "DCDC3.3",
+              "在整个生命周期内，DCDC",
+              "<20A，精度应在±1.5A \t以内。",
+              "DCDC3.3",
+              "在全范围输",
+              "DCDC3.3",
+              "当 \tDCDC \t输入电压大于",
+              "DCDC3.3",
+              "当 \tDCDC \t输入电压小于",
+              "DCDC \t工作模式 \t3.1",
+              "当 \tDCDC \t输出电压大于 \t16.5±0.5Vdc \t时，DCDC",
+              "DCDC3.3",
+              "当 \tDCDC \t输出电压小于 \t8±0.5Vdc \t时，DCDC \t应",
+              "DCDC3.3",
+              "DC/DC \t输出电流大于过流保护值 \t268A±5A \t时，",
+              "DCDC3.3",
+              "当 \tDCDC \t启动前输出短路时，通电后应不启动；",
+              "DCDC3.3",
+              "为防止水温、内部器件等温度异常导致产品永久性",
+              "DCDC3.3",
+              "DC/DC \t变换器在输入或者输出发生跃变时，输出",
+              "DCDC \t工作模式 \t3.3",
+              "输出电压从 \t10%上升到 \t90%所用时间≤300ms。",
+              "DCDC3.3",
+              "开关机响应时间≤1S",
+              "动态响应时间＜5ms",
+              "静态电流≤0.1mA",
+              "DCDC \t3.3",
+              "DCDC \t不可以损坏"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": [
+                {
+                  "loadPercentage": 5,
+                  "efficiency": 86
+                },
+                {
+                  "loadPercentage": 10,
+                  "efficiency": 91
+                },
+                {
+                  "loadPercentage": 25,
+                  "efficiency": 96.75
+                },
+                {
+                  "loadPercentage": 30,
+                  "efficiency": 96.76
+                },
+                {
+                  "loadPercentage": 50,
+                  "efficiency": 96.21
+                },
+                {
+                  "loadPercentage": 80,
+                  "efficiency": 95
+                },
+                {
+                  "loadPercentage": 100,
+                  "efficiency": 93.97
+                }
+              ]
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 20,
+          "textLength": 49007,
+          "analyzedAt": "2026-04-01T06:44:26.064Z"
+        },
+        {
+          "fileName": "QA25XX1XR1801.pdf",
+          "filePath": "NCE21/SPTA_186_202506100014_NCE21项目-leg4源适应性-结算材料/QA25XX1XR1801.pdf",
+          "product": "NCE21",
+          "stage": "PV",
+          "testName": "源适应性",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA25XX1XR1801",
+            "testDate": "2025 \t年 \t08 \t月 \t26 \t日",
+            "project": "CX1E",
+            "stage": "PV"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 8900,
+          "analyzedAt": "2026-04-01T06:44:26.178Z"
+        }
+      ],
+      "SOP": [
+        {
+          "fileName": "QA24XX5XU9781.pdf",
+          "filePath": "NCE16/SPTA_186_202410300008-NCE16-验证试验-源适应性-结算材料/QA24XX5XU9781.pdf",
+          "product": "NCE16",
+          "stage": "SOP",
+          "testName": "源适应性验证",
+          "productInfo": {
+            "model": "VRI223B900017B",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX5XU9781",
+            "testDate": "2024 \t年 \t12 \t月 \t16 \t日",
+            "project": "——",
+            "stage": "SOP"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 105738,
+          "analyzedAt": "2026-04-01T06:44:22.747Z"
+        },
+        {
+          "fileName": "QA24XX1XV9611.pdf",
+          "filePath": "NCE16/SPTA_186_202411290006-NCE16-SOP-充电逆变DCDC电性能-结算材料/QA24XX1XV9611.pdf",
+          "product": "NCE16",
+          "stage": "SOP",
+          "testName": "充电逆变DCDC电性能",
+          "productInfo": {
+            "model": "VRI223B900017A",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX1XV9611",
+            "testDate": "2024 \t年 \t12 \t月 \t31 \t日",
+            "project": "——",
+            "stage": "SOP"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "设置三",
+              "设置三",
+              "在 额 定 输 入 电 压 及",
+              "在额定输入条件下，",
+              "当 \tOBC \t单相输入电",
+              "额定输入电压，额定输",
+              "在整个生命周期内，",
+              "静",
+              "换高压电池或者维修整车",
+              "在逆变放电 \tAC \t输出端 \tL \t线",
+              "OBC \t在放电过程中检测到",
+              "OBC \t输出的波形应该与电网要",
+              "持 续 放 电 功 率 为 单 \t相",
+              "在输入电压 \t300-480VDC",
+              "在输入直流电压 在允许的范",
+              "逆变输出带非阻 性负载时输",
+              "在放电模式启动前，输出交流短路时，",
+              "当 \tOBC \t输入电压小于 \t240VDC",
+              "当 \tOBC \t输出电流大于保护阈",
+              "额定输入电压，额定输出负载",
+              "在检测到 \tV2L \t放电枪时，最大",
+              "OBC \t在放电过程中检测",
+              "额定负载运行时，逆变输",
+              "额定负载运行时，逆变输",
+              "开启 \tDCDC，调节负载",
+              "输 \t入 \t电 \t压 \t范 \t围",
+              "额定输出功率：3kW。",
+              "1、在额定电压输入、额定电压",
+              "标称输入电压范围，额定输出",
+              "分 别 调 节 输 入 电 压 \t为",
+              "分 别 调 节 输 入 电 压 \t为",
+              "分 别 调 节 输 入 电 压 \t为",
+              "在 整 个 生 命 周 期 内 ，",
+              "分 别 调 节 输 入 电 压 \t为",
+              "在 整 个 生 命 周 期 内 ，",
+              "<20A，精度应在±1.5A",
+              "电子负载设置为恒阻负载模式。",
+              "输出电压峰峰值",
+              "调节高压直流源电压，使 \tDC/DC \t输入",
+              "当 \tDCDC \t输入电压大于 \t510VDC \t时，",
+              "调节高压直流源电压，使 \tDC/DC \t输入",
+              "当 \tDCDC \t输入电压小于 \t240VDC \t时，",
+              "在 额 定 输 入 电 压 下 ， 带 轻 载",
+              "当 \tDCDC \t输出电压大 于 \t17.5VDC",
+              "将 电 子 负 载 设 置 在 \tCR \t模 式 ， \t使",
+              "DC/DC \t输出电流大于过流保护值",
+              "当 \tDCDC \t启动前输出短路时，通电",
+              "当 \tDCDC \t启动前输出短路时，通电",
+              "DCDC \t温度采样点温度超过过温保护",
+              "为防止水温、内部器件等温度异常导",
+              "DC/DC \t变换器在输入或者输出发生",
+              "输入电压设定为 \t400VDC,负载为满",
+              "输出电压从 \t10%上升到 \t90%所用时间",
+              "输入电压设定为 \t400VDC,负载为满",
+              "开关机响应时间≤1 \t秒。",
+              "动态响应时间＜5ms。",
+              "用继电器连接 \tDCDC \t的输出端与负",
+              "DCDC \t不可以",
+              "交流电网供电的车载充电机应能承受电网故障导致电压暂降和短时中断抗扰度，试验参考 \tGB/T",
+              "模拟正常工作状态，将 \tLED \t驱动输出接口与 \tLED \t灯相连，用示波器记录驱动电压、电流波形。"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 82161,
+          "analyzedAt": "2026-04-01T06:44:23.762Z"
+        },
+        {
+          "fileName": "QA24XX2XV9611.pdf",
+          "filePath": "NCE16/SPTA_186_202412190002-NCE16-SOP-电性能三项测试/QA24XX2XV9611.pdf",
+          "product": "NCE16",
+          "stage": "SOP",
+          "testName": "电性能三项测试",
+          "productInfo": {
+            "model": "VRI223B900017A",
+            "productName": "高 低 压 充 电 系 统 总 成",
+            "reportId": "QA24XX2XV9611",
+            "testDate": "2024 \t年 \t12 \t月 \t31 \t日",
+            "project": "——",
+            "stage": "SOP"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "在额定电压输入、额定电压",
+              "负载 \t10%的效率应不低于"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 6108,
+          "analyzedAt": "2026-04-01T06:44:23.854Z"
+        }
+      ],
+      "TEST": [
+        {
+          "fileName": "QA24XX4XT5151.pdf",
+          "filePath": "NCE16/SPTA_256_202409120001-NCE16-SOP-电性能等-结算材料/QA24XX4XT5151.pdf",
+          "product": "NCE16",
+          "stage": "TEST",
+          "testName": "电性能等",
+          "productInfo": {
+            "model": "PRODUCT",
+            "productName": "PRODUCT \tNAME",
+            "project": "VEHICLE \tPROJECT ----",
+            "stage": "TEST"
+          },
+          "outline": {
+            "testItems": [],
+            "criteria": [
+              "设",
+              "在未接入电池前，在",
+              "静态电",
+              "具备逆变输出具有短时过",
+              "CP \t发 送 需 遵 \t循",
+              "交流电网供电的车载充电机应能承受电网故障导致电压暂降和短时中断抗扰度，试验参考 \tGB/T",
+              "模拟正常工作状态，将 \tLED \t驱动输出接口与 \tLED \t灯相连，用示波器记录驱动电压、电流波形。"
+            ],
+            "results": []
+          },
+          "electricalData": {
+            "efficiency": {
+              "curve": []
+            },
+            "powerFactor": {},
+            "thd": {},
+            "electrical": {}
+          },
+          "dataQuality": 0,
+          "textLength": 201644,
+          "analyzedAt": "2026-04-01T06:44:25.096Z"
+        }
+      ]
+    },
+    "efficiencyRanking": [
+      {
+        "product": "NCE21",
+        "stage": "PV",
+        "model": "VRZKNE042BD02",
+        "peakEfficiency": 96.76,
+        "dataPoints": 7
+      }
+    ],
+    "dataQualityRanking": [
+      {
+        "product": "NCE21",
+        "stage": "PV",
+        "model": "VRZKNE042BD02",
+        "quality": 20,
+        "hasCurve": true,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE13",
+        "stage": "PV",
+        "model": "VRZKNE433DC21",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VRI223B900017B",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VRI223B900017A",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VRI223B900017A",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE16",
+        "stage": "TEST",
+        "model": "PRODUCT",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE21",
+        "stage": "PV",
+        "model": "VRZKNE042BD02",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE21",
+        "stage": "PV",
+        "model": "VRZKNE042BD02",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      }
+    ],
+    "testItemSummary": [
+      {
+        "name": "检验依据",
+        "count": 1,
+        "products": [
+          "NCE13"
+        ]
+      },
+      {
+        "name": "样品情况",
+        "count": 1,
+        "products": [
+          "NCE13"
+        ]
+      },
+      {
+        "name": "检验项目及分组",
+        "count": 1,
+        "products": [
+          "NCE13"
+        ]
+      }
+    ]
+  },
+  "detailedAnalysis": [
+    {
+      "fileName": "QA24XX1XT3381.pdf",
+      "filePath": "NCE13/SPTA_186_202408220015-NCE13-leg6-3AC源适应性-结算材料/QA24XX1XT3381.pdf",
+      "product": "NCE13",
+      "stage": "PV",
+      "testName": "AC源适应性",
+      "productInfo": {
+        "model": "VRZKNE433DC21",
+        "productName": "高 低 压 充 电 系 统 总 成",
+        "reportId": "QA24XX1XT3381",
+        "testDate": "2024 \t年 \t11 \t月 \t15 \t日",
+        "project": "CX1E-EU",
+        "stage": "PV"
+      },
+      "outline": {
+        "testItems": [
+          "检验依据",
+          "样品情况",
+          "检验项目及分组"
+        ],
+        "criteria": [],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": []
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 0,
+      "textLength": 93852,
+      "analyzedAt": "2026-04-01T06:44:21.860Z"
+    },
+    {
+      "fileName": "QA24XX5XU9781.pdf",
+      "filePath": "NCE16/SPTA_186_202410300008-NCE16-验证试验-源适应性-结算材料/QA24XX5XU9781.pdf",
+      "product": "NCE16",
+      "stage": "SOP",
+      "testName": "源适应性验证",
+      "productInfo": {
+        "model": "VRI223B900017B",
+        "productName": "高 低 压 充 电 系 统 总 成",
+        "reportId": "QA24XX5XU9781",
+        "testDate": "2024 \t年 \t12 \t月 \t16 \t日",
+        "project": "——",
+        "stage": "SOP"
+      },
+      "outline": {
+        "testItems": [],
+        "criteria": [],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": []
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 0,
+      "textLength": 105738,
+      "analyzedAt": "2026-04-01T06:44:22.747Z"
+    },
+    {
+      "fileName": "QA24XX1XV9611.pdf",
+      "filePath": "NCE16/SPTA_186_202411290006-NCE16-SOP-充电逆变DCDC电性能-结算材料/QA24XX1XV9611.pdf",
+      "product": "NCE16",
+      "stage": "SOP",
+      "testName": "充电逆变DCDC电性能",
+      "productInfo": {
+        "model": "VRI223B900017A",
+        "productName": "高 低 压 充 电 系 统 总 成",
+        "reportId": "QA24XX1XV9611",
+        "testDate": "2024 \t年 \t12 \t月 \t31 \t日",
+        "project": "——",
+        "stage": "SOP"
+      },
+      "outline": {
+        "testItems": [],
+        "criteria": [
+          "设置三",
+          "设置三",
+          "在 额 定 输 入 电 压 及",
+          "在额定输入条件下，",
+          "当 \tOBC \t单相输入电",
+          "额定输入电压，额定输",
+          "在整个生命周期内，",
+          "静",
+          "换高压电池或者维修整车",
+          "在逆变放电 \tAC \t输出端 \tL \t线",
+          "OBC \t在放电过程中检测到",
+          "OBC \t输出的波形应该与电网要",
+          "持 续 放 电 功 率 为 单 \t相",
+          "在输入电压 \t300-480VDC",
+          "在输入直流电压 在允许的范",
+          "逆变输出带非阻 性负载时输",
+          "在放电模式启动前，输出交流短路时，",
+          "当 \tOBC \t输入电压小于 \t240VDC",
+          "当 \tOBC \t输出电流大于保护阈",
+          "额定输入电压，额定输出负载",
+          "在检测到 \tV2L \t放电枪时，最大",
+          "OBC \t在放电过程中检测",
+          "额定负载运行时，逆变输",
+          "额定负载运行时，逆变输",
+          "开启 \tDCDC，调节负载",
+          "输 \t入 \t电 \t压 \t范 \t围",
+          "额定输出功率：3kW。",
+          "1、在额定电压输入、额定电压",
+          "标称输入电压范围，额定输出",
+          "分 别 调 节 输 入 电 压 \t为",
+          "分 别 调 节 输 入 电 压 \t为",
+          "分 别 调 节 输 入 电 压 \t为",
+          "在 整 个 生 命 周 期 内 ，",
+          "分 别 调 节 输 入 电 压 \t为",
+          "在 整 个 生 命 周 期 内 ，",
+          "<20A，精度应在±1.5A",
+          "电子负载设置为恒阻负载模式。",
+          "输出电压峰峰值",
+          "调节高压直流源电压，使 \tDC/DC \t输入",
+          "当 \tDCDC \t输入电压大于 \t510VDC \t时，",
+          "调节高压直流源电压，使 \tDC/DC \t输入",
+          "当 \tDCDC \t输入电压小于 \t240VDC \t时，",
+          "在 额 定 输 入 电 压 下 ， 带 轻 载",
+          "当 \tDCDC \t输出电压大 于 \t17.5VDC",
+          "将 电 子 负 载 设 置 在 \tCR \t模 式 ， \t使",
+          "DC/DC \t输出电流大于过流保护值",
+          "当 \tDCDC \t启动前输出短路时，通电",
+          "当 \tDCDC \t启动前输出短路时，通电",
+          "DCDC \t温度采样点温度超过过温保护",
+          "为防止水温、内部器件等温度异常导",
+          "DC/DC \t变换器在输入或者输出发生",
+          "输入电压设定为 \t400VDC,负载为满",
+          "输出电压从 \t10%上升到 \t90%所用时间",
+          "输入电压设定为 \t400VDC,负载为满",
+          "开关机响应时间≤1 \t秒。",
+          "动态响应时间＜5ms。",
+          "用继电器连接 \tDCDC \t的输出端与负",
+          "DCDC \t不可以",
+          "交流电网供电的车载充电机应能承受电网故障导致电压暂降和短时中断抗扰度，试验参考 \tGB/T",
+          "模拟正常工作状态，将 \tLED \t驱动输出接口与 \tLED \t灯相连，用示波器记录驱动电压、电流波形。"
+        ],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": []
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 0,
+      "textLength": 82161,
+      "analyzedAt": "2026-04-01T06:44:23.762Z"
+    },
+    {
+      "fileName": "QA24XX2XV9611.pdf",
+      "filePath": "NCE16/SPTA_186_202412190002-NCE16-SOP-电性能三项测试/QA24XX2XV9611.pdf",
+      "product": "NCE16",
+      "stage": "SOP",
+      "testName": "电性能三项测试",
+      "productInfo": {
+        "model": "VRI223B900017A",
+        "productName": "高 低 压 充 电 系 统 总 成",
+        "reportId": "QA24XX2XV9611",
+        "testDate": "2024 \t年 \t12 \t月 \t31 \t日",
+        "project": "——",
+        "stage": "SOP"
+      },
+      "outline": {
+        "testItems": [],
+        "criteria": [
+          "在额定电压输入、额定电压",
+          "负载 \t10%的效率应不低于"
+        ],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": []
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 0,
+      "textLength": 6108,
+      "analyzedAt": "2026-04-01T06:44:23.854Z"
+    },
+    {
+      "fileName": "QA24XX4XT5151.pdf",
+      "filePath": "NCE16/SPTA_256_202409120001-NCE16-SOP-电性能等-结算材料/QA24XX4XT5151.pdf",
+      "product": "NCE16",
+      "stage": "TEST",
+      "testName": "电性能等",
+      "productInfo": {
+        "model": "PRODUCT",
+        "productName": "PRODUCT \tNAME",
+        "project": "VEHICLE \tPROJECT ----",
+        "stage": "TEST"
+      },
+      "outline": {
+        "testItems": [],
+        "criteria": [
+          "设",
+          "在未接入电池前，在",
+          "静态电",
+          "具备逆变输出具有短时过",
+          "CP \t发 送 需 遵 \t循",
+          "交流电网供电的车载充电机应能承受电网故障导致电压暂降和短时中断抗扰度，试验参考 \tGB/T",
+          "模拟正常工作状态，将 \tLED \t驱动输出接口与 \tLED \t灯相连，用示波器记录驱动电压、电流波形。"
+        ],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": []
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 0,
+      "textLength": 201644,
+      "analyzedAt": "2026-04-01T06:44:25.096Z"
+    },
+    {
+      "fileName": "QA25XX4XP3531.pdf",
+      "filePath": "NCE21/SPTA_186_202504140014-NCE21-PV-leg6AC源适应性/QA25XX4XP3531.pdf",
+      "product": "NCE21",
+      "stage": "PV",
+      "testName": "AC源适应性",
+      "productInfo": {
+        "model": "VRZKNE042BD02",
+        "productName": "高 低 压 充 电 系 统 总 成",
+        "reportId": "QA25XX4XP3531",
+        "testDate": "2025 \t年 \t05 \t月 \t30 \t日",
+        "project": "CX1E",
+        "stage": "PV"
+      },
+      "outline": {
+        "testItems": [],
+        "criteria": [],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": []
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 0,
+      "textLength": 41856,
+      "analyzedAt": "2026-04-01T06:44:25.544Z"
+    },
+    {
+      "fileName": "QA25XX7XP3531.pdf",
+      "filePath": "NCE21/SPTA_186_202504300016-NCE21-PV-OBC DCDC 逆变电性能试验-结算材料/QA25XX7XP3531.pdf",
+      "product": "NCE21",
+      "stage": "PV",
+      "testName": "OBC DCDC 逆变电性能",
+      "productInfo": {
+        "model": "VRZKNE042BD02",
+        "productName": "高 低 压 充 电 系 统 总 成",
+        "reportId": "QA25XX7XP3531",
+        "testDate": "2025 \t年 \t06 \t月 \t17 \t日",
+        "project": "CX1E",
+        "stage": "PV"
+      },
+      "outline": {
+        "testItems": [],
+        "criteria": [
+          "OBC \t工作模式 \t3.2",
+          "OBC \t工作模式 \t3.2",
+          "OBC \t工作模式 \t3.2",
+          "当 \tOBC \t单相输入电压（相电压）",
+          "当 \tOBC \t单相输入电压（相电压）",
+          "OBC \t工作模式 \t3.2",
+          "输出电流上升斜率应",
+          "静态电流≤0.1mA",
+          "OBC \t工作模式 \t3.2",
+          "当高压继电器断开，高压系统的电压需要",
+          "OBC \t工作模式 \t3.2",
+          "OBC \t工作模式 \t3.2",
+          "功能状态应符合 \tISO \t16750-1-2023 \t定义",
+          "跌落电压等级 \t80%条件的功",
+          "满足持续放电功率为单相",
+          "在输入电压 \t570~915Vdc \t范围",
+          "在输入直流电压在允许的范围",
+          "逆变输出带非阻性负载时",
+          "具备逆变输出具有短时过",
+          "OBC \t的绝缘电阻过低时，应禁止开机或关",
+          "在放电模式启动前，输出交流短路时，通",
+          "当 \tOBC \t输入电压小于 \t520±10VDC \t时，OBC",
+          "OBC3.3-1 \t车外",
+          "在完整的放电过程中，OBC",
+          "OBC \t3.3-1 \t车外",
+          "额定负载运行时，逆变输",
+          "DCDC3.3",
+          "输入电压范围：",
+          "DCDC3.3",
+          "在输出电压：9-16V，",
+          "DCDC \t工作模式 \t3.3",
+          "额定输出电流：",
+          "额定输出功率：3.6KW",
+          "DCDC \t工作模式 \t3.3",
+          "DCDC \t工作模式 \t3.3",
+          "在整个生命周期内，DCDC",
+          "DCDC3.3",
+          "在整个生命周期内，DCDC",
+          "DCDC \t工作模式 \t3.3",
+          "在整个生命周期内，DCDC",
+          "DCDC3.3",
+          "在整个生命周期内，DCDC",
+          "<20A，精度应在±1.5A \t以内。",
+          "DCDC3.3",
+          "在全范围输",
+          "DCDC3.3",
+          "当 \tDCDC \t输入电压大于",
+          "DCDC3.3",
+          "当 \tDCDC \t输入电压小于",
+          "DCDC \t工作模式 \t3.1",
+          "当 \tDCDC \t输出电压大于 \t16.5±0.5Vdc \t时，DCDC",
+          "DCDC3.3",
+          "当 \tDCDC \t输出电压小于 \t8±0.5Vdc \t时，DCDC \t应",
+          "DCDC3.3",
+          "DC/DC \t输出电流大于过流保护值 \t268A±5A \t时，",
+          "DCDC3.3",
+          "当 \tDCDC \t启动前输出短路时，通电后应不启动；",
+          "DCDC3.3",
+          "为防止水温、内部器件等温度异常导致产品永久性",
+          "DCDC3.3",
+          "DC/DC \t变换器在输入或者输出发生跃变时，输出",
+          "DCDC \t工作模式 \t3.3",
+          "输出电压从 \t10%上升到 \t90%所用时间≤300ms。",
+          "DCDC3.3",
+          "开关机响应时间≤1S",
+          "动态响应时间＜5ms",
+          "静态电流≤0.1mA",
+          "DCDC \t3.3",
+          "DCDC \t不可以损坏"
+        ],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": [
+            {
+              "loadPercentage": 5,
+              "efficiency": 86
+            },
+            {
+              "loadPercentage": 10,
+              "efficiency": 91
+            },
+            {
+              "loadPercentage": 25,
+              "efficiency": 96.75
+            },
+            {
+              "loadPercentage": 30,
+              "efficiency": 96.76
+            },
+            {
+              "loadPercentage": 50,
+              "efficiency": 96.21
+            },
+            {
+              "loadPercentage": 80,
+              "efficiency": 95
+            },
+            {
+              "loadPercentage": 100,
+              "efficiency": 93.97
+            }
+          ]
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 20,
+      "textLength": 49007,
+      "analyzedAt": "2026-04-01T06:44:26.064Z"
+    },
+    {
+      "fileName": "QA25XX1XR1801.pdf",
+      "filePath": "NCE21/SPTA_186_202506100014_NCE21项目-leg4源适应性-结算材料/QA25XX1XR1801.pdf",
+      "product": "NCE21",
+      "stage": "PV",
+      "testName": "源适应性",
+      "productInfo": {
+        "model": "VRZKNE042BD02",
+        "productName": "高 低 压 充 电 系 统 总 成",
+        "reportId": "QA25XX1XR1801",
+        "testDate": "2025 \t年 \t08 \t月 \t26 \t日",
+        "project": "CX1E",
+        "stage": "PV"
+      },
+      "outline": {
+        "testItems": [],
+        "criteria": [],
+        "results": []
+      },
+      "electricalData": {
+        "efficiency": {
+          "curve": []
+        },
+        "powerFactor": {},
+        "thd": {},
+        "electrical": {}
+      },
+      "dataQuality": 0,
+      "textLength": 8900,
+      "analyzedAt": "2026-04-01T06:44:26.178Z"
+    }
+  ]
+}

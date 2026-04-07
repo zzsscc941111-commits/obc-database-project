@@ -1,0 +1,696 @@
+[
+  {
+    "reportId": "QA24XX1XV9611",
+    "fileName": "QA24XX1XV9611.pdf",
+    "type": "electrical_full",
+    "project": "NCE16",
+    "stage": "SOP",
+    "model": "VRI223B900017A",
+    "client": "杭州极电电子科技有限公司",
+    "testDate": "2024-11-29",
+    "testPeriod": "2024-11-30 至 2024-12-22",
+    "pageCount": 67,
+    "textLength": 82161,
+    "electrical": {
+      "inputVoltageRange": {
+        "min": 300,
+        "max": 480,
+        "unit": "V"
+      },
+      "outputVoltageRange": {
+        "min": 250,
+        "max": 500,
+        "unit": "V"
+      },
+      "ratedPowerDCDC": 3,
+      "maxPowerOBC3Phase": 20.6,
+      "maxCurrent": 218
+    },
+    "efficiencyCurves": [
+      {
+        "component": "DCDC",
+        "sample": "1#",
+        "pointCount": 14,
+        "peakEfficiency": 94.3,
+        "peakAtLoad": 30,
+        "halfLoadEfficiency": 93.8,
+        "weightedEfficiency": 92.99,
+        "averageEfficiency": 92.91,
+        "points": [
+          {
+            "load": 5,
+            "efficiency": 87.3
+          },
+          {
+            "load": 10,
+            "efficiency": 91.2
+          },
+          {
+            "load": 15,
+            "efficiency": 92.2
+          },
+          {
+            "load": 20,
+            "efficiency": 94.1
+          },
+          {
+            "load": 25,
+            "efficiency": 94.2
+          },
+          {
+            "load": 30,
+            "efficiency": 94.3
+          },
+          {
+            "load": 35,
+            "efficiency": 94.1
+          },
+          {
+            "load": 40,
+            "efficiency": 94
+          },
+          {
+            "load": 50,
+            "efficiency": 93.8
+          },
+          {
+            "load": 60,
+            "efficiency": 93.7
+          },
+          {
+            "load": 70,
+            "efficiency": 92.9
+          },
+          {
+            "load": 80,
+            "efficiency": 92.1
+          },
+          {
+            "load": 90,
+            "efficiency": 91.7
+          },
+          {
+            "load": 100,
+            "efficiency": 91.3
+          }
+        ]
+      },
+      {
+        "component": "DCDC",
+        "sample": "2#",
+        "pointCount": 14,
+        "peakEfficiency": 94.75,
+        "peakAtLoad": 30,
+        "halfLoadEfficiency": 94.08,
+        "weightedEfficiency": 93.14,
+        "averageEfficiency": 93.17,
+        "points": [
+          {
+            "load": 5,
+            "efficiency": 85.75
+          },
+          {
+            "load": 10,
+            "efficiency": 91.02
+          },
+          {
+            "load": 15,
+            "efficiency": 92.26
+          },
+          {
+            "load": 20,
+            "efficiency": 94.48
+          },
+          {
+            "load": 25,
+            "efficiency": 94.29
+          },
+          {
+            "load": 30,
+            "efficiency": 94.75
+          },
+          {
+            "load": 35,
+            "efficiency": 94.11
+          },
+          {
+            "load": 40,
+            "efficiency": 94.45
+          },
+          {
+            "load": 50,
+            "efficiency": 94.08
+          },
+          {
+            "load": 60,
+            "efficiency": 93.63
+          },
+          {
+            "load": 70,
+            "efficiency": 93.41
+          },
+          {
+            "load": 80,
+            "efficiency": 93.08
+          },
+          {
+            "load": 90,
+            "efficiency": 92.29
+          },
+          {
+            "load": 100,
+            "efficiency": 91.4
+          }
+        ]
+      }
+    ],
+    "obcEfficiencyTables": [
+      {
+        "sample": "1#",
+        "mode": "1-phase-230VAC",
+        "cvRange": [
+          250,
+          330,
+          345,
+          360,
+          375,
+          390,
+          405,
+          420,
+          435,
+          450,
+          465,
+          480,
+          500
+        ],
+        "peakEfficiency": 94.56,
+        "minEfficiency": 94.03,
+        "rows": [
+          {
+            "cv": 330,
+            "outputPower": 6.75,
+            "inputPower": 7.163,
+            "efficiency": 94.22
+          },
+          {
+            "cv": 345,
+            "outputPower": 6.687,
+            "inputPower": 7.088,
+            "efficiency": 94.33
+          },
+          {
+            "cv": 360,
+            "outputPower": 6.716,
+            "inputPower": 7.102,
+            "efficiency": 94.56
+          },
+          {
+            "cv": 375,
+            "outputPower": 6.695,
+            "inputPower": 7.116,
+            "efficiency": 94.08
+          },
+          {
+            "cv": 390,
+            "outputPower": 6.703,
+            "inputPower": 7.12,
+            "efficiency": 94.13
+          },
+          {
+            "cv": 405,
+            "outputPower": 6.71,
+            "inputPower": 7.131,
+            "efficiency": 94.08
+          },
+          {
+            "cv": 420,
+            "outputPower": 6.709,
+            "inputPower": 7.127,
+            "efficiency": 94.13
+          },
+          {
+            "cv": 435,
+            "outputPower": 6.734,
+            "inputPower": 7.134,
+            "efficiency": 94.39
+          },
+          {
+            "cv": 450,
+            "outputPower": 6.698,
+            "inputPower": 7.122,
+            "efficiency": 94.03
+          },
+          {
+            "cv": 465,
+            "outputPower": 6.703,
+            "inputPower": 7.127,
+            "efficiency": 94.04
+          },
+          {
+            "cv": 480,
+            "outputPower": 6.717,
+            "inputPower": 7.12,
+            "efficiency": 94.33
+          },
+          {
+            "cv": 250,
+            "outputPower": 3.416,
+            "inputPower": 3.629,
+            "efficiency": 94.11
+          },
+          {
+            "cv": 500,
+            "outputPower": 3.2,
+            "inputPower": 3.396,
+            "efficiency": 94.23
+          }
+        ]
+      },
+      {
+        "sample": "1#",
+        "mode": "3-phase-398VAC",
+        "peakEfficiency": 94.68,
+        "minEfficiency": 94.03,
+        "rows": [
+          {
+            "cv": 330,
+            "outputPower": 20.229,
+            "inputPower": 21.365,
+            "efficiency": 94.68
+          },
+          {
+            "cv": 345,
+            "outputPower": 20.32,
+            "inputPower": 21.49,
+            "efficiency": 94.56
+          },
+          {
+            "cv": 360,
+            "outputPower": 20.289,
+            "inputPower": 21.466,
+            "efficiency": 94.51
+          },
+          {
+            "cv": 375,
+            "outputPower": 20.29,
+            "inputPower": 21.446,
+            "efficiency": 94.61
+          },
+          {
+            "cv": 390,
+            "outputPower": 20.291,
+            "inputPower": 21.448,
+            "efficiency": 94.6
+          },
+          {
+            "cv": 405,
+            "outputPower": 20.268,
+            "inputPower": 21.423,
+            "efficiency": 94.61
+          },
+          {
+            "cv": 420,
+            "outputPower": 20.276,
+            "inputPower": 21.421,
+            "efficiency": 94.65
+          },
+          {
+            "cv": 435,
+            "outputPower": 20.288,
+            "inputPower": 21.432,
+            "efficiency": 94.66
+          },
+          {
+            "cv": 450,
+            "outputPower": 20.262,
+            "inputPower": 21.406,
+            "efficiency": 94.65
+          },
+          {
+            "cv": 465,
+            "outputPower": 20.248,
+            "inputPower": 21.39,
+            "efficiency": 94.66
+          },
+          {
+            "cv": 480,
+            "outputPower": 20.213,
+            "inputPower": 21.36,
+            "efficiency": 94.63
+          },
+          {
+            "cv": 250,
+            "outputPower": 10.258,
+            "inputPower": 10.909,
+            "efficiency": 94.03
+          },
+          {
+            "cv": 500,
+            "outputPower": 9.368,
+            "inputPower": 9.959,
+            "efficiency": 94.06
+          }
+        ]
+      },
+      {
+        "sample": "2#",
+        "mode": "1-phase-230VAC",
+        "peakEfficiency": 94.61,
+        "minEfficiency": 94.09,
+        "rows": [
+          {
+            "cv": 330,
+            "outputPower": 6.72,
+            "inputPower": 7.106,
+            "efficiency": 94.57
+          },
+          {
+            "cv": 345,
+            "outputPower": 6.725,
+            "inputPower": 7.109,
+            "efficiency": 94.6
+          },
+          {
+            "cv": 360,
+            "outputPower": 6.73,
+            "inputPower": 7.129,
+            "efficiency": 94.4
+          },
+          {
+            "cv": 375,
+            "outputPower": 6.727,
+            "inputPower": 7.134,
+            "efficiency": 94.29
+          },
+          {
+            "cv": 390,
+            "outputPower": 6.732,
+            "inputPower": 7.155,
+            "efficiency": 94.09
+          },
+          {
+            "cv": 405,
+            "outputPower": 6.623,
+            "inputPower": 7,
+            "efficiency": 94.61
+          },
+          {
+            "cv": 420,
+            "outputPower": 6.628,
+            "inputPower": 7.021,
+            "efficiency": 94.4
+          },
+          {
+            "cv": 435,
+            "outputPower": 6.674,
+            "inputPower": 7.066,
+            "efficiency": 94.45
+          },
+          {
+            "cv": 450,
+            "outputPower": 6.664,
+            "inputPower": 7.049,
+            "efficiency": 94.54
+          },
+          {
+            "cv": 465,
+            "outputPower": 6.646,
+            "inputPower": 7.045,
+            "efficiency": 94.34
+          },
+          {
+            "cv": 480,
+            "outputPower": 6.553,
+            "inputPower": 6.956,
+            "efficiency": 94.21
+          },
+          {
+            "cv": 250,
+            "outputPower": 3.301,
+            "inputPower": 3.499,
+            "efficiency": 94.34
+          },
+          {
+            "cv": 500,
+            "outputPower": 3.439,
+            "inputPower": 3651,
+            "efficiency": 94.19
+          }
+        ]
+      },
+      {
+        "sample": "2#",
+        "mode": "3-phase-398VAC",
+        "peakEfficiency": 95.2,
+        "minEfficiency": 94.19,
+        "rows": [
+          {
+            "cv": 330,
+            "outputPower": 19.916,
+            "inputPower": 21.124,
+            "efficiency": 94.28
+          },
+          {
+            "cv": 345,
+            "outputPower": 19.967,
+            "inputPower": 21.163,
+            "efficiency": 94.35
+          },
+          {
+            "cv": 360,
+            "outputPower": 20.143,
+            "inputPower": 21.3737,
+            "efficiency": 94.24
+          },
+          {
+            "cv": 375,
+            "outputPower": 20.128,
+            "inputPower": 21.302,
+            "efficiency": 94.49
+          },
+          {
+            "cv": 390,
+            "outputPower": 20.133,
+            "inputPower": 21.224,
+            "efficiency": 94.86
+          },
+          {
+            "cv": 405,
+            "outputPower": 20.051,
+            "inputPower": 21.123,
+            "efficiency": 94.92
+          },
+          {
+            "cv": 420,
+            "outputPower": 19.986,
+            "inputPower": 21.051,
+            "efficiency": 94.94
+          },
+          {
+            "cv": 435,
+            "outputPower": 19.92,
+            "inputPower": 20.929,
+            "efficiency": 95.18
+          },
+          {
+            "cv": 450,
+            "outputPower": 19.929,
+            "inputPower": 20.933,
+            "efficiency": 95.2
+          },
+          {
+            "cv": 465,
+            "outputPower": 19.908,
+            "inputPower": 20.934,
+            "efficiency": 95.1
+          },
+          {
+            "cv": 480,
+            "outputPower": 19.854,
+            "inputPower": 20.944,
+            "efficiency": 94.8
+          },
+          {
+            "cv": 250,
+            "outputPower": 9.935,
+            "inputPower": 10.54,
+            "efficiency": 94.26
+          },
+          {
+            "cv": 500,
+            "outputPower": 9.936,
+            "inputPower": 10.549,
+            "efficiency": 94.19
+          }
+        ]
+      }
+    ],
+    "notes": "OBC峰值效率95.20% (2#样品, 三相, 450V CV)。DC/DC峰值效率94.75% (2#样品, 30%负载)。"
+  },
+  {
+    "reportId": "QA24XX5XU9781",
+    "fileName": "QA24XX5XU9781.pdf",
+    "type": "source_adaptation",
+    "project": "NCE16",
+    "stage": "SOP",
+    "model": "VRI223B900017B",
+    "client": "杭州极电电子科技有限公司",
+    "testDate": "2024-10-30",
+    "testPeriod": "2024-10-30 至 2024-12-04",
+    "pageCount": 64,
+    "textLength": 105738,
+    "testItems": [
+      "CP信号频率与占空比检测",
+      "CP信号电压检测",
+      "LED指示灯功能",
+      "电子锁功能",
+      "AC源适应性",
+      "谐波抗扰度"
+    ],
+    "sourceAdaptation": {
+      "cpFrequencyAccuracy": "±2%",
+      "cpVoltageAccuracy": "±0.3V",
+      "cpFrequencyRecords": [
+        "1000Hz, 占空比48%",
+        "1000Hz, 占空比47%"
+      ],
+      "ledNormalCount": 6,
+      "electronicLockNormal": true,
+      "harmonicImmunityLevels": [
+        "混合型谐波等级测试"
+      ]
+    },
+    "judgment": "所有样品 AC 源适应性及相关功能项目均符合 NCE16-变更试验 leg8 AC 源适应性 要求。",
+    "notes": "文本中无逐点电压/频率/电流数值表格，仅有功能判定与CP信号参数记录。"
+  },
+  {
+    "reportId": "QA25XX1XP3531",
+    "fileName": "QA25XX1XP3531.pdf",
+    "type": "environmental",
+    "project": "NCE21",
+    "stage": "PV",
+    "model": "VRZKNE042BD02",
+    "projectName": "CX1E",
+    "client": "杭州极电电子科技有限公司",
+    "testDate": "2025-04-16",
+    "testPeriod": "2025-04-18 至 2025-05-12",
+    "pageCount": 12,
+    "textLength": 21844,
+    "testItems": [
+      "温度湿度组合循环",
+      "低温工作试验",
+      "低温储存",
+      "电位均衡和接地保护",
+      "稳态湿热",
+      "接触电流",
+      "凝露",
+      "绝缘",
+      "耐电压"
+    ],
+    "environmental": {
+      "temperatureHumidityCycle": {
+        "upperTemp": 62,
+        "upperHumidity": 93,
+        "lowerTemp": -10,
+        "totalCycles": 10,
+        "note": "第1~5循环含低温段，第6~10循环不含低温段"
+      },
+      "steadyHumidity": {
+        "temperature": 85,
+        "humidity": 93,
+        "durationDays": 21
+      },
+      "lowTemperatureOperation": {
+        "condition": "样品在低温环境下满载运行5分钟",
+        "result": "功能状态A级"
+      },
+      "functionStateGrades": {
+        "gradeA": 8
+      },
+      "groundingResistance": {
+        "testPointsPerSample": 6,
+        "samples": 3
+      }
+    },
+    "judgment": "所有环境可靠性项目均符合 NCE21-PV leg2 温湿度组合循环 试验大纲要求，功能状态等级A级。",
+    "notes": "文本主要为判定结论和试验条件描述，无逐点环境传感器时序数据。"
+  },
+  {
+    "reportId": "QA24XX3XS3501",
+    "fileName": "QA24XX3XS3501.pdf",
+    "type": "endurance_obc",
+    "project": "NCE13",
+    "stage": "ECV",
+    "model": "VRZKNE433DC21",
+    "projectName": "CX1E-EU",
+    "client": "杭州极电电子科技有限公司",
+    "testDate": "2024-07-19",
+    "testPeriod": "2024-07-20 至 2024-10-28",
+    "pageCount": 10,
+    "textLength": 22089,
+    "testItems": [
+      "OBC耐久",
+      "腔体气密性",
+      "F2测试(试验前后)",
+      "F3中间检查"
+    ],
+    "endurance": {
+      "totalDurationHours": 2000,
+      "cyclesPerCondition": 138,
+      "conditionCount": 4,
+      "sampleCount": 3,
+      "intermediateCheck": "F3测试过程中进行",
+      "finalFunctionState": "无异常，功能状态正常",
+      "parameterTableTail": [
+        "265 845 20600 6600 845 13.8 218 10",
+        "85 845 / 1264 845 13.8 14.5 10",
+        "173 845 15400 / 845 13.8 14.5 10",
+        "放电 455 220 / 2000 455 13.8 218 10",
+        "860 220 / 2000 680 13.8 218 10"
+      ]
+    },
+    "judgment": "OBC耐久2000h试验符合 NCE13-ECV试验大纲-leg5F2+OBC耐久+腔体气密性+F2新标准 要求。",
+    "notes": "报告末尾有耐久参数配置表（电压、功率、电流等组合），但未完全结构化。"
+  },
+  {
+    "reportId": "QA24XX2XR6681",
+    "fileName": "QA24XX2XR6681.pdf",
+    "type": "corrosion",
+    "project": "NCE13",
+    "stage": "ECV",
+    "model": "VRZKNE433DC21",
+    "projectName": "CX1E-EU",
+    "client": "杭州极电电子科技有限公司",
+    "testDate": "2024-07-15",
+    "testPeriod": "2024-07-22 至 2024-09-06",
+    "pageCount": 7,
+    "textLength": 3531,
+    "testItems": [
+      "加速腐蚀"
+    ],
+    "corrosion": {
+      "durationWeeks": 6,
+      "testMethodStandard": "Q/JL J160003-2019",
+      "judgmentStandard": "Q/JLY J7111351B",
+      "sampleCount": 3,
+      "sampleResults": [
+        {
+          "sample": "1#",
+          "result": "符合"
+        },
+        {
+          "sample": "2#",
+          "result": "符合"
+        },
+        {
+          "sample": "3#",
+          "result": "符合"
+        }
+      ],
+      "externalLab": "必维诚硕科技（上海）有限公司",
+      "appendix": "加速腐蚀环境及试验条件含每周循环与工作日子循环"
+    },
+    "judgment": "加速腐蚀试验符合《加速腐蚀》要求，满足 Q/JLY J7111351B 的判定标准。",
+    "notes": "报告为简版判定型PDF，仅7页，详细腐蚀曲线与照片在附录中以图片形式存在，无法文本提取。"
+  }
+]

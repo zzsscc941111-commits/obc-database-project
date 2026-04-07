@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OBC边界与死穴概览 | 中汽中心</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --catarc-primary: #003366;
+      --catarc-primary-light: #004d99;
+      --catarc-accent: #0066cc;
+      --bg-primary: #ffffff;
+      --bg-secondary: #f5f7fa;
+      --bg-card: #ffffff;
+      --text-primary: #1a1a2e;
+      --text-secondary: #4a5568;
+      --text-muted: #718096;
+      --success: #28a745;
+      --warning: #f0ad4e;
+      --danger: #dc3545;
+      --border-default: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Microsoft YaHei', 'Inter', -apple-system, sans-serif; background: var(--bg-secondary); color: var(--text-primary); line-height: 1.6; }
+
+    /* 顶部双品牌横幅 */
+    .brand-banner {
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 2px solid var(--catarc-primary);
+      padding: 16px 0;
+      position: relative;
+    }
+
+    .brand-banner::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--catarc-primary) 0%, var(--catarc-accent) 50%, var(--catarc-primary) 100%);
+    }
+
+    .brand-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      position: relative;
+    }
+
+    .brand-tech {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-right: auto;
+    }
+
+    .brand-tech-logo-img {
+      height: 36px;
+      width: auto;
+      max-width: 220px;
+      object-fit: contain;
+    }
+
+    .brand-lead {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .brand-lead-logo-img {
+      height: 60px;
+      width: auto;
+      max-width: 400px;
+      object-fit: contain;
+    }
+
+    /* 导航栏 */
+    .navbar {
+      background: var(--catarc-primary);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .navbar-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav-brand-icon { font-size: 24px; }
+    .nav-brand-text h1 { font-size: 16px; font-weight: 600; margin: 0; }
+    .nav-brand-text span { font-size: 12px; opacity: 0.8; }
+
+    .nav-links { display: flex; gap: 4px; }
+    .nav-link {
+      padding: 8px 16px;
+      color: rgba(255,255,255,0.9);
+      text-decoration: none;
+      font-size: 14px;
+      border-radius: 4px;
+      transition: all 0.2s;
+    }
+    .nav-link:hover, .nav-link.active { background: rgba(255,255,255,0.15); color: white; }
+
+    /* Hero区域 */
+    .hero {
+      background: linear-gradient(135deg, var(--catarc-primary) 0%, var(--catarc-primary-light) 50%, var(--catarc-accent) 100%);
+      padding: 48px 0;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .hero-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-title { font-size: 40px; font-weight: 700; margin-bottom: 16px; line-height: 1.2; }
+    .hero-subtitle { font-size: 16px; color: rgba(255,255,255,0.85); margin-bottom: 32px; line-height: 1.6; }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .hero-stat {
+      background: rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: transform 0.3s;
+    }
+    .hero-stat:hover { transform: translateY(-4px); }
+    .hero-stat-value { font-size: 32px; font-weight: 700; margin-bottom: 4px; }
+    .hero-stat-label { font-size: 13px; opacity: 0.8; }
+
+    /* 核心边界卡片 */
+    .boundaries-section {
+      padding: 48px 0;
+      background: white;
+    }
+
+    .section-header {
+      max-width: 1400px;
+      margin: 0 auto 32px;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--catarc-primary);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-title::before {
+      content: '';
+      width: 4px;
+      height: 24px;
+      background: var(--catarc-primary);
+      border-radius: 2px;
+    }
+
+    .boundaries-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .boundary-card {
+      background: white;
+      border: 1px solid var(--border-default);
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+      transition: all 0.3s;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .boundary-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--card-color, var(--catarc-primary));
+    }
+
+    .boundary-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .boundary-card.danger { --card-color: var(--danger); }
+    .boundary-card.success { --card-color: var(--success); }
+    .boundary-card.warning { --card-color: var(--warning); }
+    .boundary-card.info { --card-color: var(--catarc-accent); }
+
+    .boundary-icon {
+      font-size: 40px;
+      margin-bottom: 16px;
+    }
+
+    .boundary-label {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .boundary-value {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--card-color, var(--catarc-primary));
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .boundary-unit {
+      font-size: 16px;
+      color: var(--text-secondary);
+    }
+
+    .boundary-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-default);
+    }
+
+    .boundary-product {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 12px;
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    /* 图表区域 */
+    .charts-section {
+      padding: 48px 0;
+      background: var(--bg-secondary);
+    }
+
+    .charts-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .chart-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.3s;
+    }
+
+    .chart-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .chart-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border-default);
+      background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    }
+
+    .chart-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--catarc-primary);
+    }
+
+    .chart-subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .chart-body {
+      padding: 24px;
+    }
+
+    .chart-container {
+      width: 100%;
+      height: 350px;
+    }
+
+    /* 对标落差 */
+    .comparison-section {
+      padding: 48px 0;
+      background: white;
+    }
+
+    .comparison-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .comparison-item {
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .comparison-label {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .comparison-bar {
+      height: 32px;
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      margin-bottom: 12px;
+    }
+
+    .comparison-segment {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 600;
+      color: white;
+    }
+
+    .comparison-segment.gb { background: #94a3b8; }
+    .comparison-segment.industry { background: #64748b; }
+    .comparison-segment.jidian { background: var(--catarc-primary); }
+
+    .comparison-legend {
+      display: flex;
+      gap: 16px;
+      font-size: 12px;
+    }
+
+    .comparison-legend-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .comparison-legend-color {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+    }
+
+    /* 快速入口 */
+    .quick-access-section {
+      padding: 48px 0;
+      background: linear-gradient(135deg, var(--bg-secondary) 0%, #e8f0f8 100%);
+    }
+
+    .quick-access-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .quick-access-card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.3s;
+      border: 1px solid var(--border-default);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .quick-access-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--catarc-accent);
+    }
+
+    .quick-access-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, var(--catarc-primary) 0%, var(--catarc-accent) 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      color: white;
+    }
+
+    .quick-access-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--catarc-primary);
+    }
+
+    .quick-access-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .quick-access-arrow {
+      font-size: 20px;
+      color: var(--catarc-accent);
+      transition: transform 0.3s;
+    }
+
+    .quick-access-card:hover .quick-access-arrow {
+      transform: translateX(8px);
+    }
+
+    /* 页脚 */
+    .footer {
+      background: var(--catarc-primary);
+      color: white;
+      padding: 32px 0;
+    }
+
+    .footer-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand { font-size: 16px; font-weight: 600; }
+    .footer-info { font-size: 13px; opacity: 0.8; text-align: right; }
+
+    /* 响应式 */
+    @media (max-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr; }
+      .boundaries-grid { grid-template-columns: repeat(2, 1fr); }
+      .charts-grid { grid-template-columns: 1fr; }
+      .comparison-grid { grid-template-columns: 1fr; }
+      .quick-access-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .boundaries-grid { grid-template-columns: 1fr; }
+      .hero-title { font-size: 28px; }
+      .brand-content { flex-direction: column; gap: 16px; }
+      .brand-divider { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 顶部双品牌横幅 -->
+  <div class="brand-banner">
+    <div class="brand-content">
+      <div class="brand-tech">
+        <img src="assets/images/高品质电源1.png" alt="高品质电源" class="brand-tech-logo-img">
+      </div>
+      <div class="brand-lead">
+        <img src="assets/images/中汽中心新能源.png" alt="中汽中心新能源" class="brand-lead-logo-img">
+      </div>
+    </div>
+  </div>
+
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="navbar-content">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-brand-icon">⚡</div>
+        <div class="nav-brand-text">
+          <h1>OBC测试数据库</h1>
+          <span>46份型式试验报告深度挖掘</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">边界概览</a>
+        <a href="deep-dive.html" class="nav-link">深度挖掘</a>
+        <a href="reports.html" class="nav-link">报告库</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero区域 -->
+  <section class="hero">
+    <div class="hero-content">
+      <div>
+        <h1 class="hero-title">OBC边界与死穴概览</h1>
+        <p class="hero-subtitle">基于46份型式试验报告的较真深挖，向研发和测试团队展示真实极限、行业对标落差与降本空间。<br>不做通过率总结，只做边界探索。</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-value">46</div>
+          <div class="hero-stat-label">测试报告</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">5</div>
+          <div class="hero-stat-label">开发项目</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">38</div>
+          <div class="hero-stat-label">国别波形</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">2,911</div>
+          <div class="hero-stat-label">数据点位</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心边界卡片 -->
+  <section class="boundaries-section">
+    <div class="section-header">
+      <h2 class="section-title">四大核心边界</h2>
+      <span style="font-size: 14px; color: var(--text-muted);">点击卡片查看详情</span>
+    </div>
+    <div class="boundaries-grid">
+      <div class="boundary-card danger" onclick="location.href='deep-dive.html#lifetime'">
+        <div class="boundary-icon">⏱️</div>
+        <div class="boundary-label">满载放电失效边界</div>
+        <div class="boundary-value">647</div>
+        <div class="boundary-unit">小时</div>
+        <div class="boundary-desc">NCE22在85℃环温/62℃水温/100%负载下极限运行647小时后触发obcfltflg1硬件保护，放电电压强制归零</div>
+        <span class="boundary-product">NCE21: 552+95h | NCE13: >800h</span>
+      </div>
+      <div class="boundary-card success" onclick="location.href='deep-dive.html#thermal'">
+        <div class="boundary-icon">🌡️</div>
+        <div class="boundary-label">高温满载不降额能力</div>
+        <div class="boundary-value">85</div>
+        <div class="boundary-unit">°C 环温</div>
+        <div class="boundary-desc">NCE21在85°C环境温度、62°C冷却水温条件下仍可100%负载运行，超行业一般水平10°C</div>
+        <span class="boundary-product">行业一般: 75°C | 国标: 40°C</span>
+      </div>
+      <div class="boundary-card info" onclick="location.href='deep-dive.html#vibration'">
+        <div class="boundary-icon">📳</div>
+        <div class="boundary-label">Z轴振动抗性</div>
+        <div class="boundary-value">28.7</div>
+        <div class="boundary-unit">m/s²</div>
+        <div class="boundary-desc">超过军工级标准(20G)43.5%，振动后气密性保持优异，最佳样品仅0.28ml/min</div>
+        <span class="boundary-product">行业基准: 5ml/min | 优于94.4%</span>
+      </div>
+      <div class="boundary-card warning" onclick="location.href='deep-dive.html#insulation'">
+        <div class="boundary-icon">⚡</div>
+        <div class="boundary-label">绝缘电阻临界值</div>
+        <div class="boundary-value">1.5</div>
+        <div class="boundary-unit">GΩ</div>
+        <div class="boundary-desc">18循环温湿度+振动多应力叠加后最终值，接近1GΩ失效阈值，第5循环曾暴跌97.3%</div>
+        <span class="boundary-product">警告阈值: 10GΩ | 失效阈值: 1GΩ</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图表区域 -->
+  <section class="charts-section">
+    <div class="section-header">
+      <h2 class="section-title">五产品竞争力对比</h2>
+    </div>
+    <div class="charts-grid">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title">竞争力雷达图</div>
+          <div class="chart-subtitle">NCE11/13/16/21/22 六维度对比</div>
+        </div>
+        <div class="chart-body">
+          <div id="radarChart" class="chart-container"></div>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title">数据完整度分布</div>
+          <div class="chart-subtitle">46份报告在各项目的覆盖情况</div>
+        </div>
+        <div class="chart-body">
+          <div id="coverageChart" class="chart-container"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 对标落差 -->
+  <section class="comparison-section">
+    <div class="section-header">
+      <h2 class="section-title">与行业对标落差</h2>
+      <span style="font-size: 14px; color: var(--text-muted);">国标 → 行业一般 → 极电实测</span>
+    </div>
+    <div class="comparison-grid">
+      <div class="comparison-item">
+        <div class="comparison-label">热管理：环境温度</div>
+        <div class="comparison-bar">
+          <div class="comparison-segment gb" style="width: 40%;">40°C</div>
+          <div class="comparison-segment industry" style="width: 35%;">75°C</div>
+          <div class="comparison-segment jidian" style="width: 25%;">85°C</div>
+        </div>
+        <div class="comparison-legend">
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: #94a3b8;"></div><span>国标</span></div>
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: #64748b;"></div><span>行业一般</span></div>
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: var(--catarc-primary);"></div><span>极电实测</span></div>
+        </div>
+      </div>
+      <div class="comparison-item">
+        <div class="comparison-label">振动抗性：Z轴加速度</div>
+        <div class="comparison-bar">
+          <div class="comparison-segment gb" style="width: 20%;">10</div>
+          <div class="comparison-segment industry" style="width: 35%;">15</div>
+          <div class="comparison-segment jidian" style="width: 45%;">28.7</div>
+        </div>
+        <div class="comparison-legend">
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: #94a3b8;"></div><span>国标</span></div>
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: #64748b;"></div><span>行业一般</span></div>
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: var(--catarc-primary);"></div><span>极电实测</span></div>
+        </div>
+      </div>
+      <div class="comparison-item">
+        <div class="comparison-label">气密性：腔体泄漏量</div>
+        <div class="comparison-bar">
+          <div class="comparison-segment gb" style="width: 50%;">10</div>
+          <div class="comparison-segment industry" style="width: 30%;">5</div>
+          <div class="comparison-segment jidian" style="width: 20%;">0.28</div>
+        </div>
+        <div class="comparison-legend">
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: #94a3b8;"></div><span>国标</span></div>
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: #64748b;"></div><span>行业基准</span></div>
+          <div class="comparison-legend-item"><div class="comparison-legend-color" style="background: var(--catarc-primary);"></div><span>NCE21最佳</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 快速入口 -->
+  <section class="quick-access-section">
+    <div class="section-header">
+      <h2 class="section-title">快速入口</h2>
+    </div>
+    <div class="quick-access-grid">
+      <a href="deep-dive.html" class="quick-access-card">
+        <div class="quick-access-icon">🔍</div>
+        <h3 class="quick-access-title">深度挖掘</h3>
+        <p class="quick-access-desc">8大维度较真深挖：国别波形风险、满载放电死亡线、振动气密性、功率演进、腐蚀测试、样机离散度、绝缘断崖、开关故障</p>
+        <span class="quick-access-arrow">→</span>
+      </a>
+      <a href="reports.html" class="quick-access-card">
+        <div class="quick-access-icon">📋</div>
+        <h3 class="quick-access-title">报告库</h3>
+        <p class="quick-access-desc">46份型式试验报告全检索，支持按项目/阶段/类型/产品筛选，原始数据导出，单报告详情查看</p>
+        <span class="quick-access-arrow">→</span>
+      </a>
+      <a href="#" class="quick-access-card" onclick="alert('数据导出功能开发中'); return false;">
+        <div class="quick-access-icon">💾</div>
+        <h3 class="quick-access-title">数据导出</h3>
+        <p class="quick-access-desc">下载统一JSON数据库、五产品对比Excel、报告清单CSV、SQL Schema等完整数据包</p>
+        <span class="quick-access-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">高品质电源 | 中汽中心新能源 · OBC测试数据库</div>
+      <div class="footer-info">
+        <p>数据来源：46份OBC型式试验报告 | 分析时间：2026年4月</p>
+        <p>技术支持：杭州极电电子科技有限公司 | 检测单位：中汽研汽车检验中心（天津）</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 竞争力雷达图
+    const radarChart = echarts.init(document.getElementById('radarChart'));
+    radarChart.setOption({
+      tooltip: {},
+      legend: { data: ['NCE11', 'NCE13', 'NCE16', 'NCE21', 'NCE22'], bottom: 0 },
+      radar: {
+        indicator: [
+          { name: '功率密度', max: 100 },
+          { name: '热管理', max: 100 },
+          { name: '振动抗性', max: 100 },
+          { name: '气密性', max: 100 },
+          { name: '电网适应', max: 100 },
+          { name: '数据完整', max: 100 }
+        ],
+        radius: '65%'
+      },
+      series: [{
+        type: 'radar',
+        data: [
+          { value: [20, 80, 90, 85, 0, 20], name: 'NCE11', itemStyle: { color: '#27ae60' } },
+          { value: [35, 90, 95, 90, 95, 80], name: 'NCE13', itemStyle: { color: '#3498db' } },
+          { value: [35, 70, 0, 0, 0, 40], name: 'NCE16', itemStyle: { color: '#9b59b6' } },
+          { value: [100, 95, 98, 100, 100, 100], name: 'NCE21', itemStyle: { color: '#e74c3c' } },
+          { value: [100, 85, 0, 0, 0, 20], name: 'NCE22', itemStyle: { color: '#f39c12' } }
+        ]
+      }]
+    });
+
+    // 数据完整度饼图
+    const coverageChart = echarts.init(document.getElementById('coverageChart'));
+    coverageChart.setOption({
+      tooltip: { trigger: 'item', formatter: '{b}: {c}份 ({d}%)' },
+      legend: { orient: 'vertical', right: 10, top: 'center' },
+      series: [{
+        type: 'pie',
+        radius: ['40%', '70%'],
+        center: ['40%', '50%'],
+        data: [
+          { value: 16, name: 'NCE21', itemStyle: { color: '#e74c3c' } },
+          { value: 15, name: 'NCE13', itemStyle: { color: '#3498db' } },
+          { value: 9, name: 'NCE16', itemStyle: { color: '#9b59b6' } },
+          { value: 3, name: 'NCE22', itemStyle: { color: '#f39c12' } },
+          { value: 3, name: 'NCE11', itemStyle: { color: '#27ae60' } }
+        ],
+        label: { show: true, formatter: '{b}\n{c}份' }
+      }]
+    });
+
+    // 响应式
+    window.addEventListener('resize', () => {
+      radarChart.resize();
+      coverageChart.resize();
+    });
+  </script>
+</body>
+</html>

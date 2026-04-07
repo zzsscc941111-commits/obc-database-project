@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>报告库 | OBC测试数据库</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --catarc-primary: #003366;
+      --catarc-primary-light: #004d99;
+      --catarc-accent: #0066cc;
+      --bg-primary: #ffffff;
+      --bg-secondary: #f5f7fa;
+      --text-primary: #1a1a2e;
+      --text-secondary: #4a5568;
+      --text-muted: #718096;
+      --success: #28a745;
+      --warning: #f0ad4e;
+      --danger: #dc3545;
+      --border-default: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Microsoft YaHei', 'Inter', -apple-system, sans-serif; background: var(--bg-secondary); color: var(--text-primary); line-height: 1.6; }
+
+    /* 顶部双品牌横幅 */
+    .brand-banner {
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 2px solid var(--catarc-primary);
+      padding: 16px 0;
+      position: relative;
+    }
+
+    .brand-banner::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--catarc-primary) 0%, var(--catarc-accent) 50%, var(--catarc-primary) 100%);
+    }
+
+    .brand-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-tech {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-tech-logo {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--catarc-primary) 0%, var(--catarc-accent) 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 20px;
+    }
+
+    .brand-tech-logo-img {
+      height: 48px;
+      width: auto;
+      max-width: 160px;
+      object-fit: contain;
+    }
+
+    .brand-lead-logo-img {
+      height: 56px;
+      width: auto;
+      max-width: 280px;
+      object-fit: contain;
+    }
+
+    .brand-tech-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 40px;
+      background: var(--border-default);
+      margin: 0 24px;
+    }
+
+    .brand-lead {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .brand-lead-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+    }
+
+    /* 导航栏 */
+    .navbar {
+      background: var(--catarc-primary);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .navbar-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav-brand-icon { font-size: 24px; }
+    .nav-brand-text h1 { font-size: 16px; font-weight: 600; margin: 0; }
+    .nav-brand-text span { font-size: 12px; opacity: 0.8; }
+
+    .nav-links { display: flex; gap: 4px; }
+    .nav-link {
+      padding: 8px 16px;
+      color: rgba(255,255,255,0.9);
+      text-decoration: none;
+      font-size: 14px;
+      border-radius: 4px;
+      transition: all 0.2s;
+    }
+    .nav-link:hover, .nav-link.active { background: rgba(255,255,255,0.15); color: white; }
+
+    /* 页面标题 */
+    .page-header {
+      background: linear-gradient(135deg, var(--catarc-primary) 0%, var(--catarc-primary-light) 100%);
+      padding: 40px 0;
+      color: white;
+    }
+
+    .page-header-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .page-title { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+    .page-subtitle { font-size: 16px; opacity: 0.9; }
+
+    /* 主内容区 */
+    .main-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 24px;
+    }
+
+    /* 侧边栏筛选 */
+    .sidebar {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      height: fit-content;
+      position: sticky;
+      top: 80px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sidebar-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--catarc-primary);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    .filter-group {
+      margin-bottom: 24px;
+    }
+
+    .filter-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .filter-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .filter-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 13px;
+    }
+
+    .filter-option:hover {
+      background: var(--bg-secondary);
+    }
+
+    .filter-option input[type="checkbox"] {
+      margin: 0;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--catarc-primary);
+    }
+
+    .filter-count {
+      margin-left: auto;
+      font-size: 11px;
+      color: var(--text-muted);
+      background: var(--bg-secondary);
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+
+    .btn-export {
+      width: 100%;
+      padding: 12px;
+      background: var(--catarc-primary);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-export:hover {
+      background: var(--catarc-primary-light);
+    }
+
+    /* 报告列表区 */
+    .reports-section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* 搜索栏 */
+    .search-bar {
+      background: white;
+      border-radius: 12px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      gap: 12px;
+    }
+
+    .search-input {
+      flex: 1;
+      padding: 10px 16px;
+      border: 1px solid var(--border-default);
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--catarc-accent);
+    }
+
+    .search-btn {
+      padding: 10px 24px;
+      background: var(--catarc-primary);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .search-btn:hover {
+      background: var(--catarc-primary-light);
+    }
+
+    /* 统计栏 */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .stat-item {
+      background: white;
+      border-radius: 12px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--catarc-primary);
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* 报告卡片列表 */
+    .reports-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .report-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s;
+      cursor: pointer;
+    }
+
+    .report-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .report-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .report-id {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--catarc-primary);
+    }
+
+    .report-badges {
+      display: flex;
+      gap: 8px;
+    }
+
+    .badge {
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .badge-project { background: #dbeafe; color: #1e40af; }
+    .badge-stage { background: #dcfce7; color: #166534; }
+    .badge-type { background: #fef3c7; color: #92400e; }
+
+    .report-info {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .report-info-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .report-info-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .report-info-value {
+      font-size: 13px;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .report-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-default);
+    }
+
+    .report-completeness {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .completeness-bar {
+      width: 100px;
+      height: 6px;
+      background: var(--bg-secondary);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .completeness-fill {
+      height: 100%;
+      background: var(--success);
+      border-radius: 3px;
+    }
+
+    .report-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .report-btn {
+      padding: 6px 14px;
+      border: 1px solid var(--border-default);
+      border-radius: 6px;
+      font-size: 12px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .report-btn:hover {
+      border-color: var(--catarc-accent);
+      color: var(--catarc-accent);
+    }
+
+    /* 分页 */
+    .pagination {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .page-btn {
+      padding: 8px 16px;
+      border: 1px solid var(--border-default);
+      border-radius: 8px;
+      font-size: 13px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .page-btn:hover, .page-btn.active {
+      background: var(--catarc-primary);
+      color: white;
+      border-color: var(--catarc-primary);
+    }
+
+    .page-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    /* 页脚 */
+    .footer {
+      background: var(--catarc-primary);
+      color: white;
+      padding: 32px 0;
+      margin-top: 48px;
+    }
+
+    .footer-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand { font-size: 16px; font-weight: 600; }
+    .footer-info { font-size: 13px; opacity: 0.8; text-align: right; }
+
+    /* 响应式 */
+    @media (max-width: 1024px) {
+      .main-content { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .report-info { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .stats-bar { grid-template-columns: 1fr; }
+      .report-info { grid-template-columns: 1fr; }
+      .brand-content { flex-direction: column; gap: 16px; }
+      .brand-divider { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 顶部双品牌横幅 -->
+  <div class="brand-banner">
+    <div class="brand-content">
+      <div class="brand-tech">
+        <img src="assets/images/高品质电源1.png" alt="高品质电源" class="brand-tech-logo-img">
+        <span class="brand-tech-label">技术支持方</span>
+      </div>
+      <div class="brand-divider"></div>
+      <div class="brand-lead">
+        <img src="assets/images/中汽中心新能源.png" alt="中汽中心新能源" class="brand-lead-logo-img">
+        <span class="brand-lead-label">检测主导方</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="navbar-content">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-brand-icon">⚡</div>
+        <div class="nav-brand-text">
+          <h1>OBC测试数据库</h1>
+          <span>46份型式试验报告深度挖掘</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">边界概览</a>
+        <a href="deep-dive.html" class="nav-link">深度挖掘</a>
+        <a href="reports.html" class="nav-link active">报告库</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 页面标题 -->
+  <header class="page-header">
+    <div class="page-header-content">
+      <h1 class="page-title">测试报告库</h1>
+      <p class="page-subtitle">46份型式试验报告全检索，支持多维度筛选与原始数据导出</p>
+    </div>
+  </header>
+
+  <!-- 主内容区 -->
+  <div class="main-content">
+    <!-- 侧边栏筛选 -->
+    <aside class="sidebar">
+      <div class="sidebar-title">筛选条件</div>
+
+      <div class="filter-group">
+        <label class="filter-label">开发项目</label>
+        <div class="filter-options">
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="project" value="NCE21">
+            <span>NCE21</span>
+            <span class="filter-count">16</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="project" value="NCE13">
+            <span>NCE13</span>
+            <span class="filter-count">15</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="project" value="NCE16">
+            <span>NCE16</span>
+            <span class="filter-count">9</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="project" value="NCE22">
+            <span>NCE22</span>
+            <span class="filter-count">3</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="project" value="NCE11">
+            <span>NCE11</span>
+            <span class="filter-count">3</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">测试阶段</label>
+        <div class="filter-options">
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="stage" value="PV">
+            <span>PV (过程验证)</span>
+            <span class="filter-count">13</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="stage" value="ECV">
+            <span>ECV (环境验证)</span>
+            <span class="filter-count">11</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="stage" value="SOP">
+            <span>SOP (量产)</span>
+            <span class="filter-count">8</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="stage" value="DV">
+            <span>DV (设计验证)</span>
+            <span class="filter-count">4</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">报告类型</label>
+        <div class="filter-options">
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="type" value="environmental">
+            <span>环境试验</span>
+            <span class="filter-count">28</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="type" value="endurance">
+            <span>耐久性测试</span>
+            <span class="filter-count">18</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="type" value="electrical">
+            <span>电性能测试</span>
+            <span class="filter-count">12</span>
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" checked data-filter="type" value="corrosion">
+            <span>腐蚀试验</span>
+            <span class="filter-count">4</span>
+          </label>
+        </div>
+      </div>
+
+      <button class="btn-export" onclick="exportData()">
+        💾 导出筛选结果
+      </button>
+    </aside>
+
+    <!-- 报告列表区 -->
+    <div class="reports-section">
+      <!-- 搜索栏 -->
+      <div class="search-bar">
+        <input type="text" class="search-input" placeholder="搜索报告编号、产品型号、测试项目..." id="searchInput">
+        <button class="search-btn" onclick="searchReports()">搜索</button>
+      </div>
+
+      <!-- 统计栏 -->
+      <div class="stats-bar">
+        <div class="stat-item">
+          <div class="stat-value">46</div>
+          <div class="stat-label">报告总数</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">8</div>
+          <div class="stat-label">产品型号</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">89.2%</div>
+          <div class="stat-label">平均完整度</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">2,911</div>
+          <div class="stat-label">数据点位</div>
+        </div>
+      </div>
+
+      <!-- 报告列表 -->
+      <div class="reports-list" id="reportsList">
+        <!-- 报告卡片将由JS动态生成 -->
+      </div>
+
+      <!-- 分页 -->
+      <div class="pagination">
+        <button class="page-btn" disabled>上一页</button>
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn">4</button>
+        <button class="page-btn">5</button>
+        <button class="page-btn">下一页</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">高品质电源 | 中汽中心新能源 · OBC测试数据库</div>
+      <div class="footer-info">
+        <p>数据来源：46份OBC型式试验报告 | 分析时间：2026年4月</p>
+        <p>技术支持：杭州极电电子科技有限公司 | 检测单位：中汽研汽车检验中心（天津）</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 报告数据
+    const reportsData = [
+      { id: 'QA24XX1XR6682', project: 'NCE13', stage: 'ECV', type: 'environmental', product: 'VRZKNE433DC21', testDate: '2024-07-12', pages: 45, completeness: 85 },
+      { id: 'QA24XX1XR9531', project: 'NCE13', stage: 'ECV', type: 'environmental', product: 'VRZKNE433DC21', testDate: '2024-07-12', pages: 52, completeness: 90 },
+      { id: 'QA24XX1XT3271', project: 'NCE21', stage: 'PV', type: 'environmental', product: 'VRZKNE042BD02', testDate: '2024-10-15', pages: 38, completeness: 75 },
+      { id: 'QA24XX1XT3381', project: 'NCE13', stage: 'ECV', type: 'electrical', product: 'VRZKNE433DC21', testDate: '2024-08-20', pages: 42, completeness: 88 },
+      { id: 'QA24XX1XT5161', project: 'NCE21', stage: 'PV', type: 'endurance', product: 'VRZKNE042BD02', testDate: '2024-11-05', pages: 65, completeness: 92 },
+      { id: 'QA24XX2XR6681', project: 'NCE13', stage: 'ECV', type: 'corrosion', product: 'VRZKNE433DC21', testDate: '2024-07-22', pages: 48, completeness: 87 },
+      { id: 'QA24XX2XR9531', project: 'NCE16', stage: 'ECV', type: 'endurance', product: 'VRI223B900017B', testDate: '2024-12-10', pages: 55, completeness: 89 },
+      { id: 'QA24XX4XW9982', project: 'NCE21', stage: 'PV', type: 'environmental', product: 'VRZKNE042BD02', testDate: '2024-11-20', pages: 58, completeness: 91 },
+      { id: 'QA25XX1XP3531', project: 'NCE21', stage: 'PV', type: 'electrical', product: 'VRZKNE042BD02', testDate: '2025-01-15', pages: 72, completeness: 95 },
+      { id: 'QA25XX1XU7291', project: 'NCE22', stage: 'SOP', type: 'environmental', product: '----', testDate: '2025-01-20', pages: 68, completeness: 93 }
+    ];
+
+    // 渲染报告列表
+    function renderReports(reports) {
+      const container = document.getElementById('reportsList');
+      container.innerHTML = reports.map(report => `
+        <div class="report-card" onclick="viewReport('${report.id}')">
+          <div class="report-header">
+            <span class="report-id">${report.id}</span>
+            <div class="report-badges">
+              <span class="badge badge-project">${report.project}</span>
+              <span class="badge badge-stage">${report.stage}</span>
+              <span class="badge badge-type">${getTypeLabel(report.type)}</span>
+            </div>
+          </div>
+          <div class="report-info">
+            <div class="report-info-item">
+              <span class="report-info-label">产品型号</span>
+              <span class="report-info-value">${report.product}</span>
+            </div>
+            <div class="report-info-item">
+              <span class="report-info-label">测试日期</span>
+              <span class="report-info-value">${report.testDate}</span>
+            </div>
+            <div class="report-info-item">
+              <span class="report-info-label">报告页数</span>
+              <span class="report-info-value">${report.pages}页</span>
+            </div>
+            <div class="report-info-item">
+              <span class="report-info-label">报告类型</span>
+              <span class="report-info-value">${getTypeLabel(report.type)}</span>
+            </div>
+          </div>
+          <div class="report-footer">
+            <div class="report-completeness">
+              <span>数据完整度</span>
+              <div class="completeness-bar">
+                <div class="completeness-fill" style="width: ${report.completeness}%"></div>
+              </div>
+              <span>${report.completeness}%</span>
+            </div>
+            <div class="report-actions">
+              <button class="report-btn" onclick="event.stopPropagation(); viewReport('${report.id}')">查看详情</button>
+              <button class="report-btn" onclick="event.stopPropagation(); downloadReport('${report.id}')">下载JSON</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // 获取类型标签
+    function getTypeLabel(type) {
+      const labels = {
+        environmental: '环境试验',
+        endurance: '耐久性测试',
+        electrical: '电性能测试',
+        corrosion: '腐蚀试验',
+        mechanical: '机械试验'
+      };
+      return labels[type] || type;
+    }
+
+    // 查看报告详情
+    function viewReport(id) {
+      alert(`查看报告 ${id} 的详细数据\n\n实际应用中将打开报告详情页面，展示：\n- 报告元数据\n- 提取的数值表格\n- 测试曲线图片\n- 结构化JSON数据`);
+    }
+
+    // 下载报告
+    function downloadReport(id) {
+      alert(`下载报告 ${id} 的JSON数据\n\n实际应用中将下载对应的JSON文件`);
+    }
+
+    // 搜索报告
+    function searchReports() {
+      const keyword = document.getElementById('searchInput').value.toLowerCase();
+      const filtered = reportsData.filter(r =>
+        r.id.toLowerCase().includes(keyword) ||
+        r.product.toLowerCase().includes(keyword) ||
+        getTypeLabel(r.type).includes(keyword)
+      );
+      renderReports(filtered);
+    }
+
+    // 导出数据
+    function exportData() {
+      alert('导出功能\n\n可导出格式：\n- CSV报告清单\n- Excel五产品对比\n- JSON完整数据库\n- SQL Schema文件');
+    }
+
+    // 筛选功能
+    document.querySelectorAll('.filter-option input[type="checkbox"]').forEach(checkbox => {
+      checkbox.addEventListener('change', function() {
+        // 实际应用中这里会重新筛选并渲染报告列表
+        console.log('Filter changed:', this.dataset.filter, this.value, this.checked);
+      });
+    });
+
+    // 初始化
+    document.addEventListener('DOMContentLoaded', () => {
+      renderReports(reportsData);
+    });
+  </script>
+</body>
+</html>

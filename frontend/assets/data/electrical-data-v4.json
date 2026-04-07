@@ -1,0 +1,1662 @@
+{
+  "metadata": {
+    "generatedAt": "2026-04-01T14:45:40.220Z",
+    "version": "4.1-improved",
+    "description": "OBC电性能试验数据（改进提取版）",
+    "totalReports": 8,
+    "dataQuality": {
+      "high": 2,
+      "medium": 1,
+      "low": 5
+    }
+  },
+  "products": [
+    {
+      "id": "product_1",
+      "name": "NCE13_AC源适应性",
+      "fileName": "QA24XX1XT3381.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VRZKNE433DC21",
+        "reportId": "QA24XX1X",
+        "stage": "ECV",
+        "project": "NCE13",
+        "productName": "高低压充电系统总成",
+        "testDate": "2024-08-24"
+      },
+      "efficiency": {
+        "peakEfficiency": null,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": null,
+        "quarterLoadEfficiency": null,
+        "curve": [],
+        "dataPoints": 0
+      },
+      "electrical": {
+        "ratedPower": null,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": null,
+        "outputVoltageMin": null,
+        "outputVoltageMax": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 0,
+        "hasEfficiencyCurve": false,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 0
+      },
+      "deepMiningInfo": {
+        "testName": "AC源适应性",
+        "testItems": [],
+        "textLength": 93852,
+        "pageCount": "N/A"
+      }
+    },
+    {
+      "id": "product_2",
+      "name": "NCE16_AC源适应性",
+      "fileName": "QA24XX5XU9781.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VRI223B900017B",
+        "reportId": "QA24XX5X",
+        "stage": "SOP",
+        "project": "NCE16",
+        "productName": "高低压充电系统总成",
+        "testDate": "2024-10-30"
+      },
+      "efficiency": {
+        "peakEfficiency": null,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": null,
+        "quarterLoadEfficiency": null,
+        "curve": [],
+        "dataPoints": 0
+      },
+      "electrical": {
+        "ratedPower": 20.6,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": null,
+        "outputVoltageMin": null,
+        "outputVoltageMax": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 20,
+        "hasEfficiencyCurve": false,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 0
+      },
+      "deepMiningInfo": {
+        "testName": "AC源适应性",
+        "testItems": [],
+        "textLength": 105738,
+        "pageCount": "N/A"
+      }
+    },
+    {
+      "id": "product_3",
+      "name": "NCE16_充电逆变DCDC电性能",
+      "fileName": "QA24XX1XV9611.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VRI223B900017A",
+        "reportId": "QA24XX1X",
+        "stage": "SOP",
+        "project": "NCE16",
+        "productName": "高低压充电系统总成",
+        "testDate": "2024-11-29"
+      },
+      "efficiency": {
+        "peakEfficiency": 92.91,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": 93.8,
+        "quarterLoadEfficiency": 94.2,
+        "curve": [
+          {
+            "loadPercentage": 5,
+            "efficiency": 87.3
+          },
+          {
+            "loadPercentage": 10,
+            "efficiency": 91.2
+          },
+          {
+            "loadPercentage": 15,
+            "efficiency": 92.2
+          },
+          {
+            "loadPercentage": 20,
+            "efficiency": 94.1
+          },
+          {
+            "loadPercentage": 25,
+            "efficiency": 94.2
+          },
+          {
+            "loadPercentage": 30,
+            "efficiency": 94.3
+          },
+          {
+            "loadPercentage": 35,
+            "efficiency": 94.1
+          },
+          {
+            "loadPercentage": 40,
+            "efficiency": 94
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 93.8
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 93.7
+          },
+          {
+            "loadPercentage": 70,
+            "efficiency": 92.9
+          },
+          {
+            "loadPercentage": 80,
+            "efficiency": 92.1
+          },
+          {
+            "loadPercentage": 90,
+            "efficiency": 91.7
+          }
+        ],
+        "dataPoints": 13
+      },
+      "electrical": {
+        "ratedPower": 20.6,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": 300,
+        "inputVoltageMax": 480,
+        "outputVoltageMin": 250,
+        "outputVoltageMax": 500
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [
+          87.3,
+          91.2,
+          92.2,
+          94.1,
+          94.2,
+          94.3,
+          94.1,
+          94,
+          93.8,
+          93.7,
+          92.9,
+          92.1,
+          91.7
+        ],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 80,
+        "hasEfficiencyCurve": true,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 13
+      },
+      "deepMiningInfo": {
+        "testName": "充电逆变DCDC电性能",
+        "testItems": [],
+        "textLength": 82161,
+        "pageCount": "N/A"
+      }
+    },
+    {
+      "id": "product_4",
+      "name": "NCE16_电性能三项测试",
+      "fileName": "QA24XX2XV9611.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VRI223B900017A",
+        "reportId": "QA24XX2X",
+        "stage": "SOP",
+        "project": "NCE16",
+        "productName": "高低压充电系统总成",
+        "testDate": "2024-12-21"
+      },
+      "efficiency": {
+        "peakEfficiency": null,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": null,
+        "quarterLoadEfficiency": null,
+        "curve": [],
+        "dataPoints": 0
+      },
+      "electrical": {
+        "ratedPower": null,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": null,
+        "outputVoltageMin": null,
+        "outputVoltageMax": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 0,
+        "hasEfficiencyCurve": false,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 0
+      },
+      "deepMiningInfo": {
+        "testName": "电性能三项测试",
+        "testItems": [],
+        "textLength": 6108,
+        "pageCount": "N/A"
+      }
+    },
+    {
+      "id": "product_5",
+      "name": "NCE16_综合电性能",
+      "fileName": "QA24XX4XT5151.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VR1223B900017B",
+        "reportId": "QA24XX4X",
+        "stage": "SOP",
+        "project": "NCE16",
+        "productName": "高低压充电系统总成",
+        "testDate": null
+      },
+      "efficiency": {
+        "peakEfficiency": null,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": null,
+        "quarterLoadEfficiency": null,
+        "curve": [],
+        "dataPoints": 0
+      },
+      "electrical": {
+        "ratedPower": 6.52,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": null,
+        "outputVoltageMin": 250,
+        "outputVoltageMax": 500
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 30,
+        "hasEfficiencyCurve": false,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 0
+      },
+      "deepMiningInfo": {
+        "testName": "综合电性能",
+        "testItems": [],
+        "textLength": 201644,
+        "pageCount": "N/A"
+      }
+    },
+    {
+      "id": "product_6",
+      "name": "NCE21_AC源适应性",
+      "fileName": "QA25XX4XP3531.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VRZKNE042BD02",
+        "reportId": "QA25XX4X",
+        "stage": "PV",
+        "project": "NCE21",
+        "productName": "高低压充电系统总成",
+        "testDate": "2025-04-16"
+      },
+      "efficiency": {
+        "peakEfficiency": null,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": null,
+        "quarterLoadEfficiency": null,
+        "curve": [],
+        "dataPoints": 0
+      },
+      "electrical": {
+        "ratedPower": null,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": null,
+        "outputVoltageMin": null,
+        "outputVoltageMax": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 0,
+        "hasEfficiencyCurve": false,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 0
+      },
+      "deepMiningInfo": {
+        "testName": "AC源适应性",
+        "testItems": [],
+        "textLength": 41856,
+        "pageCount": "N/A"
+      }
+    },
+    {
+      "id": "product_7",
+      "name": "NCE21_OBC DCDC逆变电性能",
+      "fileName": "QA25XX7XP3531.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VRZKNE042BD02",
+        "reportId": "QA25XX7X",
+        "stage": "PV",
+        "project": "NCE21",
+        "productName": "高低压充电系统总成",
+        "testDate": "2025-04-16"
+      },
+      "efficiency": {
+        "peakEfficiency": 96.76,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": 96.21,
+        "quarterLoadEfficiency": 96.75,
+        "curve": [
+          {
+            "loadPercentage": 5,
+            "efficiency": 89.42
+          },
+          {
+            "loadPercentage": 10,
+            "efficiency": 92.72
+          },
+          {
+            "loadPercentage": 15,
+            "efficiency": 93.69
+          },
+          {
+            "loadPercentage": 20,
+            "efficiency": 96.5
+          },
+          {
+            "loadPercentage": 25,
+            "efficiency": 96.75
+          },
+          {
+            "loadPercentage": 30,
+            "efficiency": 96.76
+          },
+          {
+            "loadPercentage": 35,
+            "efficiency": 96.64
+          },
+          {
+            "loadPercentage": 40,
+            "efficiency": 96.5
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 96.21
+          },
+          {
+            "loadPercentage": 60,
+            "efficiency": 95.77
+          },
+          {
+            "loadPercentage": 70,
+            "efficiency": 95.46
+          },
+          {
+            "loadPercentage": 80,
+            "efficiency": 95
+          },
+          {
+            "loadPercentage": 90,
+            "efficiency": 94.53
+          }
+        ],
+        "dataPoints": 13
+      },
+      "electrical": {
+        "ratedPower": 3.6,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": 16,
+        "inputVoltageMin": 570,
+        "inputVoltageMax": 915,
+        "outputVoltageMin": 430,
+        "outputVoltageMax": 925
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [
+          89.42,
+          92.72,
+          93.69,
+          96.5,
+          96.75,
+          96.76,
+          96.64,
+          96.5,
+          96.21,
+          95.77,
+          95.46,
+          95,
+          94.53
+        ],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 80,
+        "hasEfficiencyCurve": true,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 13
+      },
+      "deepMiningInfo": {
+        "testName": "OBC DCDC逆变电性能",
+        "testItems": [],
+        "textLength": 49007,
+        "pageCount": "N/A"
+      }
+    },
+    {
+      "id": "product_8",
+      "name": "NCE21_AC源适应性",
+      "fileName": "QA25XX1XR1801.pdf",
+      "extractedAt": "2026-04-01T14:45:40.220Z",
+      "productInfo": {
+        "model": "VRZKNE042BD02",
+        "reportId": "QA25XX1X",
+        "stage": "Unknown",
+        "project": "NCE21",
+        "productName": "高低压充电系统总成",
+        "testDate": "2025-06-13"
+      },
+      "efficiency": {
+        "peakEfficiency": null,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": null,
+        "quarterLoadEfficiency": null,
+        "curve": [],
+        "dataPoints": 0
+      },
+      "electrical": {
+        "ratedPower": null,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": null,
+        "outputVoltageMin": null,
+        "outputVoltageMax": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 0,
+        "hasEfficiencyCurve": false,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 0
+      },
+      "deepMiningInfo": {
+        "testName": "AC源适应性",
+        "testItems": [],
+        "textLength": 8900,
+        "pageCount": "N/A"
+      }
+    }
+  ],
+  "summary": {
+    "byProduct": {
+      "NCE13": [
+        {
+          "id": "product_1",
+          "name": "NCE13_AC源适应性",
+          "fileName": "QA24XX1XT3381.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VRZKNE433DC21",
+            "reportId": "QA24XX1X",
+            "stage": "ECV",
+            "project": "NCE13",
+            "productName": "高低压充电系统总成",
+            "testDate": "2024-08-24"
+          },
+          "efficiency": {
+            "peakEfficiency": null,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": null,
+            "quarterLoadEfficiency": null,
+            "curve": [],
+            "dataPoints": 0
+          },
+          "electrical": {
+            "ratedPower": null,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": null,
+            "inputVoltageMin": null,
+            "inputVoltageMax": null,
+            "outputVoltageMin": null,
+            "outputVoltageMax": null
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 0,
+            "hasEfficiencyCurve": false,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 0
+          },
+          "deepMiningInfo": {
+            "testName": "AC源适应性",
+            "testItems": [],
+            "textLength": 93852,
+            "pageCount": "N/A"
+          }
+        }
+      ],
+      "NCE16": [
+        {
+          "id": "product_2",
+          "name": "NCE16_AC源适应性",
+          "fileName": "QA24XX5XU9781.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VRI223B900017B",
+            "reportId": "QA24XX5X",
+            "stage": "SOP",
+            "project": "NCE16",
+            "productName": "高低压充电系统总成",
+            "testDate": "2024-10-30"
+          },
+          "efficiency": {
+            "peakEfficiency": null,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": null,
+            "quarterLoadEfficiency": null,
+            "curve": [],
+            "dataPoints": 0
+          },
+          "electrical": {
+            "ratedPower": 20.6,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": null,
+            "inputVoltageMin": null,
+            "inputVoltageMax": null,
+            "outputVoltageMin": null,
+            "outputVoltageMax": null
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 20,
+            "hasEfficiencyCurve": false,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 0
+          },
+          "deepMiningInfo": {
+            "testName": "AC源适应性",
+            "testItems": [],
+            "textLength": 105738,
+            "pageCount": "N/A"
+          }
+        },
+        {
+          "id": "product_3",
+          "name": "NCE16_充电逆变DCDC电性能",
+          "fileName": "QA24XX1XV9611.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VRI223B900017A",
+            "reportId": "QA24XX1X",
+            "stage": "SOP",
+            "project": "NCE16",
+            "productName": "高低压充电系统总成",
+            "testDate": "2024-11-29"
+          },
+          "efficiency": {
+            "peakEfficiency": 92.91,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": 93.8,
+            "quarterLoadEfficiency": 94.2,
+            "curve": [
+              {
+                "loadPercentage": 5,
+                "efficiency": 87.3
+              },
+              {
+                "loadPercentage": 10,
+                "efficiency": 91.2
+              },
+              {
+                "loadPercentage": 15,
+                "efficiency": 92.2
+              },
+              {
+                "loadPercentage": 20,
+                "efficiency": 94.1
+              },
+              {
+                "loadPercentage": 25,
+                "efficiency": 94.2
+              },
+              {
+                "loadPercentage": 30,
+                "efficiency": 94.3
+              },
+              {
+                "loadPercentage": 35,
+                "efficiency": 94.1
+              },
+              {
+                "loadPercentage": 40,
+                "efficiency": 94
+              },
+              {
+                "loadPercentage": 50,
+                "efficiency": 93.8
+              },
+              {
+                "loadPercentage": 60,
+                "efficiency": 93.7
+              },
+              {
+                "loadPercentage": 70,
+                "efficiency": 92.9
+              },
+              {
+                "loadPercentage": 80,
+                "efficiency": 92.1
+              },
+              {
+                "loadPercentage": 90,
+                "efficiency": 91.7
+              }
+            ],
+            "dataPoints": 13
+          },
+          "electrical": {
+            "ratedPower": 20.6,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": null,
+            "inputVoltageMin": 300,
+            "inputVoltageMax": 480,
+            "outputVoltageMin": 250,
+            "outputVoltageMax": 500
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [
+              87.3,
+              91.2,
+              92.2,
+              94.1,
+              94.2,
+              94.3,
+              94.1,
+              94,
+              93.8,
+              93.7,
+              92.9,
+              92.1,
+              91.7
+            ],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 80,
+            "hasEfficiencyCurve": true,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 13
+          },
+          "deepMiningInfo": {
+            "testName": "充电逆变DCDC电性能",
+            "testItems": [],
+            "textLength": 82161,
+            "pageCount": "N/A"
+          }
+        },
+        {
+          "id": "product_4",
+          "name": "NCE16_电性能三项测试",
+          "fileName": "QA24XX2XV9611.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VRI223B900017A",
+            "reportId": "QA24XX2X",
+            "stage": "SOP",
+            "project": "NCE16",
+            "productName": "高低压充电系统总成",
+            "testDate": "2024-12-21"
+          },
+          "efficiency": {
+            "peakEfficiency": null,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": null,
+            "quarterLoadEfficiency": null,
+            "curve": [],
+            "dataPoints": 0
+          },
+          "electrical": {
+            "ratedPower": null,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": null,
+            "inputVoltageMin": null,
+            "inputVoltageMax": null,
+            "outputVoltageMin": null,
+            "outputVoltageMax": null
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 0,
+            "hasEfficiencyCurve": false,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 0
+          },
+          "deepMiningInfo": {
+            "testName": "电性能三项测试",
+            "testItems": [],
+            "textLength": 6108,
+            "pageCount": "N/A"
+          }
+        },
+        {
+          "id": "product_5",
+          "name": "NCE16_综合电性能",
+          "fileName": "QA24XX4XT5151.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VR1223B900017B",
+            "reportId": "QA24XX4X",
+            "stage": "SOP",
+            "project": "NCE16",
+            "productName": "高低压充电系统总成",
+            "testDate": null
+          },
+          "efficiency": {
+            "peakEfficiency": null,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": null,
+            "quarterLoadEfficiency": null,
+            "curve": [],
+            "dataPoints": 0
+          },
+          "electrical": {
+            "ratedPower": 6.52,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": null,
+            "inputVoltageMin": null,
+            "inputVoltageMax": null,
+            "outputVoltageMin": 250,
+            "outputVoltageMax": 500
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 30,
+            "hasEfficiencyCurve": false,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 0
+          },
+          "deepMiningInfo": {
+            "testName": "综合电性能",
+            "testItems": [],
+            "textLength": 201644,
+            "pageCount": "N/A"
+          }
+        }
+      ],
+      "NCE21": [
+        {
+          "id": "product_6",
+          "name": "NCE21_AC源适应性",
+          "fileName": "QA25XX4XP3531.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "reportId": "QA25XX4X",
+            "stage": "PV",
+            "project": "NCE21",
+            "productName": "高低压充电系统总成",
+            "testDate": "2025-04-16"
+          },
+          "efficiency": {
+            "peakEfficiency": null,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": null,
+            "quarterLoadEfficiency": null,
+            "curve": [],
+            "dataPoints": 0
+          },
+          "electrical": {
+            "ratedPower": null,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": null,
+            "inputVoltageMin": null,
+            "inputVoltageMax": null,
+            "outputVoltageMin": null,
+            "outputVoltageMax": null
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 0,
+            "hasEfficiencyCurve": false,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 0
+          },
+          "deepMiningInfo": {
+            "testName": "AC源适应性",
+            "testItems": [],
+            "textLength": 41856,
+            "pageCount": "N/A"
+          }
+        },
+        {
+          "id": "product_7",
+          "name": "NCE21_OBC DCDC逆变电性能",
+          "fileName": "QA25XX7XP3531.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "reportId": "QA25XX7X",
+            "stage": "PV",
+            "project": "NCE21",
+            "productName": "高低压充电系统总成",
+            "testDate": "2025-04-16"
+          },
+          "efficiency": {
+            "peakEfficiency": 96.76,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": 96.21,
+            "quarterLoadEfficiency": 96.75,
+            "curve": [
+              {
+                "loadPercentage": 5,
+                "efficiency": 89.42
+              },
+              {
+                "loadPercentage": 10,
+                "efficiency": 92.72
+              },
+              {
+                "loadPercentage": 15,
+                "efficiency": 93.69
+              },
+              {
+                "loadPercentage": 20,
+                "efficiency": 96.5
+              },
+              {
+                "loadPercentage": 25,
+                "efficiency": 96.75
+              },
+              {
+                "loadPercentage": 30,
+                "efficiency": 96.76
+              },
+              {
+                "loadPercentage": 35,
+                "efficiency": 96.64
+              },
+              {
+                "loadPercentage": 40,
+                "efficiency": 96.5
+              },
+              {
+                "loadPercentage": 50,
+                "efficiency": 96.21
+              },
+              {
+                "loadPercentage": 60,
+                "efficiency": 95.77
+              },
+              {
+                "loadPercentage": 70,
+                "efficiency": 95.46
+              },
+              {
+                "loadPercentage": 80,
+                "efficiency": 95
+              },
+              {
+                "loadPercentage": 90,
+                "efficiency": 94.53
+              }
+            ],
+            "dataPoints": 13
+          },
+          "electrical": {
+            "ratedPower": 3.6,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": 16,
+            "inputVoltageMin": 570,
+            "inputVoltageMax": 915,
+            "outputVoltageMin": 430,
+            "outputVoltageMax": 925
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [
+              89.42,
+              92.72,
+              93.69,
+              96.5,
+              96.75,
+              96.76,
+              96.64,
+              96.5,
+              96.21,
+              95.77,
+              95.46,
+              95,
+              94.53
+            ],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 80,
+            "hasEfficiencyCurve": true,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 13
+          },
+          "deepMiningInfo": {
+            "testName": "OBC DCDC逆变电性能",
+            "testItems": [],
+            "textLength": 49007,
+            "pageCount": "N/A"
+          }
+        },
+        {
+          "id": "product_8",
+          "name": "NCE21_AC源适应性",
+          "fileName": "QA25XX1XR1801.pdf",
+          "extractedAt": "2026-04-01T14:45:40.220Z",
+          "productInfo": {
+            "model": "VRZKNE042BD02",
+            "reportId": "QA25XX1X",
+            "stage": "Unknown",
+            "project": "NCE21",
+            "productName": "高低压充电系统总成",
+            "testDate": "2025-06-13"
+          },
+          "efficiency": {
+            "peakEfficiency": null,
+            "fullLoadEfficiency": null,
+            "halfLoadEfficiency": null,
+            "quarterLoadEfficiency": null,
+            "curve": [],
+            "dataPoints": 0
+          },
+          "electrical": {
+            "ratedPower": null,
+            "ratedPowerUnit": "kW",
+            "maxCurrent": null,
+            "inputVoltageMin": null,
+            "inputVoltageMax": null,
+            "outputVoltageMin": null,
+            "outputVoltageMax": null
+          },
+          "powerFactor": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "thd": {
+            "curve": [],
+            "at25Percent": null,
+            "at50Percent": null,
+            "at100Percent": null
+          },
+          "testData": {
+            "inputVoltage": [],
+            "inputCurrent": [],
+            "outputVoltage": [],
+            "outputCurrent": [],
+            "efficiency": [],
+            "powerFactor": []
+          },
+          "dataQuality": {
+            "completeness": 0,
+            "hasEfficiencyCurve": false,
+            "hasPowerFactorData": false,
+            "hasTHDData": false,
+            "tablesDetected": 0
+          },
+          "deepMiningInfo": {
+            "testName": "AC源适应性",
+            "testItems": [],
+            "textLength": 8900,
+            "pageCount": "N/A"
+          }
+        }
+      ]
+    },
+    "efficiencyRanking": [
+      {
+        "product": "NCE21",
+        "stage": "PV",
+        "model": "VRZKNE042BD02",
+        "peakEfficiency": 96.76,
+        "dataPoints": 13
+      },
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VRI223B900017A",
+        "peakEfficiency": 92.91,
+        "dataPoints": 13
+      }
+    ],
+    "dataQualityRanking": [
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VRI223B900017A",
+        "quality": 80,
+        "hasCurve": true,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE21",
+        "stage": "PV",
+        "model": "VRZKNE042BD02",
+        "quality": 80,
+        "hasCurve": true,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VR1223B900017B",
+        "quality": 30,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VRI223B900017B",
+        "quality": 20,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE13",
+        "stage": "ECV",
+        "model": "VRZKNE433DC21",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE16",
+        "stage": "SOP",
+        "model": "VRI223B900017A",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE21",
+        "stage": "PV",
+        "model": "VRZKNE042BD02",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      },
+      {
+        "product": "NCE21",
+        "stage": "Unknown",
+        "model": "VRZKNE042BD02",
+        "quality": 0,
+        "hasCurve": false,
+        "hasPF": false,
+        "hasTHD": false
+      }
+    ]
+  },
+  "efficiencyComparison": {
+    "byLoadPoint": {
+      "5%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 87.3
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 89.42
+        }
+      ],
+      "10%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 91.2
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 92.72
+        }
+      ],
+      "15%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 92.2
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 93.69
+        }
+      ],
+      "20%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 94.1
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.5
+        }
+      ],
+      "25%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 94.2
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.75
+        }
+      ],
+      "30%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 94.3
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.76
+        }
+      ],
+      "35%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 94.1
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.64
+        }
+      ],
+      "40%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 94
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.5
+        }
+      ],
+      "50%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 93.8
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.21
+        }
+      ],
+      "60%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 93.7
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 95.77
+        }
+      ],
+      "70%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 92.9
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 95.46
+        }
+      ],
+      "80%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 92.1
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 95
+        }
+      ],
+      "90%": [
+        {
+          "productId": "NCE16",
+          "model": "VRI223B900017A",
+          "efficiency": 91.7
+        },
+        {
+          "productId": "NCE21",
+          "model": "VRZKNE042BD02",
+          "efficiency": 94.53
+        }
+      ]
+    },
+    "peakEfficiencyRanking": [
+      {
+        "productId": "NCE21",
+        "model": "VRZKNE042BD02",
+        "peakEfficiency": 96.76,
+        "stage": "PV",
+        "dataPoints": 13
+      },
+      {
+        "productId": "NCE16",
+        "model": "VRI223B900017A",
+        "peakEfficiency": 92.91,
+        "stage": "SOP",
+        "dataPoints": 13
+      }
+    ],
+    "averageEfficiencyByProduct": [
+      {
+        "productId": "NCE21",
+        "model": "VRZKNE042BD02",
+        "averageEfficiency": 95.07,
+        "dataPoints": 13
+      },
+      {
+        "productId": "NCE16",
+        "model": "VRI223B900017A",
+        "averageEfficiency": 92.74,
+        "dataPoints": 13
+      }
+    ]
+  },
+  "electricalParameters": {
+    "inputVoltageRanges": [
+      {
+        "productId": "NCE16",
+        "model": "VRI223B900017A",
+        "min": 300,
+        "max": 480
+      },
+      {
+        "productId": "NCE21",
+        "model": "VRZKNE042BD02",
+        "min": 570,
+        "max": 915
+      }
+    ],
+    "outputVoltageRanges": [
+      {
+        "productId": "NCE16",
+        "model": "VRI223B900017A",
+        "min": 250,
+        "max": 500
+      },
+      {
+        "productId": "NCE16",
+        "model": "VR1223B900017B",
+        "min": 250,
+        "max": 500
+      },
+      {
+        "productId": "NCE21",
+        "model": "VRZKNE042BD02",
+        "min": 430,
+        "max": 925
+      }
+    ],
+    "powerRatings": [
+      {
+        "productId": "NCE16",
+        "model": "VRI223B900017B",
+        "power": 20.6
+      },
+      {
+        "productId": "NCE16",
+        "model": "VRI223B900017A",
+        "power": 20.6
+      },
+      {
+        "productId": "NCE16",
+        "model": "VR1223B900017B",
+        "power": 6.52
+      },
+      {
+        "productId": "NCE21",
+        "model": "VRZKNE042BD02",
+        "power": 3.6
+      }
+    ],
+    "currentRatings": [
+      {
+        "productId": "NCE21",
+        "model": "VRZKNE042BD02",
+        "current": 16
+      }
+    ]
+  }
+}

@@ -1,0 +1,1053 @@
+{
+  "metadata": {
+    "generatedAt": "2026-04-01T14:45:40.214Z",
+    "version": "3.1",
+    "totalReports": 46
+  },
+  "summary": {
+    "totalReports": 46,
+    "totalProducts": 10,
+    "byType": {
+      "耐久性": 23,
+      "环境试验": 8,
+      "腐蚀": 4,
+      "机械": 2,
+      "电性能": 8,
+      "其他": 1
+    }
+  },
+  "productMatrix": {
+    "VRZKNE001BC11": {
+      "project": "NCE11",
+      "stages": {
+        "SOP": {
+          "hasData": true,
+          "reportCount": 1,
+          "testTypes": [
+            "耐久性"
+          ],
+          "latestReport": null
+        }
+      }
+    },
+    "VRZKNE001BC21": {
+      "project": "NCE11",
+      "stages": {
+        "PV": {
+          "hasData": true,
+          "reportCount": 2,
+          "testTypes": [
+            "环境试验"
+          ],
+          "latestReport": "2025-04-04"
+        },
+        "Unknown": {
+          "hasData": true,
+          "reportCount": 1,
+          "testTypes": [
+            "环境试验"
+          ],
+          "latestReport": "2025-12-08"
+        }
+      }
+    },
+    "VRZKNE433DC21": {
+      "project": "NCE13",
+      "stages": {
+        "ECV": {
+          "hasData": true,
+          "reportCount": 6,
+          "testTypes": [
+            "环境试验",
+            "耐久性",
+            "腐蚀",
+            "电性能"
+          ],
+          "latestReport": "2024-09-20"
+        },
+        "Unknown": {
+          "hasData": true,
+          "reportCount": 2,
+          "testTypes": [
+            "耐久性"
+          ],
+          "latestReport": "2024-07-19"
+        },
+        "PV": {
+          "hasData": true,
+          "reportCount": 5,
+          "testTypes": [
+            "环境试验",
+            "耐久性"
+          ],
+          "latestReport": "2024-11-28"
+        }
+      }
+    },
+    "VRZKNE433DC11": {
+      "project": "NCE13",
+      "stages": {
+        "ECV": {
+          "hasData": true,
+          "reportCount": 1,
+          "testTypes": [
+            "机械"
+          ],
+          "latestReport": "2024-08-30"
+        },
+        "PV": {
+          "hasData": true,
+          "reportCount": 1,
+          "testTypes": [
+            "腐蚀"
+          ],
+          "latestReport": "2025-01-22"
+        }
+      }
+    },
+    "VRI223B900017B": {
+      "project": "NCE16",
+      "stages": {
+        "SOP": {
+          "hasData": true,
+          "reportCount": 6,
+          "testTypes": [
+            "耐久性",
+            "电性能"
+          ],
+          "latestReport": "2024-10-30"
+        }
+      }
+    },
+    "VRI223B900017A": {
+      "project": "NCE16",
+      "stages": {
+        "SOP": {
+          "hasData": true,
+          "reportCount": 2,
+          "testTypes": [
+            "电性能"
+          ],
+          "latestReport": "2024-12-21"
+        }
+      }
+    },
+    "VR1223B900017B": {
+      "project": "NCE16",
+      "stages": {
+        "SOP": {
+          "hasData": true,
+          "reportCount": 1,
+          "testTypes": [
+            "电性能"
+          ],
+          "latestReport": null
+        }
+      }
+    },
+    "NCE21": {
+      "project": "NCE21",
+      "stages": {
+        "ECV": {
+          "hasData": true,
+          "reportCount": 2,
+          "testTypes": [
+            "耐久性",
+            "其他"
+          ],
+          "latestReport": "2024-09-06"
+        }
+      }
+    },
+    "VRZKNE042BD02": {
+      "project": "NCE21",
+      "stages": {
+        "DV": {
+          "hasData": true,
+          "reportCount": 2,
+          "testTypes": [
+            "耐久性"
+          ],
+          "latestReport": "2024-11-07"
+        },
+        "ECV": {
+          "hasData": true,
+          "reportCount": 4,
+          "testTypes": [
+            "耐久性",
+            "腐蚀",
+            "机械",
+            "环境试验"
+          ],
+          "latestReport": "2025-01-25"
+        },
+        "PV": {
+          "hasData": true,
+          "reportCount": 6,
+          "testTypes": [
+            "环境试验",
+            "耐久性",
+            "电性能"
+          ],
+          "latestReport": "2025-04-16"
+        },
+        "Unknown": {
+          "hasData": true,
+          "reportCount": 2,
+          "testTypes": [
+            "耐久性",
+            "电性能"
+          ],
+          "latestReport": "2025-06-15"
+        }
+      }
+    },
+    "NCE22": {
+      "project": "NCE22",
+      "stages": {
+        "DV": {
+          "hasData": true,
+          "reportCount": 2,
+          "testTypes": [
+            "耐久性"
+          ],
+          "latestReport": "2025-03-30"
+        }
+      }
+    }
+  },
+  "coverageAnalysis": {
+    "VRZKNE001BC11": {
+      "model": "VRZKNE001BC11",
+      "stage": "NCE11",
+      "totalReports": 1,
+      "coverageRate": 20,
+      "byType": {
+        "电性能": false,
+        "耐久性": true,
+        "环境试验": false,
+        "腐蚀": false,
+        "机械": false
+      },
+      "missingTests": [
+        "电性能",
+        "环境试验",
+        "腐蚀",
+        "机械"
+      ]
+    },
+    "VRZKNE001BC21": {
+      "model": "VRZKNE001BC21",
+      "stage": "NCE11",
+      "totalReports": 3,
+      "coverageRate": 20,
+      "byType": {
+        "电性能": false,
+        "耐久性": false,
+        "环境试验": true,
+        "腐蚀": false,
+        "机械": false
+      },
+      "missingTests": [
+        "电性能",
+        "耐久性",
+        "腐蚀",
+        "机械"
+      ]
+    },
+    "VRZKNE433DC21": {
+      "model": "VRZKNE433DC21",
+      "stage": "NCE13",
+      "totalReports": 13,
+      "coverageRate": 80,
+      "byType": {
+        "电性能": true,
+        "耐久性": true,
+        "环境试验": true,
+        "腐蚀": true,
+        "机械": false
+      },
+      "missingTests": [
+        "机械"
+      ]
+    },
+    "VRZKNE433DC11": {
+      "model": "VRZKNE433DC11",
+      "stage": "NCE13",
+      "totalReports": 2,
+      "coverageRate": 40,
+      "byType": {
+        "电性能": false,
+        "耐久性": false,
+        "环境试验": false,
+        "腐蚀": true,
+        "机械": true
+      },
+      "missingTests": [
+        "电性能",
+        "耐久性",
+        "环境试验"
+      ]
+    },
+    "VRI223B900017B": {
+      "model": "VRI223B900017B",
+      "stage": "NCE16",
+      "totalReports": 6,
+      "coverageRate": 40,
+      "byType": {
+        "电性能": true,
+        "耐久性": true,
+        "环境试验": false,
+        "腐蚀": false,
+        "机械": false
+      },
+      "missingTests": [
+        "环境试验",
+        "腐蚀",
+        "机械"
+      ]
+    },
+    "VRI223B900017A": {
+      "model": "VRI223B900017A",
+      "stage": "NCE16",
+      "totalReports": 2,
+      "coverageRate": 20,
+      "byType": {
+        "电性能": true,
+        "耐久性": false,
+        "环境试验": false,
+        "腐蚀": false,
+        "机械": false
+      },
+      "missingTests": [
+        "耐久性",
+        "环境试验",
+        "腐蚀",
+        "机械"
+      ]
+    },
+    "VR1223B900017B": {
+      "model": "VR1223B900017B",
+      "stage": "NCE16",
+      "totalReports": 1,
+      "coverageRate": 20,
+      "byType": {
+        "电性能": true,
+        "耐久性": false,
+        "环境试验": false,
+        "腐蚀": false,
+        "机械": false
+      },
+      "missingTests": [
+        "耐久性",
+        "环境试验",
+        "腐蚀",
+        "机械"
+      ]
+    },
+    "NCE21": {
+      "model": "NCE21",
+      "stage": "NCE21",
+      "totalReports": 2,
+      "coverageRate": 20,
+      "byType": {
+        "电性能": false,
+        "耐久性": true,
+        "环境试验": false,
+        "腐蚀": false,
+        "机械": false
+      },
+      "missingTests": [
+        "电性能",
+        "环境试验",
+        "腐蚀",
+        "机械"
+      ]
+    },
+    "VRZKNE042BD02": {
+      "model": "VRZKNE042BD02",
+      "stage": "NCE21",
+      "totalReports": 14,
+      "coverageRate": 100,
+      "byType": {
+        "电性能": true,
+        "耐久性": true,
+        "环境试验": true,
+        "腐蚀": true,
+        "机械": true
+      },
+      "missingTests": []
+    },
+    "NCE22": {
+      "model": "NCE22",
+      "stage": "NCE22",
+      "totalReports": 2,
+      "coverageRate": 20,
+      "byType": {
+        "电性能": false,
+        "耐久性": true,
+        "环境试验": false,
+        "腐蚀": false,
+        "机械": false
+      },
+      "missingTests": [
+        "电性能",
+        "环境试验",
+        "腐蚀",
+        "机械"
+      ]
+    }
+  },
+  "rankings": {
+    "byReportCount": [
+      {
+        "model": "VRZKNE042BD02",
+        "count": 14,
+        "project": "NCE21"
+      },
+      {
+        "model": "VRZKNE433DC21",
+        "count": 13,
+        "project": "NCE13"
+      },
+      {
+        "model": "VRI223B900017B",
+        "count": 6,
+        "project": "NCE16"
+      },
+      {
+        "model": "VRZKNE001BC21",
+        "count": 3,
+        "project": "NCE11"
+      },
+      {
+        "model": "VRZKNE433DC11",
+        "count": 2,
+        "project": "NCE13"
+      },
+      {
+        "model": "VRI223B900017A",
+        "count": 2,
+        "project": "NCE16"
+      },
+      {
+        "model": "NCE21",
+        "count": 2,
+        "project": "NCE21"
+      },
+      {
+        "model": "NCE22",
+        "count": 2,
+        "project": "NCE22"
+      },
+      {
+        "model": "VRZKNE001BC11",
+        "count": 1,
+        "project": "NCE11"
+      },
+      {
+        "model": "VR1223B900017B",
+        "count": 1,
+        "project": "NCE16"
+      }
+    ],
+    "byTestCoverage": [
+      {
+        "model": "VRZKNE042BD02",
+        "stage": "NCE21",
+        "totalReports": 14,
+        "coverageRate": 100,
+        "byType": {
+          "电性能": true,
+          "耐久性": true,
+          "环境试验": true,
+          "腐蚀": true,
+          "机械": true
+        },
+        "missingTests": []
+      },
+      {
+        "model": "VRZKNE433DC21",
+        "stage": "NCE13",
+        "totalReports": 13,
+        "coverageRate": 80,
+        "byType": {
+          "电性能": true,
+          "耐久性": true,
+          "环境试验": true,
+          "腐蚀": true,
+          "机械": false
+        },
+        "missingTests": [
+          "机械"
+        ]
+      },
+      {
+        "model": "VRZKNE433DC11",
+        "stage": "NCE13",
+        "totalReports": 2,
+        "coverageRate": 40,
+        "byType": {
+          "电性能": false,
+          "耐久性": false,
+          "环境试验": false,
+          "腐蚀": true,
+          "机械": true
+        },
+        "missingTests": [
+          "电性能",
+          "耐久性",
+          "环境试验"
+        ]
+      },
+      {
+        "model": "VRI223B900017B",
+        "stage": "NCE16",
+        "totalReports": 6,
+        "coverageRate": 40,
+        "byType": {
+          "电性能": true,
+          "耐久性": true,
+          "环境试验": false,
+          "腐蚀": false,
+          "机械": false
+        },
+        "missingTests": [
+          "环境试验",
+          "腐蚀",
+          "机械"
+        ]
+      },
+      {
+        "model": "VRZKNE001BC11",
+        "stage": "NCE11",
+        "totalReports": 1,
+        "coverageRate": 20,
+        "byType": {
+          "电性能": false,
+          "耐久性": true,
+          "环境试验": false,
+          "腐蚀": false,
+          "机械": false
+        },
+        "missingTests": [
+          "电性能",
+          "环境试验",
+          "腐蚀",
+          "机械"
+        ]
+      },
+      {
+        "model": "VRZKNE001BC21",
+        "stage": "NCE11",
+        "totalReports": 3,
+        "coverageRate": 20,
+        "byType": {
+          "电性能": false,
+          "耐久性": false,
+          "环境试验": true,
+          "腐蚀": false,
+          "机械": false
+        },
+        "missingTests": [
+          "电性能",
+          "耐久性",
+          "腐蚀",
+          "机械"
+        ]
+      },
+      {
+        "model": "VRI223B900017A",
+        "stage": "NCE16",
+        "totalReports": 2,
+        "coverageRate": 20,
+        "byType": {
+          "电性能": true,
+          "耐久性": false,
+          "环境试验": false,
+          "腐蚀": false,
+          "机械": false
+        },
+        "missingTests": [
+          "耐久性",
+          "环境试验",
+          "腐蚀",
+          "机械"
+        ]
+      },
+      {
+        "model": "VR1223B900017B",
+        "stage": "NCE16",
+        "totalReports": 1,
+        "coverageRate": 20,
+        "byType": {
+          "电性能": true,
+          "耐久性": false,
+          "环境试验": false,
+          "腐蚀": false,
+          "机械": false
+        },
+        "missingTests": [
+          "耐久性",
+          "环境试验",
+          "腐蚀",
+          "机械"
+        ]
+      },
+      {
+        "model": "NCE21",
+        "stage": "NCE21",
+        "totalReports": 2,
+        "coverageRate": 20,
+        "byType": {
+          "电性能": false,
+          "耐久性": true,
+          "环境试验": false,
+          "腐蚀": false,
+          "机械": false
+        },
+        "missingTests": [
+          "电性能",
+          "环境试验",
+          "腐蚀",
+          "机械"
+        ]
+      },
+      {
+        "model": "NCE22",
+        "stage": "NCE22",
+        "totalReports": 2,
+        "coverageRate": 20,
+        "byType": {
+          "电性能": false,
+          "耐久性": true,
+          "环境试验": false,
+          "腐蚀": false,
+          "机械": false
+        },
+        "missingTests": [
+          "电性能",
+          "环境试验",
+          "腐蚀",
+          "机械"
+        ]
+      }
+    ],
+    "byStageProgress": [
+      {
+        "model": "VRZKNE001BC11",
+        "stage": "SOP",
+        "stageScore": 100
+      },
+      {
+        "model": "VRI223B900017B",
+        "stage": "SOP",
+        "stageScore": 100
+      },
+      {
+        "model": "VRI223B900017A",
+        "stage": "SOP",
+        "stageScore": 100
+      },
+      {
+        "model": "VR1223B900017B",
+        "stage": "SOP",
+        "stageScore": 100
+      },
+      {
+        "model": "VRZKNE042BD02",
+        "stage": "DV/ECV/PV/Unknown",
+        "stageScore": 75
+      },
+      {
+        "model": "NCE22",
+        "stage": "DV",
+        "stageScore": 75
+      },
+      {
+        "model": "VRZKNE001BC21",
+        "stage": "PV/Unknown",
+        "stageScore": 50
+      },
+      {
+        "model": "VRZKNE433DC21",
+        "stage": "ECV/Unknown/PV",
+        "stageScore": 50
+      },
+      {
+        "model": "VRZKNE433DC11",
+        "stage": "ECV/PV",
+        "stageScore": 50
+      },
+      {
+        "model": "NCE21",
+        "stage": "ECV",
+        "stageScore": 25
+      }
+    ]
+  },
+  "evolutionTimeline": {
+    "VRZKNE001BC11": {
+      "milestones": [
+        {
+          "date": null,
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        }
+      ]
+    },
+    "VRZKNE001BC21": {
+      "milestones": [
+        {
+          "date": "2025-04-04",
+          "testType": "环境试验",
+          "testSubtype": "环境+振动",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-12-08",
+          "testType": "环境试验",
+          "testSubtype": "环境+振动",
+          "reportId": "QA25XX1X",
+          "result": "通过"
+        },
+        {
+          "date": null,
+          "testType": "环境试验",
+          "testSubtype": "环境+振动",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        }
+      ]
+    },
+    "VRZKNE433DC21": {
+      "milestones": [
+        {
+          "date": "2024-07-11",
+          "testType": "环境试验",
+          "testSubtype": "温度循环+湿热",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-07-11",
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-07-15",
+          "testType": "腐蚀",
+          "testSubtype": "腐蚀试验",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-07-15",
+          "testType": "腐蚀",
+          "testSubtype": "腐蚀试验",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-07-19",
+          "testType": "耐久性",
+          "testSubtype": "OBC耐久",
+          "reportId": "QA24XX3X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-07-19",
+          "testType": "耐久性",
+          "testSubtype": "DCDC耐久",
+          "reportId": "QA24XX4X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-08-24",
+          "testType": "电性能",
+          "testSubtype": "AC源适应性",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-08-24",
+          "testType": "环境试验",
+          "testSubtype": "温度循环+湿热",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-09-20",
+          "testType": "环境试验",
+          "testSubtype": "噪声及化学负荷",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-10-11",
+          "testType": "耐久性",
+          "testSubtype": "充电耐久",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-10-11",
+          "testType": "耐久性",
+          "testSubtype": "放电耐久",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-11-28",
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-11-28",
+          "testType": "耐久性",
+          "testSubtype": "功率温度交变",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        }
+      ]
+    },
+    "VRZKNE433DC11": {
+      "milestones": [
+        {
+          "date": "2024-08-30",
+          "testType": "机械",
+          "testSubtype": "机械试验",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-01-22",
+          "testType": "腐蚀",
+          "testSubtype": "腐蚀试验",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        }
+      ]
+    },
+    "VRI223B900017B": {
+      "milestones": [
+        {
+          "date": "2024-10-30",
+          "testType": "耐久性",
+          "testSubtype": "充电耐久",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-10-30",
+          "testType": "耐久性",
+          "testSubtype": "DCDC耐久",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-10-30",
+          "testType": "耐久性",
+          "testSubtype": "放电耐久",
+          "reportId": "QA24XX3X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-10-30",
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA24XX4X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-10-30",
+          "testType": "电性能",
+          "testSubtype": "AC源适应性",
+          "reportId": "QA24XX5X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-10-30",
+          "testType": "耐久性",
+          "testSubtype": "功率温度交变",
+          "reportId": "QA24XX6X",
+          "result": "通过"
+        }
+      ]
+    },
+    "VRI223B900017A": {
+      "milestones": [
+        {
+          "date": "2024-11-29",
+          "testType": "电性能",
+          "testSubtype": "充电逆变DCDC电性能",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-12-21",
+          "testType": "电性能",
+          "testSubtype": "电性能三项测试",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        }
+      ]
+    },
+    "VR1223B900017B": {
+      "milestones": [
+        {
+          "date": null,
+          "testType": "电性能",
+          "testSubtype": "综合电性能",
+          "reportId": "QA24XX4X",
+          "result": "通过"
+        }
+      ]
+    },
+    "NCE21": {
+      "milestones": [
+        {
+          "date": "2024-09-06",
+          "testType": "耐久性",
+          "testSubtype": "放电耐久",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-09-06",
+          "testType": "其他",
+          "testSubtype": "SPTA_186_202409250008-NCE21-leg6.2 F2+输入开关试验+F2",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        }
+      ]
+    },
+    "VRZKNE042BD02": {
+      "milestones": [
+        {
+          "date": "2024-11-07",
+          "testType": "耐久性",
+          "testSubtype": "放电耐久",
+          "reportId": "QA24XX3X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-11-07",
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA24XX2X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-12-27",
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA24XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2024-12-27",
+          "testType": "环境试验",
+          "testSubtype": "噪声及化学负荷",
+          "reportId": "QA24XX3X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-01-22",
+          "testType": "腐蚀",
+          "testSubtype": "腐蚀试验",
+          "reportId": "QA24XX6X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-01-25",
+          "testType": "机械",
+          "testSubtype": "机械试验",
+          "reportId": "QA24XX4X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-04-16",
+          "testType": "环境试验",
+          "testSubtype": "温度循环+湿热",
+          "reportId": "QA25XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-04-16",
+          "testType": "耐久性",
+          "testSubtype": "OBC耐久",
+          "reportId": "QA25XX2X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-04-16",
+          "testType": "耐久性",
+          "testSubtype": "DCDC耐久",
+          "reportId": "QA25XX3X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-04-16",
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA25XX5X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-04-16",
+          "testType": "电性能",
+          "testSubtype": "AC源适应性",
+          "reportId": "QA25XX4X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-04-16",
+          "testType": "电性能",
+          "testSubtype": "OBC DCDC逆变电性能",
+          "reportId": "QA25XX7X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-06-13",
+          "testType": "电性能",
+          "testSubtype": "AC源适应性",
+          "reportId": "QA25XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-06-15",
+          "testType": "耐久性",
+          "testSubtype": "开关耐久",
+          "reportId": "QA25XX2X",
+          "result": "通过"
+        }
+      ]
+    },
+    "NCE22": {
+      "milestones": [
+        {
+          "date": "2025-03-30",
+          "testType": "耐久性",
+          "testSubtype": "放电耐久",
+          "reportId": "QA25XX1X",
+          "result": "通过"
+        },
+        {
+          "date": "2025-03-30",
+          "testType": "耐久性",
+          "testSubtype": "放电耐久",
+          "reportId": "QA25XX2X",
+          "result": "通过"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "metadata": {
+    "generatedAt": "2026-04-01T04:52:34.274Z",
+    "version": "2.0",
+    "description": "OBC电性能试验数据整合",
+    "totalReports": 3,
+    "dataQuality": {
+      "high": 0,
+      "medium": 1,
+      "low": 2
+    }
+  },
+  "products": [
+    {
+      "id": "product_1",
+      "name": "nce16_charging_dcdc",
+      "fileName": "QA24XX1XV9611.pdf",
+      "extractedAt": "2026-04-01T04:30:00.118Z",
+      "productInfo": {
+        "model": "VRI223B900017A",
+        "reportId": "QA24XX1XV9611",
+        "stage": "SOP",
+        "project": "——",
+        "productName": "高 低 压 充 电 系 统 总 成"
+      },
+      "efficiency": {
+        "peakEfficiency": 90,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": 80,
+        "quarterLoadEfficiency": null,
+        "curve": [
+          {
+            "loadPercentage": 10,
+            "efficiency": 90
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          }
+        ],
+        "dataPoints": 2
+      },
+      "electrical": {
+        "ratedPower": null,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": 480,
+        "outputVoltageMin": null,
+        "outputVoltageMax": 500,
+        "maxPower": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [
+          85,
+          230,
+          265,
+          304,
+          398,
+          456,
+          85,
+          230,
+          265,
+          304,
+          398,
+          456,
+          230,
+          398,
+          230,
+          265,
+          398,
+          500,
+          218,
+          218,
+          218,
+          218
+        ],
+        "inputCurrent": [
+          30.95,
+          31.7,
+          27.51,
+          31.36,
+          31.15,
+          27.18,
+          31.22,
+          31.66,
+          27.35,
+          31.26,
+          31.06,
+          27.13,
+          16.88,
+          50.67,
+          16.88,
+          16.98,
+          50.53,
+          7,
+          219.4,
+          219.4,
+          219.2,
+          219.2
+        ],
+        "outputVoltage": [
+          400,
+          400,
+          400,
+          400,
+          400,
+          400,
+          400,
+          400,
+          400,
+          400,
+          400,
+          400,
+          230,
+          230,
+          230,
+          265,
+          230,
+          511,
+          218,
+          218,
+          218,
+          218
+        ],
+        "outputCurrent": [
+          5.65,
+          16.89,
+          16.88,
+          38.58,
+          50.62,
+          50.69,
+          5.66,
+          16.86,
+          16.96,
+          38.53,
+          50.52,
+          50.58,
+          227.25,
+          228.3,
+          229.75,
+          264.5,
+          228.1,
+          508.7,
+          1.4,
+          1.4,
+          1.2,
+          1.2
+        ],
+        "efficiency": [
+          85.91,
+          92.66,
+          92.62,
+          85.31,
+          92.61,
+          93.6
+        ],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 33,
+        "hasEfficiencyCurve": true,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 2
+      }
+    },
+    {
+      "id": "product_2",
+      "name": "nce16_three_tests",
+      "fileName": "QA24XX2XV9611.pdf",
+      "extractedAt": "2026-04-01T04:30:00.196Z",
+      "productInfo": {
+        "model": "VRI223B900017A",
+        "reportId": "QA24XX2XV9611",
+        "stage": "SOP",
+        "project": "——",
+        "productName": "高 低 压 充 电 系 统 总 成"
+      },
+      "efficiency": {
+        "peakEfficiency": 80,
+        "fullLoadEfficiency": null,
+        "halfLoadEfficiency": 80,
+        "quarterLoadEfficiency": null,
+        "curve": [
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          }
+        ],
+        "dataPoints": 1
+      },
+      "electrical": {
+        "ratedPower": null,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": null,
+        "inputVoltageMin": null,
+        "inputVoltageMax": null,
+        "outputVoltageMin": null,
+        "outputVoltageMax": null,
+        "maxPower": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [],
+        "inputCurrent": [],
+        "outputVoltage": [],
+        "outputCurrent": [],
+        "efficiency": [],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 33,
+        "hasEfficiencyCurve": true,
+        "hasPowerFactorData": false,
+        "hasTHDData": false,
+        "tablesDetected": 1
+      }
+    },
+    {
+      "id": "product_3",
+      "name": "nce21_obc_dcdc",
+      "fileName": "QA25XX7XP3531.pdf",
+      "extractedAt": "2026-04-01T04:30:00.610Z",
+      "productInfo": {
+        "model": "VRZKNE042BD02",
+        "reportId": "QA25XX7XP3531",
+        "stage": "PV",
+        "project": "CX1E",
+        "productName": "高 低 压 充 电 系 统 总 成"
+      },
+      "efficiency": {
+        "peakEfficiency": 96.76,
+        "fullLoadEfficiency": 93.97,
+        "halfLoadEfficiency": 80,
+        "quarterLoadEfficiency": 96.75,
+        "curve": [
+          {
+            "loadPercentage": 5,
+            "efficiency": 86
+          },
+          {
+            "loadPercentage": 10,
+            "efficiency": 91
+          },
+          {
+            "loadPercentage": 20,
+            "efficiency": 96.5
+          },
+          {
+            "loadPercentage": 25,
+            "efficiency": 96.75
+          },
+          {
+            "loadPercentage": 30,
+            "efficiency": 96.76
+          },
+          {
+            "loadPercentage": 50,
+            "efficiency": 80
+          },
+          {
+            "loadPercentage": 80,
+            "efficiency": 95
+          },
+          {
+            "loadPercentage": 100,
+            "efficiency": 93.97
+          }
+        ],
+        "dataPoints": 8
+      },
+      "electrical": {
+        "ratedPower": null,
+        "ratedPowerUnit": "kW",
+        "maxCurrent": 16,
+        "inputVoltageMin": null,
+        "inputVoltageMax": 265,
+        "outputVoltageMin": null,
+        "outputVoltageMax": 925,
+        "maxPower": null
+      },
+      "powerFactor": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": 0.65,
+        "at100Percent": 0.89
+      },
+      "thd": {
+        "curve": [],
+        "at25Percent": null,
+        "at50Percent": null,
+        "at100Percent": null
+      },
+      "testData": {
+        "inputVoltage": [
+          85,
+          230,
+          265
+        ],
+        "inputCurrent": [
+          31.16,
+          30.99,
+          26.76
+        ],
+        "outputVoltage": [
+          780,
+          780,
+          780
+        ],
+        "outputCurrent": [
+          3.07,
+          8.64,
+          8.65
+        ],
+        "efficiency": [
+          90.41,
+          94.55,
+          95.14
+        ],
+        "powerFactor": []
+      },
+      "dataQuality": {
+        "completeness": 50,
+        "hasEfficiencyCurve": true,
+        "hasPowerFactorData": true,
+        "hasTHDData": false,
+        "tablesDetected": 6
+      }
+    }
+  ],
+  "efficiencyComparison": {
+    "byLoadPoint": {
+      "10%": [
+        {
+          "productId": "product_1",
+          "model": "VRI223B900017A",
+          "efficiency": 90
+        },
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 91
+        }
+      ],
+      "50%": [
+        {
+          "productId": "product_1",
+          "model": "VRI223B900017A",
+          "efficiency": 80
+        },
+        {
+          "productId": "product_2",
+          "model": "VRI223B900017A",
+          "efficiency": 80
+        },
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 80
+        }
+      ],
+      "5%": [
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 86
+        }
+      ],
+      "20%": [
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.5
+        }
+      ],
+      "25%": [
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.75
+        }
+      ],
+      "30%": [
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 96.76
+        }
+      ],
+      "80%": [
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 95
+        }
+      ],
+      "100%": [
+        {
+          "productId": "product_3",
+          "model": "VRZKNE042BD02",
+          "efficiency": 93.97
+        }
+      ]
+    },
+    "peakEfficiencyRanking": [
+      {
+        "productId": "product_3",
+        "model": "VRZKNE042BD02",
+        "peakEfficiency": 96.76,
+        "stage": "PV"
+      },
+      {
+        "productId": "product_1",
+        "model": "VRI223B900017A",
+        "peakEfficiency": 90,
+        "stage": "SOP"
+      },
+      {
+        "productId": "product_2",
+        "model": "VRI223B900017A",
+        "peakEfficiency": 80,
+        "stage": "SOP"
+      }
+    ],
+    "averageEfficiencyByProduct": [
+      {
+        "productId": "product_3",
+        "model": "VRZKNE042BD02",
+        "averageEfficiency": 92,
+        "dataPoints": 8
+      },
+      {
+        "productId": "product_1",
+        "model": "VRI223B900017A",
+        "averageEfficiency": 85,
+        "dataPoints": 2
+      },
+      {
+        "productId": "product_2",
+        "model": "VRI223B900017A",
+        "averageEfficiency": 80,
+        "dataPoints": 1
+      }
+    ]
+  },
+  "electricalParameters": {
+    "inputVoltageRanges": [],
+    "outputVoltageRanges": [],
+    "powerRatings": [],
+    "currentRatings": [
+      {
+        "productId": "product_3",
+        "model": "VRZKNE042BD02",
+        "current": 16
+      }
+    ]
+  }
+}
